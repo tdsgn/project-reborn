@@ -464,7 +464,7 @@ function PostsFeed() {
                     p.title
                   ) : (
                     <span
-                      className="bg-[linear-gradient(currentColor,currentColor)] bg-[length:0%_1px] bg-left-bottom bg-no-repeat pb-1 transition-[background-size] duration-500 ease-out group-hover:bg-[length:100%_1px]"
+                      className="bg-[linear-gradient(currentColor,currentColor)] bg-[length:0%_1px] bg-left-bottom bg-no-repeat pb-1 opacity-100 transition-[background-size,opacity] duration-200 ease-out group-hover:bg-[length:100%_1px] group-hover:opacity-80"
                     >
                       {p.title}
                     </span>
