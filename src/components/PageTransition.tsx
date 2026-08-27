@@ -47,15 +47,24 @@ export function PageTransition() {
         }
       });
     };
-    mark();
-    const unsub = router.subscribe("onRendered", () => {
-      requestAnimationFrame(mark);
+    // Wait until React has finished hydrating before touching the DOM,
+    // otherwise these attribute writes show up as hydration mismatches.
+    let observer: MutationObserver | undefined;
+    let unsub: (() => void) | undefined;
+    const raf = requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        mark();
+        unsub = router.subscribe("onRendered", () => {
+          requestAnimationFrame(mark);
+        });
+        observer = new MutationObserver(() => mark());
+        observer.observe(document.body, { childList: true, subtree: true });
+      });
     });
-    const observer = new MutationObserver(() => mark());
-    observer.observe(document.body, { childList: true, subtree: true });
     return () => {
-      unsub();
-      observer.disconnect();
+      cancelAnimationFrame(raf);
+      unsub?.();
+      observer?.disconnect();
     };
   }, [router]);
 
