@@ -1,50 +1,54 @@
-import type { AnyRouter } from "@tanstack/react-router";
-
 /**
- * Runs a callback only once the current route subtree is fully hydrated.
+ * Hydration gate.
  *
  * Effects that imperatively mutate the DOM (adding classes, data-attributes,
- * animating text) must not run while React is still hydrating lazily loaded
- * route subtrees — React would report the mutated DOM as a hydration mismatch
- * and throw away the server markup. Root-level effects run *before* the route
- * component finishes hydrating, so we wait for the router's `onRendered`
- * event plus two frames.
+ * animating text) must not run while React is still hydrating the lazily
+ * loaded route subtree — React reports the mutated DOM as a hydration
+ * mismatch and throws the server markup away.
+ *
+ * Root-level effects (page transitions, scroll choreography) run *before* the
+ * route subtree hydrates, so the page itself signals readiness: `Header` is
+ * rendered inside every page subtree and calls `markHydrated()` from its
+ * mount effect, which only fires once that subtree has committed.
  */
-export function whenHydrated(router: AnyRouter, cb: () => void): () => void {
+
+const HYDRATED_EVENT = "app:hydrated";
+let hydrated = false;
+
+export function markHydrated() {
+  if (typeof window === "undefined" || hydrated) return;
+  hydrated = true;
+  window.dispatchEvent(new Event(HYDRATED_EVENT));
+}
+
+export function whenHydrated(cb: () => void): () => void {
   if (typeof window === "undefined") return () => {};
 
   let cancelled = false;
   let raf1 = 0;
   let raf2 = 0;
-  let unsub: (() => void) | undefined;
 
   const run = () => {
     if (cancelled) return;
     cancelled = true; // one-shot
-    unsub?.();
+    window.removeEventListener(HYDRATED_EVENT, run);
     window.clearTimeout(fallback);
     raf1 = requestAnimationFrame(() => {
-      raf2 = requestAnimationFrame(() => {
-        // React hydrates lazily loaded subtrees in scheduler tasks that can
-        // outlive `onRendered`; an idle callback lands after them.
-        const idle = (
-          window as unknown as {
-            requestIdleCallback?: (fn: () => void, opts?: { timeout: number }) => number;
-          }
-        ).requestIdleCallback;
-        if (idle) idle(cb, { timeout: 2000 });
-        else window.setTimeout(cb, 200);
-      });
+      raf2 = requestAnimationFrame(cb);
     });
   };
 
-  unsub = router.subscribe("onRendered", run);
-  // Safety net in case the event already fired before we subscribed.
-  const fallback = window.setTimeout(run, 1200);
+  if (hydrated) {
+    run();
+  } else {
+    window.addEventListener(HYDRATED_EVENT, run);
+  }
+  // Safety net: never block the experience if the signal never arrives.
+  const fallback = window.setTimeout(run, 3000);
 
   return () => {
     cancelled = true;
-    unsub?.();
+    window.removeEventListener(HYDRATED_EVENT, run);
     window.clearTimeout(fallback);
     cancelAnimationFrame(raf1);
     cancelAnimationFrame(raf2);
