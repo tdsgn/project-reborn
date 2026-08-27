@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useRouterState } from "@tanstack/react-router";
+import { whenHydrated } from "@/lib/hydration";
 
 export function ScrollReveal({
   children,
@@ -437,7 +438,9 @@ export function ScrollAnimations() {
       document.body.classList.contains("is__transitioning") ||
       !!document.querySelector("[data-page-transition-stage]");
     // Safety net: if no transition event arrives (direct load / refresh).
-    timer = window.setTimeout(start, transitioning ? 2400 : 260);
+    const cancelHydrated = whenHydrated(() => {
+      timer = window.setTimeout(start, transitioning ? 2400 : 260);
+    });
 
     return () => {
       window.clearTimeout(timer);
