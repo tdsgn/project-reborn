@@ -438,7 +438,7 @@ export function ScrollAnimations() {
       document.body.classList.contains("is__transitioning") ||
       !!document.querySelector("[data-page-transition-stage]");
     // Safety net: if no transition event arrives (direct load / refresh).
-    const cancelHydrated = whenHydrated(() => {
+    const cancelHydrated = whenHydrated(router, () => {
       timer = window.setTimeout(start, transitioning ? 2400 : 260);
     });
 
