@@ -395,4 +395,3 @@ function TishinaCase() {
   );
 }
 
-export default TishinaCase;
