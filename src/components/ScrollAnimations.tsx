@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { useRouterState } from "@tanstack/react-router";
+import { useRouterState, useRouter } from "@tanstack/react-router";
+import { whenHydrated } from "@/lib/hydration";
 
 export function ScrollReveal({
   children,
@@ -173,6 +174,7 @@ function animateCount(el: HTMLElement) {
 
 export function ScrollAnimations() {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const router = useRouter();
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -437,9 +439,12 @@ export function ScrollAnimations() {
       document.body.classList.contains("is__transitioning") ||
       !!document.querySelector("[data-page-transition-stage]");
     // Safety net: if no transition event arrives (direct load / refresh).
-    timer = window.setTimeout(start, transitioning ? 2400 : 260);
+    const cancelHydrated = whenHydrated(() => {
+      timer = window.setTimeout(start, transitioning ? 2400 : 260);
+    });
 
     return () => {
+      cancelHydrated();
       window.clearTimeout(timer);
       window.removeEventListener("page-transition:done", onTransitionDone);
       revealObserver?.disconnect();
@@ -450,7 +455,7 @@ export function ScrollAnimations() {
         el.style.transitionDelay = "";
       });
     };
-  }, [pathname]);
+  }, [pathname, router]);
 
   return null;
 }

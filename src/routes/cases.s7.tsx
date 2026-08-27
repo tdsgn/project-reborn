@@ -290,4 +290,3 @@ function S7Case() {
   );
 }
 
-export default S7Case;

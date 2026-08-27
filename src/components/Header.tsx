@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useRouterState } from "@tanstack/react-router";
 import { Instagram, Facebook, Send, MessageCircle } from "lucide-react";
+import { markHydrated } from "@/lib/hydration";
 import { Logo } from "./Logo";
 
 
@@ -106,6 +107,12 @@ export function Header() {
   const linkColor = (label: string) =>
     isActive(label) ? "text-[#9ca8ae]" : transparentMode ? "text-white" : "text-foreground";
 
+
+  // Header lives inside every page subtree, so its mount effect is a reliable
+  // "this route has finished hydrating" signal for root-level DOM effects.
+  useEffect(() => {
+    markHydrated();
+  }, []);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";

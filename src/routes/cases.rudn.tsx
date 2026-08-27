@@ -602,4 +602,3 @@ function RudnCase() {
   );
 }
 
-export default RudnCase;

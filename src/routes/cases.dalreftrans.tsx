@@ -561,4 +561,3 @@ function DalreftransCase() {
   );
 }
 
-export default DalreftransCase;

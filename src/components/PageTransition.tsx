@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useRouter } from "@tanstack/react-router";
+import { whenHydrated } from "@/lib/hydration";
 import gsap from "gsap";
 import { CustomEase } from "gsap/CustomEase";
 
@@ -47,15 +48,22 @@ export function PageTransition() {
         }
       });
     };
-    mark();
-    const unsub = router.subscribe("onRendered", () => {
-      requestAnimationFrame(mark);
+    // Wait until React has finished hydrating before touching the DOM,
+    // otherwise these attribute writes show up as hydration mismatches.
+    let observer: MutationObserver | undefined;
+    let unsub: (() => void) | undefined;
+    const cancel = whenHydrated(() => {
+      mark();
+      unsub = router.subscribe("onRendered", () => {
+        requestAnimationFrame(mark);
+      });
+      observer = new MutationObserver(() => mark());
+      observer.observe(document.body, { childList: true, subtree: true });
     });
-    const observer = new MutationObserver(() => mark());
-    observer.observe(document.body, { childList: true, subtree: true });
     return () => {
-      unsub();
-      observer.disconnect();
+      cancel();
+      unsub?.();
+      observer?.disconnect();
     };
   }, [router]);
 
