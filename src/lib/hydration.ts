@@ -27,6 +27,7 @@ export function whenHydrated(cb: () => void): () => void {
   let cancelled = false;
   let raf1 = 0;
   let raf2 = 0;
+  let fallback = 0;
 
   const run = () => {
     if (cancelled) return;
@@ -38,13 +39,16 @@ export function whenHydrated(cb: () => void): () => void {
     });
   };
 
+  // Create the safety timer before `run()` can execute synchronously. On
+  // client-side navigations `hydrated` is already true, so doing this after
+  // the branch used to access the timer in its temporal dead zone.
+  fallback = window.setTimeout(run, 3000);
+
   if (hydrated) {
     run();
   } else {
     window.addEventListener(HYDRATED_EVENT, run);
   }
-  // Safety net: never block the experience if the signal never arrives.
-  const fallback = window.setTimeout(run, 3000);
 
   return () => {
     cancelled = true;
