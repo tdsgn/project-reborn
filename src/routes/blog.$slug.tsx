@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArrowLeft, Play } from "lucide-react";
+import { ArrowLeft, Play, X } from "lucide-react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ScrollReveal } from "@/components/ScrollAnimations";
@@ -377,6 +377,16 @@ function ArticlePage() {
   return (
     <>
       <Header />
+      <div className="fixed right-6 top-[100px] z-[40] md:right-12 md:top-[120px]">
+        <Link
+          to="/blog"
+          aria-label="Закрыть статью"
+          className="group relative grid h-16 w-16 place-items-center rounded-full border border-black/10 bg-black text-white shadow-lg transition-all hover:scale-105 md:h-20 md:w-20"
+        >
+          <div className="absolute inset-0 scale-0 rounded-full bg-white transition-transform duration-300 group-hover:scale-100" />
+          <X className="relative z-10 h-8 w-8 transition-colors duration-300 group-hover:text-black" strokeWidth={1.5} />
+        </Link>
+      </div>
       <main className="min-h-screen w-full bg-background text-foreground">
         <div className="h-[60px] lg:h-[90px]" />
 

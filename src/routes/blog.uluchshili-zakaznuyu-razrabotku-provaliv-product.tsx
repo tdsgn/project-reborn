@@ -644,13 +644,16 @@ function ArticlePage() {
       </main>
 
       {/* Close */}
-      <Link
-        to="/blog"
-        aria-label="Закрыть статью"
-        className="fixed right-6 top-[80px] z-40 grid h-12 w-12 place-items-center rounded-full bg-[#0a0a0a] text-white transition-transform hover:scale-105 md:right-10 md:top-[110px] md:h-14 md:w-14"
-      >
-        <X className="h-5 w-5 md:h-6 md:w-6" strokeWidth={1.75} />
-      </Link>
+      <div className="fixed right-6 top-[100px] z-[40] md:right-12 md:top-[120px]">
+        <Link
+          to="/blog"
+          aria-label="Закрыть статью"
+          className="group relative grid h-16 w-16 place-items-center rounded-full border border-black/10 bg-black text-white shadow-lg transition-all hover:scale-105 md:h-20 md:w-20"
+        >
+          <div className="absolute inset-0 scale-0 rounded-full bg-white transition-transform duration-300 group-hover:scale-100" />
+          <X className="relative z-10 h-8 w-8 transition-colors duration-300 group-hover:text-black" strokeWidth={1.5} />
+        </Link>
+      </div>
 
       <Footer />
     </>
