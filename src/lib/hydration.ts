@@ -27,6 +27,7 @@ export function whenHydrated(cb: () => void): () => void {
   let cancelled = false;
   let raf1 = 0;
   let raf2 = 0;
+  let fallback = 0;
 
   const run = () => {
     if (cancelled) return;
@@ -44,7 +45,7 @@ export function whenHydrated(cb: () => void): () => void {
     window.addEventListener(HYDRATED_EVENT, run);
   }
   // Safety net: never block the experience if the signal never arrives.
-  const fallback = window.setTimeout(run, 3000);
+  fallback = window.setTimeout(run, 3000);
 
   return () => {
     cancelled = true;
