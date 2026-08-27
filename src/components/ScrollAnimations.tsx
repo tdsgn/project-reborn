@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { useRouterState } from "@tanstack/react-router";
+import { useRouterState, useRouter } from "@tanstack/react-router";
 import { whenHydrated } from "@/lib/hydration";
 
 export function ScrollReveal({
@@ -174,6 +174,7 @@ function animateCount(el: HTMLElement) {
 
 export function ScrollAnimations() {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const router = useRouter();
 
   useEffect(() => {
     if (typeof window === "undefined") return;
