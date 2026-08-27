@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useRouter } from "@tanstack/react-router";
+import { whenHydrated } from "@/lib/hydration";
 import gsap from "gsap";
 import { CustomEase } from "gsap/CustomEase";
 
