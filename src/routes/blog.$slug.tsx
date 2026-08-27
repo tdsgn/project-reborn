@@ -221,6 +221,18 @@ function BlockView({ block }: { block: Block }) {
           />
         </figure>
       );
+    case "video":
+      return (
+        <figure className="my-2 overflow-hidden rounded-[22px] bg-black md:rounded-[28px]">
+          <video
+            src={block.src}
+            controls
+            playsInline
+            preload="metadata"
+            className="h-full w-full"
+          />
+        </figure>
+      );
     default:
       return null;
   }

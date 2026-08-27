@@ -446,9 +446,13 @@ function PostsFeed() {
                 </div>
               ) : null}
 
+              {!p.image && (
+                <span className="block h-px w-full origin-left scale-x-100 bg-black/15 transition-colors duration-500 group-hover:bg-[#0a0a0a]" />
+              )}
+
               <div className="mt-6 flex w-full items-start justify-between gap-4">
                 <h3
-                  className="text-[#0a0a0a] 2xl:w-[80%]"
+                  className="text-[#0a0a0a] transition-opacity duration-500 2xl:w-[80%]"
                   style={{
                     fontWeight: 500,
                     fontSize: "clamp(30px, 2.4vw, 44px)",
@@ -456,13 +460,22 @@ function PostsFeed() {
                     letterSpacing: "-0.028em",
                   }}
                 >
-                  {p.title}
+                  {p.image ? (
+                    p.title
+                  ) : (
+                    <span
+                      className="bg-[linear-gradient(currentColor,currentColor)] bg-[length:0%_1px] bg-left-bottom bg-no-repeat pb-1 transition-[background-size] duration-500 ease-out group-hover:bg-[length:100%_1px]"
+                    >
+                      {p.title}
+                    </span>
+                  )}
                 </h3>
                 <ArrowUpRight
                   className="ml-auto mt-1 h-7 w-7 shrink-0 text-black/50 transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-black md:h-10 md:w-10"
                   strokeWidth={1.5}
                 />
               </div>
+
 
               <div className="mt-5 flex w-full items-center gap-4">
                 <span className="block h-20 w-20 shrink-0 overflow-hidden rounded-full ring-1 ring-black/10 md:h-24 md:w-24">
