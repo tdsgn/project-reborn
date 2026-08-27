@@ -223,13 +223,13 @@ function BlockView({ block }: { block: Block }) {
       );
     case "video":
       return (
-        <figure className="my-2 overflow-hidden rounded-[22px] bg-black md:rounded-[28px]">
+        <figure className="my-2 w-full overflow-hidden rounded-[22px] bg-black md:rounded-[28px]">
           <video
             src={block.src}
             controls
             playsInline
             preload="metadata"
-            className="h-full w-full"
+            className="h-auto w-full"
           />
         </figure>
       );
