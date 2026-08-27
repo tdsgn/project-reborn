@@ -443,6 +443,7 @@ export function ScrollAnimations() {
     });
 
     return () => {
+      cancelHydrated();
       window.clearTimeout(timer);
       window.removeEventListener("page-transition:done", onTransitionDone);
       revealObserver?.disconnect();
