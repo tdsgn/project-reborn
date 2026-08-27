@@ -24,7 +24,17 @@ export function whenHydrated(router: AnyRouter, cb: () => void): () => void {
     unsub?.();
     window.clearTimeout(fallback);
     raf1 = requestAnimationFrame(() => {
-      raf2 = requestAnimationFrame(cb);
+      raf2 = requestAnimationFrame(() => {
+        // React hydrates lazily loaded subtrees in scheduler tasks that can
+        // outlive `onRendered`; an idle callback lands after them.
+        const idle = (
+          window as unknown as {
+            requestIdleCallback?: (fn: () => void, opts?: { timeout: number }) => number;
+          }
+        ).requestIdleCallback;
+        if (idle) idle(cb, { timeout: 2000 });
+        else window.setTimeout(cb, 200);
+      });
     });
   };
 
