@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital-агентство Студия Т — создание сайтов и сервисов, разработка мобильных приложений, реклама, видеопродакшн, брендинг и ведение социальных сетей</title>
+    <meta name="description" content="Одна из сильнейших Студий Сибири. Digital-агентство с фокусом на результат — cоблюдение сроков, сильный менеджмент, отлаженные процессы. Делаем сайты, сервисы, мобильные приложения, таргет и директ, видеопродакшн и ведение социальных сетей.">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://tdsgn.ru/images/fav/Avatar.png">
+    <meta property="og:url" content="https://tdsgn.ru">
+    <meta property="og:description" content="Одна из сильнейших Студий Сибири. Digital-агентство с фокусом на результат — cоблюдение сроков, сильный менеджмент, отлаженные процессы. Делаем сайты, сервисы, мобильные приложения, таргет и директ, видеопродакшн и ведение социальных сетей.">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/fav/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/fav/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/fav/favicon-16x16.png">
+    <link rel="manifest" href="/fav/manifest.json">
+    <link rel="mask-icon" href="/fav/safari-pinned-tab.svg" color="#e41718">
+    <meta name="apple-mobile-web-app-title" content="Студия Т">
+    <meta name="application-name" content="Студия Т">
+    <meta name="theme-color" content="#212121">
+
+    <!-- css & js -->
+
+    <link rel="stylesheet" href="/css/fonts.min.css">
+    <link rel="stylesheet" href="/css/main.min.css?v=2023.01">
+    <link rel="stylesheet" href="/css/animate.min.css">
+    <link rel="stylesheet" href="/css/swiper.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+    <script nomodule src="https://cdnjs.cloudflare.com/ajax/libs/babel-polyfill/7.6.0/polyfill.min.js" crossorigin="anonymous"></script>
+    <script nomodule src="https://polyfill.io/v3/polyfill.min.js?features=Object.assign%2CElement.prototype.append%2CNodeList.prototype.forEach%2CCustomEvent%2Csmoothscroll" crossorigin="anonymous"></script>
+    <script src="/js/locomotive-scroll.js"></script>
+    <script src="/js/jquery.lazyloadxt.extra.min.js"></script>
+
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-PM9BM5H');</script>
+    <!-- End Google Tag Manager -->
+
+</head>
+<body class="no-scroll main-page not-found">
+
+
+<section class="content-block">
+
+    <h1>Чёт мы не нашли такой страницы у себя. Попробуйте зайти на <a href="https://tdsgn.ru">главную</a>. <br><br>Ну или другие странички: <a href="/about">агентство</a>, <a href="/blog">блог</a>, <a href="/awards">награды</a>, <a href="/clients">клиенты</a>, <a href="/contacts">контакты</a>.</h1>
+
+</section>
+
+
+<div class="showreel-video">
+    <div id="hamburger-feedback" class="hamburger">
+        <div class="menu-name">закрыть</div>
+        <div id="menu-icon-wrapper-feedback" class="menu-icon-wrapper" style="visibility: visible;">
+            <svg width="1000px" height="1000px">
+                <path id="pathA-feedback" d="M 300 400 L 700 400 C 900 400 900 750 600 850 A 400 400 0 0 1 200 200 L 800 800" style="stroke-dashoffset: 5803.15; stroke-dasharray: 2901.57, 5208.15, 330;"></path>
+                <path id="pathB-feedback" d="M 300 500 L 700 500" style="display: none; stroke-dashoffset: 800; stroke-dasharray: 400, 430, 340;"></path>
+                <path id="pathC-feedback" d="M 700 600 L 300 600 C 100 600 100 200 400 150 A 400 380 0 1 1 200 800 L 800 200" style="stroke-dashoffset: 6993.11; stroke-dasharray: 3496.56, 6398.11, 330;"></path>
+            </svg>
+        </div>
+    </div>
+    <div class="video is-inview" data-scroll-container-work="" data-scroll-section-inview>
+        <div class="video-block"></div>
+    </div>
+</div>
+
+<div class="stories-modal">
+    <div class="stories-one stories-penkoff"></div>
+    <div class="stories-one stories-penkova"></div>
+    <div class="stories-one stories-tokmakova"></div>
+    <div class="stories-one stories-panfilov"></div>
+    <div class="bg-stories"></div>
+</div>
+
+<div class="back-loader">
+    <div class="svg-loader">
+        <svg class="svg-container" height="70" width="70" viewBox="0 0 100 100">
+            <circle class="loader-svg bg" cx="50" cy="50" r="45"></circle>
+            <circle class="loader-svg animate" cx="50" cy="50" r="45"></circle>
+        </svg>
+    </div>
+</div>
+
+	<script src="/js/jquery.cookie.js"></script>
+	<script src="/js/jquery-3.3.1.maskedinput.min.js" async></script>
+	<script src="/js/imagesloaded.pkgd.min.js" async></script>
+<script src="/js/head.min.js" async></script>
+<script src="/js/segment.min.js"></script>
+<script src="/js/ease.min.js"></script>
+<script src="/js/swiper.min.js"></script>
+<script src="/js/main.min.js?v=2023.01"></script>
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PM9BM5H" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+</body>
+</html>

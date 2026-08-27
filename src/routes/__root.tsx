@@ -11,6 +11,10 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { PageTransition } from "../components/PageTransition";
+import { SitePreloader } from "../components/SitePreloader";
+import { ScrollAnimations } from "../components/ScrollAnimations";
+
 
 function NotFoundComponent() {
   return (
@@ -77,21 +81,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "ТМ — digital-студия: сайты, сервисы, приложения и креатив" },
+      { name: "description", content: "ТМ — digital-студия полного цикла. Разрабатываем сайты, сервисы, мобильные приложения, ведём соцсети и делаем креатив с использованием AI." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
+      { property: "og:title", content: "ТМ — digital-студия: сайты, сервисы, приложения и креатив" },
+      { name: "twitter:title", content: "ТМ — digital-студия: сайты, сервисы, приложения и креатив" },
+      { property: "og:description", content: "ТМ — digital-студия полного цикла. Разрабатываем сайты, сервисы, мобильные приложения, ведём соцсети и делаем креатив с использованием AI." },
+      { name: "twitter:description", content: "ТМ — digital-студия полного цикла. Разрабатываем сайты, сервисы, мобильные приложения, ведём соцсети и делаем креатив с использованием AI." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d4716464-f695-472f-af72-dfacba8d4149/id-preview-1b82b53b--8959cf1c-fc4d-4d60-83fd-8f3e5905a8b6.lovable.app-1783760252518.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d4716464-f695-472f-af72-dfacba8d4149/id-preview-1b82b53b--8959cf1c-fc4d-4d60-83fd-8f3e5905a8b6.lovable.app-1783760252518.png" },
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.png", type: "image/png" },
     ],
   }),
   shellComponent: RootShell,
@@ -105,8 +112,30 @@ function RootShell({ children }: { children: ReactNode }) {
     <html lang="en">
       <head>
         <HeadContent />
+        <style
+          dangerouslySetInnerHTML={{
+            __html: `#__preloader_shell{position:fixed;inset:0;background:#fff;z-index:2147483647;pointer-events:auto}`,
+          }}
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(sessionStorage.getItem('tm_preloader_shown_v1')){document.documentElement.setAttribute('data-preloaded','1');}}catch(e){}`,
+          }}
+        />
+        <style
+          dangerouslySetInnerHTML={{
+            __html: `html[data-preloaded="1"] #__preloader_shell{display:none!important}`,
+          }}
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var r=localStorage.getItem('lv-stories-viewed')||sessionStorage.getItem('lv-stories-viewed')||'{}';var v=JSON.parse(r);var c='';for(var k in v){for(var i=0;i<v[k];i++){c+='circle[data-story="'+k+'"][data-seg="'+i+'"]{stroke:#E0E0E0!important}';}}if(c){var s=document.createElement('style');s.id='__stories_viewed';s.textContent=c;document.head.appendChild(s);}}catch(e){}`,
+          }}
+        />
+
       </head>
       <body>
+        <div id="__preloader_shell" aria-hidden="true" />
         {children}
         <Scripts />
       </body>
@@ -120,7 +149,14 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <Outlet />
+      <div id="page-root">
+        <Outlet />
+      </div>
+      <PageTransition />
+      <SitePreloader />
+      <ScrollAnimations />
+
+
     </QueryClientProvider>
   );
 }

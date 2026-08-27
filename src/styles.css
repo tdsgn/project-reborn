@@ -4,28 +4,58 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/*
- * Design system definition.
- *
- * The @theme inline block maps CSS custom properties to Tailwind utility
- * classes (e.g. --color-primary -> bg-primary, text-primary).
- *
- * The :root and .dark blocks define the actual color values using oklch.
- * All colors MUST use oklch format.
- *
- * To add a new semantic color:
- * 1. Add the variable to :root (light value) and .dark (dark value)
- * 2. Register it in @theme inline as --color-<name>: var(--<name>)
- */
+@font-face {
+  font-family: "Aktiv Grotesk";
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  src: url("/__l5e/assets-v1/b7ac507b-fe22-4905-9f09-959260c76cfc/AktivGroteskCorp-Light.woff2") format("woff2"),
+       url("/__l5e/assets-v1/e1c594f9-023d-47d6-a423-b399c44f8d84/AktivGroteskCorp-Light.woff") format("woff");
+}
+@font-face {
+  font-family: "Aktiv Grotesk";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("/__l5e/assets-v1/9adca416-7ca3-4e1a-8e25-79bda3c4aa4b/AktivGroteskCorp-Regular.woff2") format("woff2"),
+       url("/__l5e/assets-v1/7875d2e1-84c1-4f41-b260-131eab791065/AktivGroteskCorp-Regular.woff") format("woff");
+}
+@font-face {
+  font-family: "Aktiv Grotesk VF";
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  src: url("/__l5e/assets-v1/9acd25ba-807f-41bb-9547-abab5e56cb21/AktivGroteskVF_Wght.woff2") format("woff2-variations");
+}
+@font-face {
+  font-family: "TT Firs Neue";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/TTFirsNeue-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "TT Firs Neue";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/TTFirsNeue-Medium.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Panton";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("/__l5e/assets-v1/b9a23afa-f669-424d-96a1-26aa092200b0/Panton-Bold.woff2") format("woff2"),
+       url("/__l5e/assets-v1/af959a4e-e1d5-4a94-8d90-60c2d70048cf/Panton-Bold.woff") format("woff");
+}
 
 @theme inline {
+  --font-sans: "Aktiv Grotesk VF", "Aktiv Grotesk", system-ui, sans-serif;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
-  --radius-2xl: calc(var(--radius) + 8px);
-  --radius-3xl: calc(var(--radius) + 12px);
-  --radius-4xl: calc(var(--radius) + 16px);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -45,100 +75,688 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --color-ring-offset-background: var(--background);
-  --color-chart-1: var(--chart-1);
-  --color-chart-2: var(--chart-2);
-  --color-chart-3: var(--chart-3);
-  --color-chart-4: var(--chart-4);
-  --color-chart-5: var(--chart-5);
-  --color-sidebar: var(--sidebar);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-ring: var(--sidebar-ring);
 }
 
 :root {
-  --radius: 0.625rem;
+  --radius: 0.5rem;
   --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
+  --foreground: oklch(0.13 0 0);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
+  --card-foreground: oklch(0.13 0 0);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.984 0.003 247.858);
-  --sidebar-foreground: oklch(0.129 0.042 264.695);
-  --sidebar-primary: oklch(0.208 0.042 265.755);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.968 0.007 247.896);
-  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
-  --sidebar-border: oklch(0.929 0.013 255.508);
-  --sidebar-ring: oklch(0.704 0.04 256.788);
+  --popover-foreground: oklch(0.13 0 0);
+  --primary: oklch(0.13 0 0);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.96 0 0);
+  --secondary-foreground: oklch(0.13 0 0);
+  --muted: oklch(0.96 0 0);
+  --muted-foreground: oklch(0.5 0 0);
+  --accent: oklch(0.96 0 0);
+  --accent-foreground: oklch(0.13 0 0);
+  --destructive: oklch(0.6 0.24 27);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.9 0 0);
+  --input: oklch(0.9 0 0);
+  --ring: oklch(0.7 0 0);
 }
 
 .dark {
-  --background: oklch(0.129 0.042 264.695);
-  --foreground: oklch(0.984 0.003 247.858);
-  --card: oklch(0.208 0.042 265.755);
-  --card-foreground: oklch(0.984 0.003 247.858);
-  --popover: oklch(0.208 0.042 265.755);
-  --popover-foreground: oklch(0.984 0.003 247.858);
-  --primary: oklch(0.929 0.013 255.508);
-  --primary-foreground: oklch(0.208 0.042 265.755);
-  --secondary: oklch(0.279 0.041 260.031);
-  --secondary-foreground: oklch(0.984 0.003 247.858);
-  --muted: oklch(0.279 0.041 260.031);
-  --muted-foreground: oklch(0.704 0.04 256.788);
-  --accent: oklch(0.279 0.041 260.031);
-  --accent-foreground: oklch(0.984 0.003 247.858);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
+  --background: oklch(0.13 0 0);
+  --foreground: oklch(0.98 0 0);
+  --card: oklch(0.2 0 0);
+  --card-foreground: oklch(0.98 0 0);
+  --popover: oklch(0.2 0 0);
+  --popover-foreground: oklch(0.98 0 0);
+  --primary: oklch(0.98 0 0);
+  --primary-foreground: oklch(0.13 0 0);
+  --secondary: oklch(0.28 0 0);
+  --secondary-foreground: oklch(0.98 0 0);
+  --muted: oklch(0.28 0 0);
+  --muted-foreground: oklch(0.7 0 0);
+  --accent: oklch(0.28 0 0);
+  --accent-foreground: oklch(0.98 0 0);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.551 0.027 264.364);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.208 0.042 265.755);
-  --sidebar-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.279 0.041 260.031);
-  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.551 0.027 264.364);
+  --ring: oklch(0.55 0 0);
 }
 
 @layer base {
   * {
     border-color: var(--color-border);
   }
-
-  body {
+  html, body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+  button, input, select, textarea, optgroup {
+    font-family: inherit;
+    font-feature-settings: inherit;
   }
 }
+
+/* CEO channel card: explicit transitions avoid the global link press rule
+   collapsing the lift and shadow into its 100ms transform transition. */
+.ceo-channel-card {
+  transform: translate3d(0, 0, 0);
+  box-shadow: 0 0 0 rgb(0 0 0 / 0%);
+  transition:
+    transform 700ms cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 700ms cubic-bezier(0.4, 0, 0.2, 1),
+    background-color 500ms cubic-bezier(0.4, 0, 0.2, 1),
+    color 500ms cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 500ms cubic-bezier(0.4, 0, 0.2, 1) !important;
+  will-change: transform, box-shadow;
+}
+.ceo-channel-card:hover {
+  transform: translate3d(0, -4px, 0);
+  box-shadow: 0 24px 52px -22px rgb(0 0 0 / 28%);
+}
+
+
+/* Marquee */
+@keyframes marquee-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes marquee-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+.marquee-track { display: flex; width: max-content; }
+.marquee-left { animation: marquee-left 180s linear infinite; }
+.marquee-right { animation: marquee-right 220s linear infinite; }
+
+@keyframes marquee-vertical {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(0, -50%, 0); }
+}
+.marquee-vertical { animation: marquee-vertical 60s linear infinite; will-change: transform; }
+
+
+/* Waveform bars for voice-card */
+@keyframes waveform-pulse {
+  0%, 100% { transform: scaleY(0.25); }
+  50%      { transform: scaleY(1); }
+}
+.waveform-bar {
+  height: 22px;
+  transform-origin: center;
+  animation: waveform-pulse 1.1s ease-in-out infinite;
+}
+
+/* Cases — clean background (grid removed) */
+.cases-grid-bg {
+  background-image: none;
+}
+@keyframes case-kenburns {
+  0%   { transform: scale(1.02) translate3d(0, 0, 0); }
+  50%  { transform: scale(1.08) translate3d(-1.5%, -1%, 0); }
+  100% { transform: scale(1.02) translate3d(0, 0, 0); }
+}
+.case-kenburns {
+  animation: case-kenburns 18s ease-in-out infinite;
+}
+
+
+
+
+/* Loader percentage */
+@keyframes loader-fade-out {
+  to { opacity: 0; visibility: hidden; }
+}
+
+/* Parametr-style hamburger — exactly two 50×1 black lines. Hover animation is
+   1:1 with nav-flip: current stack exits upward, identical stack enters from below. */
+.parametr-burger {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 21px;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  color: currentColor;
+}
+.parametr-burger__icon {
+  position: relative;
+  display: block;
+  width: 50px;
+  height: 21px;
+  overflow: hidden;
+}
+.parametr-burger__stack {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 50px;
+  height: 21px;
+  display: block;
+  transition: transform 450ms cubic-bezier(0.7, 0, 0.2, 1);
+  will-change: transform;
+}
+.parametr-burger__stack--primary {
+  transform: translate3d(0, 0, 0);
+}
+.parametr-burger__stack--hover {
+  transform: translate3d(0, 100%, 0);
+}
+.parametr-burger:hover .parametr-burger__stack--primary,
+.parametr-burger:focus-visible .parametr-burger__stack--primary {
+  transform: translate3d(0, -100%, 0);
+}
+.parametr-burger:hover .parametr-burger__stack--hover,
+.parametr-burger:focus-visible .parametr-burger__stack--hover {
+  transform: translate3d(0, 0, 0);
+}
+.parametr-burger__stack::before,
+.parametr-burger__stack::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  display: block;
+  width: 50px;
+  height: 1px;
+  background: currentColor;
+}
+.parametr-burger__stack::before {
+  top: 6px;
+}
+.parametr-burger__stack::after {
+  top: 14px;
+}
+.parametr-burger__line {
+  display: none !important;
+}
+
+/* Open state — no icon animation, popup covers it anyway */
+.parametr-burger[data-open="true"] .parametr-burger__stack--primary,
+.parametr-burger[data-open="true"] .parametr-burger__stack--hover {
+  transition: none;
+}
+.parametr-burger[data-open="true"] .parametr-burger__stack--hover {
+  transform: translate3d(0, 100%, 0);
+}
+.parametr-burger[data-open="true"] .parametr-burger__stack--primary {
+  transform: translate3d(0, 0, 0);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Story ring segments are rendered as SVG in StoriesRow.tsx */
+
+
+/* Global pointer cursor for interactive elements */
+a[href],
+button:not(:disabled),
+[role="button"]:not([aria-disabled="true"]),
+label[for],
+summary,
+select {
+  cursor: pointer;
+}
+
+
+
+/* Parametr-style nav item hover — text slides up out, duplicate falls in from top */
+.nav-flip {
+  display: inline-block;
+  line-height: 1.38462;
+  overflow: hidden;
+  vertical-align: bottom;
+  cursor: pointer;
+  padding-bottom: 0;
+}
+.nav-flip__inner {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  line-height: inherit;
+  vertical-align: bottom;
+}
+.nav-flip__text {
+  display: inline-block;
+  transition: transform 450ms cubic-bezier(0.7, 0, 0.2, 1);
+  will-change: transform;
+}
+.nav-flip__text--hover {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translateY(140%);
+}
+.nav-flip:hover .nav-flip__text,
+.nav-flip:focus-visible .nav-flip__text {
+  transform: translateY(-140%);
+}
+.nav-flip:hover .nav-flip__text--hover,
+.nav-flip:focus-visible .nav-flip__text--hover {
+  transform: translateY(0);
+}
+
+.td-logo__barrel {
+  opacity: 1;
+}
+
+/* tdsgn-style link: underline swipes out to the right and back in from the left on hover */
+.line-link {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 4px;
+}
+.line-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: currentColor;
+  transform-origin: right center;
+  transform: scaleX(1);
+  transition: transform 450ms cubic-bezier(0.7, 0, 0.2, 1);
+}
+.line-link:hover::after,
+.line-link:focus-visible::after {
+  transform-origin: left center;
+  animation: line-link-swipe 700ms cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+@keyframes line-link-swipe {
+  0% { transform-origin: right center; transform: scaleX(1); }
+  50% { transform-origin: right center; transform: scaleX(0); }
+  50.01% { transform-origin: left center; transform: scaleX(0); }
+  100% { transform-origin: left center; transform: scaleX(1); }
+}
+
+/* Parametr dropdown clone motion */
+.parametr-header-trigger {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  color: currentColor;
+}
+
+.parametr-header-trigger.is-selected {
+  color: #9ca8ae;
+}
+
+
+.parametr-dropdown-backdrop {
+  background: rgb(24 24 24 / 70%);
+}
+.parametr-clone {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  overflow: visible;
+}
+.parametr-clone__content {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  min-width: 100%;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  text-align: left;
+}
+.parametr-clone__text {
+  position: relative;
+  display: inline-block;
+  clip-path: polygon(-100% -42.5%, 200% -42.5%, 200% 142.5%, -100% 142.5%);
+  transform: translateY(0);
+  transition:
+    transform 600ms cubic-bezier(0.55, 0, 0.1, 1),
+    clip-path 600ms cubic-bezier(0.55, 0, 0.1, 1);
+  will-change: transform, clip-path;
+}
+.parametr-clone__text--hover {
+  position: absolute;
+  left: 0;
+  clip-path: polygon(-100% -227.5%, 200% -227.5%, 200% -82.5%, -100% -82.5%);
+  transform: translateY(185%);
+}
+.parametr-clone:hover .parametr-clone__text,
+.parametr-clone:focus-visible .parametr-clone__text {
+  clip-path: polygon(-100% 142.5%, 200% 142.5%, 200% 327.5%, -100% 327.5%);
+  transform: translateY(-185%);
+}
+.parametr-clone:hover .parametr-clone__text--hover,
+.parametr-clone:focus-visible .parametr-clone__text--hover {
+  clip-path: polygon(-100% -42.5%, 200% -42.5%, 200% 142.5%, -100% 142.5%);
+  transform: translateY(0);
+}
+.parametr-clone__icon {
+  display: inline-flex;
+  margin-left: 8px;
+  margin-top: 1px;
+  line-height: 0;
+  transition: transform 400ms cubic-bezier(0.55, 0, 0.1, 1);
+  transform-origin: center;
+}
+
+
+.parametr-dropdown-content {
+  padding: 90px 0 clamp(36px, 2.35vw, 60px);
+}
+
+.parametr-dropdown-column {
+  width: 50%;
+  margin-left: auto;
+}
+.parametr-dropdown-list {
+  padding-top: clamp(3px, 3.52vw, 50px);
+  padding-bottom: 40px;
+}
+
+
+.parametr-dropdown-item {
+  border-bottom: 1px solid rgb(23 23 23 / 15%);
+  padding: 8px 0;
+}
+.parametr-dropdown-link {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 24px;
+  color: var(--color-foreground);
+  text-transform: uppercase;
+}
+
+.parametr-dropdown-link .parametr-clone__content {
+  padding: 10px 0;
+  font-size: clamp(26px, 1.40625vw, 36px);
+  font-weight: 500;
+  line-height: 1.11111;
+  letter-spacing: -0.02em;
+}
+.parametr-dropdown-num {
+  color: rgb(10 10 10 / 30%);
+  font-size: 14px;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+.parametr-dropdown-all {
+  margin-top: clamp(39px, 3.125vw, 80px);
+  min-height: 20px;
+  border: 1px solid var(--color-foreground);
+  border-radius: 999px;
+  padding: 2px 10px 1px;
+  color: var(--color-foreground);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.385;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 1279px) {
+  .parametr-dropdown-content {
+    padding-top: 90px;
+  }
+  .parametr-dropdown-column {
+    width: 100%;
+  }
+}
+
+
+
+/* Global click-press feedback — any interactive element quickly shrinks on active.
+   Kept in @layer base so component-level Tailwind transition utilities win. */
+@layer base {
+  a,
+  button,
+  [role="button"],
+  label[for],
+  summary,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"] {
+    transition: transform 0.1s ease-out;
+  }
+}
+a:active,
+button:active,
+[role="button"]:active,
+label[for]:active,
+summary:active,
+input[type="button"]:active,
+input[type="submit"]:active,
+input[type="reset"]:active {
+  transform: scale(0.97);
+}
+
+
+/* Scroll reveal — never linear, always on a bezier curve */
+.lv-reveal {
+  opacity: 0;
+  transform: translate3d(0, 72px, 0);
+  transition:
+    opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.lv-reveal-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .lv-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Links pointing to the page we're already on: no pointer, no click feedback */
+a[aria-current="page"] {
+  cursor: default;
+}
+a[aria-current="page"]:active {
+  transform: none !important;
+}
+
+/* Burger overlay: always pointer on buttons/links, no click-press animation */
+.lv-overlay a,
+.lv-overlay button {
+  cursor: pointer !important;
+}
+.lv-overlay a:active,
+.lv-overlay button:active {
+  transform: none !important;
+}
+
+
+/* Re-entry animation for filtered lists (tag switching) */
+@keyframes lv-appear-kf {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+.lv-appear {
+  animation: lv-appear-kf 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .lv-appear {
+    animation: none;
+  }
+}
+
+/* Astra Linux cover: scale up slightly so letterbox bars are hidden */
+.lv-cover-astra {
+  transform: scale(1.08);
+}
+.group:hover .lv-cover-astra {
+  transform: scale(1.12);
+}
+
+/* FESCO cover: barely-there bluish vignette that matches the video tone */
+.lv-cover-dalreftrans::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow: inset 0 0 100px rgba(35, 65, 95, 0.10);
+  background: radial-gradient(ellipse at center, transparent 55%, rgba(40, 75, 115, 0.08) 100%);
+}
+
+@keyframes lv-spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ------------------------------------------------------------------
+   Proportional desktop scaling.
+   The layout is authored against a 2560px-wide canvas. On narrower
+   desktops we scale the whole canvas down proportionally instead of
+   re-flowing it, so 1920 / 1440 / laptop screens keep the same
+   composition. Phones/tablets (<1024px) keep the native responsive
+   layout and are never zoomed.
+------------------------------------------------------------------- */
+@media (min-width: 1024px) and (max-width: 1439.98px) {
+  html { zoom: 0.66; }
+}
+@media (min-width: 1440px) and (max-width: 1919.98px) {
+  html { zoom: 0.72; }
+}
+@media (min-width: 1920px) and (max-width: 2199.98px) {
+  html { zoom: 0.82; }
+}
+
+/* ------------------------------------------------------------------
+   Mobile (phones). Separate adaptive pass: no zoom, tighter type scale,
+   and no horizontal page overflow from off-canvas panels.
+------------------------------------------------------------------- */
+html, body {
+  overflow-x: clip;
+}
+
+@media (max-width: 767.98px) {
+  .lv-m-hero-title { font-size: clamp(30px, 8.2vw, 38px) !important; line-height: 1.06 !important; }
+  .lv-m-hero-lead { font-size: 15px !important; line-height: 1.4 !important; }
+}
+
+
+/* ------------------------------------------------------------------
+   Minimum readable type: nothing below 14px anywhere on the site.
+------------------------------------------------------------------- */
+@media (max-device-width: 1919.98px) {
+  .text-xs,
+  .text-sm,
+  .text-\[9px\],
+  .text-\[10px\],
+  .text-\[11px\],
+  .text-\[12px\],
+  .text-\[13px\],
+  .text-\[14px\],
+  .text-\[15px\] {
+    font-size: 16px !important;
+    line-height: 1.35;
+  }
+
+  [style*="font-size: 9px"],
+  [style*="font-size: 10px"],
+  [style*="font-size: 11px"],
+  [style*="font-size: 12px"],
+  [style*="font-size: 13px"],
+  [style*="font-size: 14px"],
+  [style*="font-size: 15px"] {
+    font-size: 16px !important;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Laptops and below (<1920px) — targeted adaptive fixes.
+   NB: these bands are html { zoom }-ed, so vw/vh math is divided by
+   the zoom factor to land on real on-screen sizes.
+------------------------------------------------------------------- */
+@media (max-device-width: 1919.98px) {
+  .lv-story-cap { font-size: 16px !important; line-height: 1.3 !important; }
+  .lv-footer-baseline, .lv-footer-baseline p, .lv-footer-baseline a { font-size: 16px !important; line-height: 1.35 !important; }
+  .lv-case-card { width: 95% !important; }
+  .lv-br { display: none !important; }
+}
+
+@media (min-device-width: 768px) and (max-device-width: 1919.98px) {
+  .lv-tiles-grid { width: 118% !important; height: 118% !important; }
+  .lv-client-logo { height: 60px !important; max-width: 195px !important; }
+  .lv-media-scroller { gap: 4rem !important; }
+}
+
+/* laptop band — zoom 0.66 */
+@media (min-device-width: 1024px) and (max-device-width: 1439.98px) {
+  .lv-tiles { height: calc(80vh / 0.66) !important; }
+  .lv-media-card { width: calc((100vw / 0.66 - 3rem - 8rem) / 2.1) !important; }
+}
+/* 1440–1919 band — zoom 0.72 */
+@media (min-device-width: 1440px) and (max-device-width: 1919.98px) {
+  .lv-tiles { height: calc(80vh / 0.72) !important; }
+  .lv-media-card { width: calc((100vw / 0.72 - 3rem - 8rem) / 2.1) !important; }
+}
+/* tablets — no zoom */
+@media (min-device-width: 768px) and (max-device-width: 1023.98px) {
+  .lv-tiles { height: 80vh !important; }
+  .lv-media-card { width: calc((100vw - 3rem - 8rem) / 2.1) !important; }
+}
+
+/* Large displays keep the original 2560px composition, even when the app is
+   rendered inside a narrow/hidden editor iframe. */
+@media (min-device-width: 1920px) {
+  .lv-case-card { width: 85% !important; }
+  .lv-tiles { height: 90vh !important; }
+  .lv-tiles-grid { width: 150% !important; height: 130% !important; }
+  .lv-client-logo { height: 40px !important; max-width: 130px !important; }
+  .lv-media-scroller { gap: 6rem !important; }
+  .lv-media-card { width: calc((100vw - 3rem - 12rem) / 2.1) !important; }
+  .lv-br { display: initial !important; }
+}
+
+/* 1920–2199 band — html zoom 0.82, so divide vw to match real on-screen sizes */
+@media (min-width: 1920px) and (max-width: 2199.98px) {
+  .lv-media-card.lv-media-card { width: calc((100vw / 0.82 - 3rem - 12rem) / 2.1) !important; }
+}
+
+/* Кейсы без блока автора: заголовок и подпись занимают 80% ширины
+   на больших экранах, на ноутбуках и мобильных — всю ширину. */
+.lv-case-textblock { max-width: 100%; }
+@media (min-device-width: 1920px) {
+  .lv-case-textblock { max-width: 80%; }
+}
+
+/* Полноэкранный просмотр сторис (карусель как в Instagram / ochen.digital) */
+.lv-stories-viewer {
+  --st-h: 82vh;
+  --st-w: calc(var(--st-h) * 9 / 16);
+  --st-gap: calc(var(--st-w) * 0.12);
+}
+@media (max-width: 768px) {
+  .lv-stories-viewer { --st-h: 100dvh; --st-w: 100vw; --st-gap: 0px; }
+}
+
+.lv-story-slide {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  filter: brightness(1);
+}
+.lv-story-slide[data-active="false"] { filter: brightness(0.2); }
+.lv-story-slide[data-active="false"]:hover { filter: brightness(1); }
