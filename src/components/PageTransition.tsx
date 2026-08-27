@@ -52,7 +52,7 @@ export function PageTransition() {
     // otherwise these attribute writes show up as hydration mismatches.
     let observer: MutationObserver | undefined;
     let unsub: (() => void) | undefined;
-    const cancel = whenHydrated(router, () => {
+    const cancel = whenHydrated(() => {
       mark();
       unsub = router.subscribe("onRendered", () => {
         requestAnimationFrame(mark);
