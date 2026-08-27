@@ -9,33 +9,23 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as IndexRouteImport } from './routes/index'
-import { Route as AboutRouteImport } from './routes/about'
-import { Route as AwardsRouteImport } from './routes/awards'
-import { Route as ContactsRouteImport } from './routes/contacts'
 import { Route as PreloaderRouteImport } from './routes/preloader'
-import { Route as BlogIndexRouteImport } from './routes/blog.index'
-import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
-import { Route as BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRouteImport } from './routes/blog.uluchshili-zakaznuyu-razrabotku-provaliv-product'
+import { Route as ContactsRouteImport } from './routes/contacts'
+import { Route as AwardsRouteImport } from './routes/awards'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as IndexRouteImport } from './routes/index'
 import { Route as CasesIndexRouteImport } from './routes/cases.index'
-import { Route as CasesDalreftransRouteImport } from './routes/cases.dalreftrans'
-import { Route as CasesRudnRouteImport } from './routes/cases.rudn'
-import { Route as CasesS7RouteImport } from './routes/cases.s7'
+import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as CasesTishinaRouteImport } from './routes/cases.tishina'
+import { Route as CasesS7RouteImport } from './routes/cases.s7'
+import { Route as CasesRudnRouteImport } from './routes/cases.rudn'
+import { Route as CasesDalreftransRouteImport } from './routes/cases.dalreftrans'
+import { Route as BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRouteImport } from './routes/blog.uluchshili-zakaznuyu-razrabotku-provaliv-product'
+import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AboutRoute = AboutRouteImport.update({
-  id: '/about',
-  path: '/about',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AwardsRoute = AwardsRouteImport.update({
-  id: '/awards',
-  path: '/awards',
+const PreloaderRoute = PreloaderRouteImport.update({
+  id: '/preloader',
+  path: '/preloader',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContactsRoute = ContactsRouteImport.update({
@@ -43,9 +33,24 @@ const ContactsRoute = ContactsRouteImport.update({
   path: '/contacts',
   getParentRoute: () => rootRouteImport,
 } as any)
-const PreloaderRoute = PreloaderRouteImport.update({
-  id: '/preloader',
-  path: '/preloader',
+const AwardsRoute = AwardsRouteImport.update({
+  id: '/awards',
+  path: '/awards',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CasesIndexRoute = CasesIndexRouteImport.update({
+  id: '/cases/',
+  path: '/cases/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
@@ -53,9 +58,24 @@ const BlogIndexRoute = BlogIndexRouteImport.update({
   path: '/blog/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const BlogSlugRoute = BlogSlugRouteImport.update({
-  id: '/blog/$slug',
-  path: '/blog/$slug',
+const CasesTishinaRoute = CasesTishinaRouteImport.update({
+  id: '/cases/tishina',
+  path: '/cases/tishina',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CasesS7Route = CasesS7RouteImport.update({
+  id: '/cases/s7',
+  path: '/cases/s7',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CasesRudnRoute = CasesRudnRouteImport.update({
+  id: '/cases/rudn',
+  path: '/cases/rudn',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CasesDalreftransRoute = CasesDalreftransRouteImport.update({
+  id: '/cases/dalreftrans',
+  path: '/cases/dalreftrans',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute =
@@ -64,29 +84,9 @@ const BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute =
     path: '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product',
     getParentRoute: () => rootRouteImport,
   } as any)
-const CasesIndexRoute = CasesIndexRouteImport.update({
-  id: '/cases/',
-  path: '/cases/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CasesDalreftransRoute = CasesDalreftransRouteImport.update({
-  id: '/cases/dalreftrans',
-  path: '/cases/dalreftrans',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CasesRudnRoute = CasesRudnRouteImport.update({
-  id: '/cases/rudn',
-  path: '/cases/rudn',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CasesS7Route = CasesS7RouteImport.update({
-  id: '/cases/s7',
-  path: '/cases/s7',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CasesTishinaRoute = CasesTishinaRouteImport.update({
-  id: '/cases/tishina',
-  path: '/cases/tishina',
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -202,25 +202,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/about': {
-      id: '/about'
-      path: '/about'
-      fullPath: '/about'
-      preLoaderRoute: typeof AboutRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/awards': {
-      id: '/awards'
-      path: '/awards'
-      fullPath: '/awards'
-      preLoaderRoute: typeof AwardsRouteImport
+    '/preloader': {
+      id: '/preloader'
+      path: '/preloader'
+      fullPath: '/preloader'
+      preLoaderRoute: typeof PreloaderRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contacts': {
@@ -230,32 +216,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/preloader': {
-      id: '/preloader'
-      path: '/preloader'
-      fullPath: '/preloader'
-      preLoaderRoute: typeof PreloaderRouteImport
+    '/awards': {
+      id: '/awards'
+      path: '/awards'
+      fullPath: '/awards'
+      preLoaderRoute: typeof AwardsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/blog/': {
-      id: '/blog/'
-      path: '/blog'
-      fullPath: '/blog/'
-      preLoaderRoute: typeof BlogIndexRouteImport
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/blog/$slug': {
-      id: '/blog/$slug'
-      path: '/blog/$slug'
-      fullPath: '/blog/$slug'
-      preLoaderRoute: typeof BlogSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product': {
-      id: '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
-      path: '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
-      fullPath: '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
-      preLoaderRoute: typeof BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cases/': {
@@ -265,18 +244,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CasesIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/cases/dalreftrans': {
-      id: '/cases/dalreftrans'
-      path: '/cases/dalreftrans'
-      fullPath: '/cases/dalreftrans'
-      preLoaderRoute: typeof CasesDalreftransRouteImport
+    '/blog/': {
+      id: '/blog/'
+      path: '/blog'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/cases/rudn': {
-      id: '/cases/rudn'
-      path: '/cases/rudn'
-      fullPath: '/cases/rudn'
-      preLoaderRoute: typeof CasesRudnRouteImport
+    '/cases/tishina': {
+      id: '/cases/tishina'
+      path: '/cases/tishina'
+      fullPath: '/cases/tishina'
+      preLoaderRoute: typeof CasesTishinaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cases/s7': {
@@ -286,11 +265,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CasesS7RouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/cases/tishina': {
-      id: '/cases/tishina'
-      path: '/cases/tishina'
-      fullPath: '/cases/tishina'
-      preLoaderRoute: typeof CasesTishinaRouteImport
+    '/cases/rudn': {
+      id: '/cases/rudn'
+      path: '/cases/rudn'
+      fullPath: '/cases/rudn'
+      preLoaderRoute: typeof CasesRudnRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cases/dalreftrans': {
+      id: '/cases/dalreftrans'
+      path: '/cases/dalreftrans'
+      fullPath: '/cases/dalreftrans'
+      preLoaderRoute: typeof CasesDalreftransRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product': {
+      id: '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
+      path: '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
+      fullPath: '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
+      preLoaderRoute: typeof BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
