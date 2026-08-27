@@ -108,6 +108,12 @@ export function Header() {
     isActive(label) ? "text-[#9ca8ae]" : transparentMode ? "text-white" : "text-foreground";
 
 
+  // Header lives inside every page subtree, so its mount effect is a reliable
+  // "this route has finished hydrating" signal for root-level DOM effects.
+  useEffect(() => {
+    markHydrated();
+  }, []);
+
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
     return () => {
