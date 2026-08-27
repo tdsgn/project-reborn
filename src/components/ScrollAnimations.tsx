@@ -455,7 +455,7 @@ export function ScrollAnimations() {
         el.style.transitionDelay = "";
       });
     };
-  }, [pathname]);
+  }, [pathname, router]);
 
   return null;
 }
