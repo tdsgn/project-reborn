@@ -333,13 +333,15 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
   return (
     <article className="lv-case-card mx-auto flex w-[95%] flex-col">
       {(() => {
-        const Wrapper: any = (c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans") ? Link : "a";
+        const Wrapper: any = (c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" || c.id === "alfacapital") ? Link : "a";
         const wrapperProps: any = 
           c.id === "tishina" ? { to: "/cases/tishina" } : 
           c.id === "rudn" ? { to: "/cases/rudn" } : 
           c.id === "s7" ? { to: "/cases/s7" } : 
           c.id === "dalreftrans" ? { to: "/cases/dalreftrans" } : 
+          c.id === "alfacapital" ? { to: "/cases/alfacapital" } : 
           { href: `#case-${c.id}` };
+
         return (
           <Wrapper
             {...wrapperProps}

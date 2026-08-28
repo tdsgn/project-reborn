@@ -20,6 +20,7 @@ import { Route as CasesTishinaRouteImport } from './routes/cases.tishina'
 import { Route as CasesS7RouteImport } from './routes/cases.s7'
 import { Route as CasesRudnRouteImport } from './routes/cases.rudn'
 import { Route as CasesDalreftransRouteImport } from './routes/cases.dalreftrans'
+import { Route as CasesAlfacapitalRouteImport } from './routes/cases.alfacapital'
 import { Route as BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRouteImport } from './routes/blog.uluchshili-zakaznuyu-razrabotku-provaliv-product'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 
@@ -78,6 +79,11 @@ const CasesDalreftransRoute = CasesDalreftransRouteImport.update({
   path: '/cases/dalreftrans',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CasesAlfacapitalRoute = CasesAlfacapitalRouteImport.update({
+  id: '/cases/alfacapital',
+  path: '/cases/alfacapital',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute =
   BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRouteImport.update({
     id: '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product',
@@ -98,6 +104,7 @@ export interface FileRoutesByFullPath {
   '/preloader': typeof PreloaderRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product': typeof BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute
+  '/cases/alfacapital': typeof CasesAlfacapitalRoute
   '/cases/dalreftrans': typeof CasesDalreftransRoute
   '/cases/rudn': typeof CasesRudnRoute
   '/cases/s7': typeof CasesS7Route
@@ -113,6 +120,7 @@ export interface FileRoutesByTo {
   '/preloader': typeof PreloaderRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product': typeof BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute
+  '/cases/alfacapital': typeof CasesAlfacapitalRoute
   '/cases/dalreftrans': typeof CasesDalreftransRoute
   '/cases/rudn': typeof CasesRudnRoute
   '/cases/s7': typeof CasesS7Route
@@ -129,6 +137,7 @@ export interface FileRoutesById {
   '/preloader': typeof PreloaderRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product': typeof BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute
+  '/cases/alfacapital': typeof CasesAlfacapitalRoute
   '/cases/dalreftrans': typeof CasesDalreftransRoute
   '/cases/rudn': typeof CasesRudnRoute
   '/cases/s7': typeof CasesS7Route
@@ -146,6 +155,7 @@ export interface FileRouteTypes {
     | '/preloader'
     | '/blog/$slug'
     | '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
+    | '/cases/alfacapital'
     | '/cases/dalreftrans'
     | '/cases/rudn'
     | '/cases/s7'
@@ -161,6 +171,7 @@ export interface FileRouteTypes {
     | '/preloader'
     | '/blog/$slug'
     | '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
+    | '/cases/alfacapital'
     | '/cases/dalreftrans'
     | '/cases/rudn'
     | '/cases/s7'
@@ -176,6 +187,7 @@ export interface FileRouteTypes {
     | '/preloader'
     | '/blog/$slug'
     | '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
+    | '/cases/alfacapital'
     | '/cases/dalreftrans'
     | '/cases/rudn'
     | '/cases/s7'
@@ -192,6 +204,7 @@ export interface RootRouteChildren {
   PreloaderRoute: typeof PreloaderRoute
   BlogSlugRoute: typeof BlogSlugRoute
   BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute: typeof BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute
+  CasesAlfacapitalRoute: typeof CasesAlfacapitalRoute
   CasesDalreftransRoute: typeof CasesDalreftransRoute
   CasesRudnRoute: typeof CasesRudnRoute
   CasesS7Route: typeof CasesS7Route
@@ -279,6 +292,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CasesDalreftransRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cases/alfacapital': {
+      id: '/cases/alfacapital'
+      path: '/cases/alfacapital'
+      fullPath: '/cases/alfacapital'
+      preLoaderRoute: typeof CasesAlfacapitalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product': {
       id: '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
       path: '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
@@ -305,6 +325,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogSlugRoute: BlogSlugRoute,
   BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute:
     BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute,
+  CasesAlfacapitalRoute: CasesAlfacapitalRoute,
   CasesDalreftransRoute: CasesDalreftransRoute,
   CasesRudnRoute: CasesRudnRoute,
   CasesS7Route: CasesS7Route,
