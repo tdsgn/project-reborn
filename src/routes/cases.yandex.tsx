@@ -189,7 +189,7 @@ function YandexCase() {
                 </h2>
               </ScrollReveal>
             </div>
-            <div className="md:col-span-8">
+            <div className="md:col-span-8 md:pt-[36px]">
               <ScrollReveal direction="up">
                 <div
                   className="space-y-12 text-black/80"
