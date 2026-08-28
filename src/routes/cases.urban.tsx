@@ -236,8 +236,8 @@ function UrbanCase() {
         <section className="px-8 pb-24 md:px-12 md:pb-40">
           <ScrollReveal direction="up">
             <div className="w-full md:w-[80%] mx-auto grid grid-cols-1 gap-12">
-              <img src={hero1.url} alt="Главный экран сайта Urban Development" className="lv-urban-shot w-full" />
-              <img src={hero2.url} alt="Блок услуг компании Urban Development" className="lv-urban-shot w-full" />
+              <img src={hero1.url} alt="Главный экран сайта Urban Development" className="lv-urban-shot-wide w-full" />
+              <img src={hero2.url} alt="Блок услуг компании Urban Development" className="lv-urban-shot-wide w-full" />
             </div>
           </ScrollReveal>
         </section>
@@ -403,9 +403,9 @@ function UrbanCase() {
           <div className="w-full md:w-[80%] mx-auto">
             <ScrollReveal direction="up">
               <div className="grid grid-cols-1 gap-12">
-                <img src={stage1.url} alt="Раздел услуг сайта Urban Development" className="lv-urban-shot w-full" />
-                <img src={stage2.url} alt="Раздел для инвесторов с финансовыми моделями" className="lv-urban-shot w-full" />
-                <img src={stage3.url} alt="Кейсы объектов и результаты реновации" className="lv-urban-shot w-full" />
+                <img src={stage1.url} alt="Раздел услуг сайта Urban Development" className="lv-urban-shot-wide w-full" />
+                <img src={stage2.url} alt="Раздел для инвесторов с финансовыми моделями" className="lv-urban-shot-wide w-full" />
+                <img src={stage3.url} alt="Кейсы объектов и результаты реновации" className="lv-urban-shot-wide w-full" />
               </div>
             </ScrollReveal>
           </div>
