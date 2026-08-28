@@ -17,9 +17,13 @@ import book2 from "@/assets/cases/vtb/book-2.png.asset.json";
 import book3 from "@/assets/cases/vtb/book-3.png.asset.json";
 import i07 from "@/assets/cases/vtb/vtb-07.jpg.asset.json";
 import i08 from "@/assets/cases/vtb/vtb-08.jpg.asset.json";
-import i09 from "@/assets/cases/vtb/vtb-09.jpg.asset.json";
-import i10 from "@/assets/cases/vtb/vtb-10.jpg.asset.json";
-import i11 from "@/assets/cases/vtb/vtb-11.jpg.asset.json";
+import story1 from "@/assets/cases/vtb/story-1.png.asset.json";
+import story2 from "@/assets/cases/vtb/story-2.png.asset.json";
+import story3 from "@/assets/cases/vtb/story-3.png.asset.json";
+import info1 from "@/assets/cases/vtb/info-1.png.asset.json";
+import info1blob from "@/assets/cases/vtb/info-1-blob.png.asset.json";
+import info2 from "@/assets/cases/vtb/info-2.png.asset.json";
+import info2blob from "@/assets/cases/vtb/info-2-blob.png.asset.json";
 
 
 export const Route = createFileRoute("/cases/vtb")({
@@ -338,8 +342,13 @@ function VtbCase() {
               text="Каждую рубрику пересобрали под вертикаль 9:16: меняются сетка и порядок блоков, но узнаваемость макета сохраняется."
             />
             <ScrollReveal direction="up">
-              <img src={i09.url} alt="Адаптация макетов ВТБ Капитал под Instagram Stories" className="mt-20 w-full" />
+              <div className="mt-20 grid grid-cols-1 gap-8 sm:grid-cols-3 md:gap-12">
+                <img src={story1.url} alt="Сторис ВТБ Капитал: цифра дня с вертикальным имиджем" className="w-full" />
+                <img src={story2.url} alt="Сторис ВТБ Капитал: цифра дня с предметной фотографией" className="w-full" />
+                <img src={story3.url} alt="Сторис ВТБ Капитал: типографический вариант с крупной цифрой" className="w-full" />
+              </div>
             </ScrollReveal>
+
           </div>
         </section>
 
@@ -352,8 +361,12 @@ function VtbCase() {
               text="Формат для сравнения показателей: строгая сетка, светлые пиктограммы и ряды значений. Проработали два стиля иконок — геометрический и с мягкими «каплями» подложек."
             />
             <ScrollReveal direction="up">
-              <img src={i10.url} alt="Инфографика для соцсетей ВТБ Капитал" className="mt-20 w-full" />
-              <img src={i11.url} alt="Второй вариант инфографики с мягкими подложками иконок" className="mt-8 md:mt-12 w-full" />
+              <div className="mt-20 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
+                <img src={info1.url} alt="Инфографика по объёму инвестиций: плоские пиктограммы" className="w-full" />
+                <img src={info1blob.url} alt="Та же инфографика с мягкими «каплями» подложек под иконками" className="w-full" />
+                <img src={info2.url} alt="Инфографика по отраслям: плоские пиктограммы" className="w-full" />
+                <img src={info2blob.url} alt="Инфографика по отраслям с подложками под иконками" className="w-full" />
+              </div>
             </ScrollReveal>
           </div>
         </section>
