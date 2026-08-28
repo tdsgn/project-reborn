@@ -23,6 +23,7 @@ import { Route as CasesUrbanRouteImport } from './routes/cases.urban'
 import { Route as CasesTishinaRouteImport } from './routes/cases.tishina'
 import { Route as CasesS7RouteImport } from './routes/cases.s7'
 import { Route as CasesRudnRouteImport } from './routes/cases.rudn'
+import { Route as CasesNeostackRouteImport } from './routes/cases.neostack'
 import { Route as CasesDalreftransRouteImport } from './routes/cases.dalreftrans'
 import { Route as CasesAlfacapitalRouteImport } from './routes/cases.alfacapital'
 import { Route as BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRouteImport } from './routes/blog.uluchshili-zakaznuyu-razrabotku-provaliv-product'
@@ -98,6 +99,11 @@ const CasesRudnRoute = CasesRudnRouteImport.update({
   path: '/cases/rudn',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CasesNeostackRoute = CasesNeostackRouteImport.update({
+  id: '/cases/neostack',
+  path: '/cases/neostack',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CasesDalreftransRoute = CasesDalreftransRouteImport.update({
   id: '/cases/dalreftrans',
   path: '/cases/dalreftrans',
@@ -130,6 +136,7 @@ export interface FileRoutesByFullPath {
   '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product': typeof BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute
   '/cases/alfacapital': typeof CasesAlfacapitalRoute
   '/cases/dalreftrans': typeof CasesDalreftransRoute
+  '/cases/neostack': typeof CasesNeostackRoute
   '/cases/rudn': typeof CasesRudnRoute
   '/cases/s7': typeof CasesS7Route
   '/cases/tishina': typeof CasesTishinaRoute
@@ -150,6 +157,7 @@ export interface FileRoutesByTo {
   '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product': typeof BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute
   '/cases/alfacapital': typeof CasesAlfacapitalRoute
   '/cases/dalreftrans': typeof CasesDalreftransRoute
+  '/cases/neostack': typeof CasesNeostackRoute
   '/cases/rudn': typeof CasesRudnRoute
   '/cases/s7': typeof CasesS7Route
   '/cases/tishina': typeof CasesTishinaRoute
@@ -171,6 +179,7 @@ export interface FileRoutesById {
   '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product': typeof BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute
   '/cases/alfacapital': typeof CasesAlfacapitalRoute
   '/cases/dalreftrans': typeof CasesDalreftransRoute
+  '/cases/neostack': typeof CasesNeostackRoute
   '/cases/rudn': typeof CasesRudnRoute
   '/cases/s7': typeof CasesS7Route
   '/cases/tishina': typeof CasesTishinaRoute
@@ -193,6 +202,7 @@ export interface FileRouteTypes {
     | '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
     | '/cases/alfacapital'
     | '/cases/dalreftrans'
+    | '/cases/neostack'
     | '/cases/rudn'
     | '/cases/s7'
     | '/cases/tishina'
@@ -213,6 +223,7 @@ export interface FileRouteTypes {
     | '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
     | '/cases/alfacapital'
     | '/cases/dalreftrans'
+    | '/cases/neostack'
     | '/cases/rudn'
     | '/cases/s7'
     | '/cases/tishina'
@@ -233,6 +244,7 @@ export interface FileRouteTypes {
     | '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
     | '/cases/alfacapital'
     | '/cases/dalreftrans'
+    | '/cases/neostack'
     | '/cases/rudn'
     | '/cases/s7'
     | '/cases/tishina'
@@ -254,6 +266,7 @@ export interface RootRouteChildren {
   BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute: typeof BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute
   CasesAlfacapitalRoute: typeof CasesAlfacapitalRoute
   CasesDalreftransRoute: typeof CasesDalreftransRoute
+  CasesNeostackRoute: typeof CasesNeostackRoute
   CasesRudnRoute: typeof CasesRudnRoute
   CasesS7Route: typeof CasesS7Route
   CasesTishinaRoute: typeof CasesTishinaRoute
@@ -365,6 +378,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CasesRudnRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cases/neostack': {
+      id: '/cases/neostack'
+      path: '/cases/neostack'
+      fullPath: '/cases/neostack'
+      preLoaderRoute: typeof CasesNeostackRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/cases/dalreftrans': {
       id: '/cases/dalreftrans'
       path: '/cases/dalreftrans'
@@ -407,6 +427,7 @@ const rootRouteChildren: RootRouteChildren = {
     BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute,
   CasesAlfacapitalRoute: CasesAlfacapitalRoute,
   CasesDalreftransRoute: CasesDalreftransRoute,
+  CasesNeostackRoute: CasesNeostackRoute,
   CasesRudnRoute: CasesRudnRoute,
   CasesS7Route: CasesS7Route,
   CasesTishinaRoute: CasesTishinaRoute,
