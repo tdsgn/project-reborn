@@ -143,7 +143,7 @@ export function Header() {
             className="parametr-burger"
             data-open={open}
           >
-            <Menu className="h-7 w-7 transition-transform duration-300 group-hover:scale-110" strokeWidth={1.5} aria-hidden="true" />
+            <Menu className="h-7 w-7 transition-transform duration-300 hover:scale-110" strokeWidth={1.5} aria-hidden="true" />
           </button>
         </div>
 
@@ -249,7 +249,7 @@ export function Header() {
               className="parametr-burger"
               data-open={open}
             >
-              <Menu className="h-7 w-7 transition-transform duration-300 group-hover:scale-110" strokeWidth={1.5} aria-hidden="true" />
+              <Menu className="h-7 w-7 transition-transform duration-300 hover:scale-110" strokeWidth={1.5} aria-hidden="true" />
             </button>
           </div>
         </div>
