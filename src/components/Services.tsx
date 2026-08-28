@@ -226,12 +226,12 @@ export function Services() {
           .map(
             (_, i) => `
           [data-svc-item="${i}"] {
-            height: calc(100vh - ${NAV_H_SM + i * HEADER_H_SM}px + 320px);
+            height: calc(100vh - ${NAV_H_SM + i * HEADER_H_SM}px + ${i === services.length - 1 ? 440 : 320}px);
             overflow: hidden;
           }
           @media (min-width: 768px) {
             [data-svc-item="${i}"] {
-              height: calc(100vh - ${NAV_H + i * HEADER_H}px + 260px);
+              height: calc(100vh - ${NAV_H + i * HEADER_H}px + ${i === services.length - 1 ? 400 : 260}px);
             }
           }
         `,
