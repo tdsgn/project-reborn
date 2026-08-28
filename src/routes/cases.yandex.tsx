@@ -14,6 +14,17 @@ import img7 from "@/assets/cases/yandex/7.png.asset.json";
 import img8 from "@/assets/cases/yandex/8.png.asset.json";
 import img9 from "@/assets/cases/yandex/9.png.asset.json";
 import img10 from "@/assets/cases/yandex/10.png.asset.json";
+import img23 from "@/assets/cases/yandex/2_3.png.asset.json";
+import img4 from "@/assets/cases/yandex/4.png.asset.json";
+import c1 from "@/assets/cases/yandex/5.1.png.asset.json";
+import c2 from "@/assets/cases/yandex/5.2.png.asset.json";
+import c3 from "@/assets/cases/yandex/5.3.png.asset.json";
+import c4 from "@/assets/cases/yandex/5.4.png.asset.json";
+import v1 from "@/assets/cases/yandex/5.2_1.png.asset.json";
+import v2 from "@/assets/cases/yandex/5.2_2.png.asset.json";
+import v3 from "@/assets/cases/yandex/5.2_3.png.asset.json";
+import v4 from "@/assets/cases/yandex/5.2_4.png.asset.json";
+
 
 export const Route = createFileRoute("/cases/yandex")({
   head: () => ({
@@ -151,18 +162,19 @@ function YandexCase() {
         </section>
 
         {/* HERO VIDEO */}
-        <section className="pb-24 md:pb-40">
+        <section className="px-8 pb-24 md:px-12 md:pb-40">
           <ScrollReveal direction="up">
-            <div className="relative w-full aspect-[16/9] md:aspect-[21/9] overflow-hidden bg-neutral-100">
+            <div className="relative mx-auto w-full max-w-[980px] aspect-[5/4] overflow-hidden bg-neutral-100">
               <CoverVideo
                 mp4={CASE_MEDIA.yandex.mp4}
                 webm={CASE_MEDIA.yandex.webm}
                 poster={CASE_MEDIA.yandex.poster}
-                className="h-full w-full object-cover"
+                className="h-full w-full object-contain"
               />
             </div>
           </ScrollReveal>
         </section>
+
 
         {/* CLIENT & TASK */}
         <section className="px-8 py-40 md:px-12 md:py-64">
@@ -227,7 +239,7 @@ function YandexCase() {
         {/* QUOTE */}
         <section className="px-8 py-32 md:px-12 md:py-48 border-t border-black/10">
           <ScrollReveal direction="up">
-            <div className="mx-auto flex w-full flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%]">
+            <div className="flex w-full max-w-[720px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
               <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
                 <img src={byName("Дмитрий").photo} alt="Дмитрий" className="h-full w-full object-cover object-top scale-110" />
               </div>
@@ -295,6 +307,8 @@ function YandexCase() {
               <div className="mt-20 grid grid-cols-1 gap-8 md:gap-12">
                 <img src={img9.url} alt="Рекламный пост: настройте приём платежей под свой бизнес" className="w-full" />
                 <img src={img6.url} alt="Рекламный пост: настройте рекламу за несколько минут" className="w-full" />
+                <img src={img23.url} alt="Пост-подборка: три сервиса для тех, кто работает без бухгалтера" className="w-full" />
+
               </div>
             </ScrollReveal>
           </div>
@@ -318,10 +332,54 @@ function YandexCase() {
               <div className="mt-20 grid grid-cols-1 gap-8 md:gap-12">
                 <img src={img1.url} alt="Креатив: 37,6% сайтов рунета принимают платежи через Яндекс.Кассу" className="w-full" />
                 <img src={img8.url} alt="Креатив: 55% продавцов отметили рост доли продаж в социальных каналах" className="w-full" />
+                <img src={img4.url} alt="Инфографика: с каких устройств чаще всего делают покупки в интернете" className="w-full" />
               </div>
             </ScrollReveal>
           </div>
         </section>
+
+        {/* CAROUSELS */}
+        <section className="px-8 py-40 md:px-12 md:py-64 border-t border-black/10 bg-neutral-50">
+          <div className="w-full md:w-[80%] mx-auto">
+            <ScrollReveal direction="up">
+              <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
+                этап 5
+              </span>
+              <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                Карусели для&nbsp;соцсетей
+              </h2>
+              <p
+                className="mt-12 max-w-3xl text-black/70"
+                style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
+              >
+                Отдельный формат для&nbsp;длинных историй: обложка задаёт вопрос, а&nbsp;следующие слайды раскрывают его по&nbsp;шагам.
+                Единая сетка, крупная типографика и&nbsp;сквозной сюжет с&nbsp;курсорами связывают карточки в&nbsp;цельную ленту.
+              </p>
+            </ScrollReveal>
+
+            <ScrollReveal direction="up">
+              <div className="mt-20 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+                <img src={c1.url} alt="Обложка карусели: три причины, по которым клиент уходит без покупки" className="w-full" />
+                <img src={c2.url} alt="Слайд карусели: пришёл за одним товаром, но не вписался в бюджет" className="w-full" />
+                <img src={c3.url} alt="Слайд карусели: нашёл, что искал, но оказалось дороже" className="w-full" />
+                <img src={c4.url} alt="Слайд карусели: пришёл прицениться, а покупку отложил до зарплаты" className="w-full" />
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal direction="up">
+              <p className="mt-24 mb-12 text-black/40 uppercase" style={{ fontSize: "14px", fontWeight: 500, letterSpacing: "0.2em" }}>
+                Вертикальные адаптации для сторис
+              </p>
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+                <img src={v1.url} alt="Вертикальная адаптация слайда с репликой клиента" className="w-full" />
+                <img src={v2.url} alt="Вертикальная адаптация слайда с банковскими картами" className="w-full" />
+                <img src={v3.url} alt="Вертикальная адаптация слайда с монетой и смартфоном" className="w-full" />
+                <img src={v4.url} alt="Вертикальная адаптация слайда с копилкой" className="w-full" />
+              </div>
+            </ScrollReveal>
+          </div>
+        </section>
+
 
         {/* TASKS DONE */}
         <section className="bg-neutral-900 text-white px-8 py-40 md:px-12 md:py-80 overflow-hidden border-t border-black/10">
