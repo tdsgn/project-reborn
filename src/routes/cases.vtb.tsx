@@ -368,8 +368,6 @@ function VtbCase() {
                 <img src={info2blob.url} alt="Инфографика по отраслям с подложками под иконками" className="w-full" />
               </div>
             </ScrollReveal>
-
-            </ScrollReveal>
           </div>
         </section>
 
