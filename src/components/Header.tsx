@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useRouterState } from "@tanstack/react-router";
-import { Instagram, Facebook, Send, MessageCircle, Menu } from "lucide-react";
+import { Instagram, Facebook, Send, MessageCircle } from "lucide-react";
 import { markHydrated } from "@/lib/hydration";
 import { Logo } from "./Logo";
 
