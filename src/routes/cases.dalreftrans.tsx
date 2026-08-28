@@ -15,6 +15,13 @@ import dsLong1 from "@/assets/cases/fesco/design-system-long-1.png.asset.json";
 import dsLong2 from "@/assets/cases/fesco/design-system-long-2.png.asset.json";
 import dsShort1 from "@/assets/cases/fesco/design-system-2-1.png.asset.json";
 import dsShort2 from "@/assets/cases/fesco/design-system-2-2.png.asset.json";
+import drt13 from "@/assets/cases/fesco/drt-13.jpg.asset.json";
+import drt14 from "@/assets/cases/fesco/drt-14.jpg.asset.json";
+import drt15 from "@/assets/cases/fesco/drt-15.jpg.asset.json";
+import drt16 from "@/assets/cases/fesco/drt-16.jpg.asset.json";
+import drt17 from "@/assets/cases/fesco/drt-17.jpg.asset.json";
+import drt18 from "@/assets/cases/fesco/drt-18.jpg.asset.json";
+import drt19 from "@/assets/cases/fesco/drt-19.jpg.asset.json";
 
 export const Route = createFileRoute("/cases/dalreftrans")({
   head: () => ({
