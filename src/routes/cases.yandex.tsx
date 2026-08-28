@@ -14,6 +14,17 @@ import img7 from "@/assets/cases/yandex/7.png.asset.json";
 import img8 from "@/assets/cases/yandex/8.png.asset.json";
 import img9 from "@/assets/cases/yandex/9.png.asset.json";
 import img10 from "@/assets/cases/yandex/10.png.asset.json";
+import img23 from "@/assets/cases/yandex/2_3.png.asset.json";
+import img4 from "@/assets/cases/yandex/4.png.asset.json";
+import c1 from "@/assets/cases/yandex/5.1.png.asset.json";
+import c2 from "@/assets/cases/yandex/5.2.png.asset.json";
+import c3 from "@/assets/cases/yandex/5.3.png.asset.json";
+import c4 from "@/assets/cases/yandex/5.4.png.asset.json";
+import v1 from "@/assets/cases/yandex/5.2_1.png.asset.json";
+import v2 from "@/assets/cases/yandex/5.2_2.png.asset.json";
+import v3 from "@/assets/cases/yandex/5.2_3.png.asset.json";
+import v4 from "@/assets/cases/yandex/5.2_4.png.asset.json";
+
 
 export const Route = createFileRoute("/cases/yandex")({
   head: () => ({
