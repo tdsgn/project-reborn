@@ -528,12 +528,12 @@ function DalreftransCase() {
         <section className="bg-white px-8 py-40 md:px-12 md:py-64 border-t border-black/10">
           <div className="w-full md:w-[80%] mx-auto">
              <ScrollReveal direction="up">
-                <div className="flex flex-col md:flex-row gap-16 items-start">
-                   <div className="relative h-48 w-48 shrink-0 overflow-hidden rounded-full border-8 border-white shadow-2xl ring-1 ring-black/5">
+                <div className="flex flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%]">
+                   <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
                       <img src={byName("Валерий").photo} alt="Валерий Пеньков" className="h-full w-full object-cover object-top scale-110" />
                    </div>
-                   <div className="flex flex-col gap-10">
-                      <p className="text-xl md:text-2xl font-light italic text-black/90 leading-snug">
+                   <div className="flex flex-col gap-6">
+                      <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">
                         «В&nbsp;итоге получился хороший кейс. Простой сайт с&nbsp;обилием технических интеграций, оптимизаций и&nbsp;применением новых решений. Новый сайт отлично был встроен в&nbsp;экосистему компании. Я&nbsp;доволен командой и&nbsp;итоговым результатом»
                       </p>
                       <div className="flex flex-col">
@@ -543,6 +543,7 @@ function DalreftransCase() {
                    </div>
                 </div>
              </ScrollReveal>
+
           </div>
         </section>
 
