@@ -178,7 +178,7 @@ function AlfaCapitalCase() {
         {/* HERO VIDEO */}
         <section className="px-8 pb-24 md:px-12 md:pb-40">
           <ScrollReveal direction="up">
-            <div className="relative mx-auto w-full max-w-[980px] aspect-[5/4] overflow-hidden bg-neutral-100">
+            <div className="relative mx-auto w-full aspect-[5/4] overflow-hidden bg-neutral-100">
               <CoverVideo
                 mp4={CASE_MEDIA.alfacapital.mp4}
                 webm={CASE_MEDIA.alfacapital.webm}
