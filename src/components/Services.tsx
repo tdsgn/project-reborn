@@ -56,8 +56,8 @@ const services: Service[] = [
     tag: "Разработка",
     clients: logos("Axoft", "RUDN University", "Альфа Банк", "Первый ЦУПИС"),
     works: [
-      { id: "axoft", client: "Axoft Global", title: "Контент-платформа и ЛК с SSO", href: caseHref("axoft") },
       { id: "rudn", client: "RUDN", title: "Библиотека и личные кабинеты для РУДН", href: caseHref("rudn") },
+      { id: "dalreftrans", client: "Дальрефтранс", title: "Сайт логистической компании FESCO", href: caseHref("dalreftrans") },
     ],
   },
   {
@@ -66,7 +66,7 @@ const services: Service[] = [
     lead:
       "Берём на себя техническую поддержку сайтов и сервисов — с SLA, прозрачными отчётами и планом развития.",
     tag: "Поддержка",
-    clients: logos("Первый ЦУПИС", "Альфа Банк", "Кредит Урал Банк", "Уральский Банк реконструкции и развития"),
+    clients: logos("Кредит Урал Банк", "Уральский Банк реконструкции и развития", "ВТБ Капитал", "Сбер Капитал"),
     works: [
       { id: "cupis", client: "Единый ЦУПИС", title: "Поддержка проектов ЕДИНЫЙ ЦУПИС", href: caseHref("cupis") },
       { id: "alfacapital", client: "Альфа Капитал", title: "Альфа-Капитал и Госуслуги", href: caseHref("alfacapital") },
@@ -78,10 +78,10 @@ const services: Service[] = [
     lead:
       "Разрабатываем нативные и кроссплатформенные приложения для iOS и Android — от MVP до продуктов с миллионной аудиторией.",
     tag: "Разработка",
-    clients: logos("1С", "Альфа Банк", "S7 Airlines", "Auchan"),
+    clients: logos("1С", "S7 Airlines", "Auchan", "Pandora"),
     works: [
+      { id: "s7", client: "S7 Airlines", title: "Мобильные сервисы для S7 Airlines", href: caseHref("s7") },
       { id: "vodabro", client: "Доставка воды", title: "Магазин и личный кабинет с интеграцией 1С", href: caseHref("vodabro") },
-      { id: "urban", client: "Urban Development", title: "Сервис для девелопера с чат-ботом", href: caseHref("urban") },
     ],
   },
   {
@@ -90,9 +90,9 @@ const services: Service[] = [
     lead:
       "Продуктовая дизайн-поддержка: развитие интерфейсов, работа с дизайн-системой, регулярные спринты и итерации.",
     tag: "Дизайн",
-    clients: logos("Яндекс", "ВТБ Капитал", "Сбер Капитал", "Kaspersky"),
+    clients: logos("Яндекс", "Kaspersky", "Kärcher", "ВТБ Капитал"),
     works: [
-      { id: "yandex", client: "Яндекс", title: "Дизайн-концепция и иллюстрации", href: caseHref("yandex") },
+      { id: "tishina", client: "Тишина", title: "Бренд и цифровые материалы", href: caseHref("tishina") },
       { id: "vtb", client: "ВТБ", title: "Цифровые сервисы для ВТБ", href: caseHref("vtb") },
     ],
   },
@@ -114,13 +114,14 @@ const services: Service[] = [
     lead:
       "Собираем прототипы, лендинги и внутренние инструменты в сжатые сроки с использованием AI — от идеи до релиза за дни.",
     tag: "AI / Rapid",
-    clients: logos("Axoft", "Яндекс", "S7 Airlines", "Kaspersky"),
+    clients: logos("Яндекс", "S7 Airlines", "Kaspersky", "Альфа Банк"),
     works: [
       { id: "neostack", client: "NeoStack", title: "Корпоративный сайт IT-компании", href: caseHref("neostack") },
       { id: "realships", client: "Real Ships", title: "Сайт «Ушаковские Верфи»", href: caseHref("realships") },
     ],
   },
 ];
+
 
 function WorkCard({ w }: { w: Work }) {
   const media = CASE_MEDIA[w.id];
