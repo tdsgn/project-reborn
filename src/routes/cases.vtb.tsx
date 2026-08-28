@@ -339,8 +339,11 @@ function VtbCase() {
               text="Один показатель — один макет. Крупная цифра держит всю композицию, а подпись объясняет контекст. Сюжетная фотография подключается по необходимости."
             />
             <ScrollReveal direction="up">
-              <img src={i07.url} alt="Макеты рубрики «Цифра дня» для ВТБ Капитал" className="mt-20 w-full" />
-              <img src={i08.url} alt="Вариант макета «Цифра дня» с фотографией здания" className="mt-8 md:mt-12 w-full" />
+              <div className="mt-20 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
+                <img src={num1.url} alt="Макет «Цифра дня» с купюрами и выручкой девелоперов" className="w-full" />
+                <img src={num2.url} alt="Макет «Цифра дня» с фотографией здания" className="w-full" />
+                <img src={num3.url} alt="Типографский макет «Цифра дня» без фотографии" className="w-full" />
+              </div>
             </ScrollReveal>
           </div>
         </section>
