@@ -762,5 +762,5 @@ html, body {
 .lv-story-slide[data-active="false"]:hover { filter: brightness(1); }
 
 /* Urban case: crop black edge from top and right of screenshots */
-.lv-urban-shot { clip-path: inset(2px 2px 0 0); }
+.lv-urban-shot { clip-path: inset(3px 3px 0 0); }
 .lv-urban-shot-wide { clip-path: inset(2px 5px 0 0); }
