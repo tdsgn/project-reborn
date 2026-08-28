@@ -363,14 +363,16 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
 
       <div className="mt-5 flex flex-col gap-6 md:flex-row md:items-start md:justify-between md:gap-10">
         <div className={`min-w-0 flex-1 ${c.video ? "" : "lv-case-textblock"}`}>
-          {c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" ? (
+          {c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" || c.id === "alfacapital" ? (
             <Link
               to={
                 c.id === "tishina" ? "/cases/tishina" : 
                 c.id === "rudn" ? "/cases/rudn" : 
                 c.id === "s7" ? "/cases/s7" : 
+                c.id === "alfacapital" ? "/cases/alfacapital" : 
                 "/cases/dalreftrans"
               }
+
               className="block cursor-pointer transition-opacity duration-200 hover:opacity-70"
             >
               <h3
