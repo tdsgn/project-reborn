@@ -18,8 +18,9 @@ import tradePost2 from "@/assets/cases/vtb/trade-post-2.png.asset.json";
 import book1 from "@/assets/cases/vtb/book-1.png.asset.json";
 import book2 from "@/assets/cases/vtb/book-2.png.asset.json";
 import book3 from "@/assets/cases/vtb/book-3.png.asset.json";
-import i07 from "@/assets/cases/vtb/vtb-07.jpg.asset.json";
-import i08 from "@/assets/cases/vtb/vtb-08.jpg.asset.json";
+import num1 from "@/assets/cases/vtb/num-1.png.asset.json";
+import num2 from "@/assets/cases/vtb/num-2.png.asset.json";
+import num3 from "@/assets/cases/vtb/num-3.png.asset.json";
 import story1 from "@/assets/cases/vtb/story-1.png.asset.json";
 import story2 from "@/assets/cases/vtb/story-2.png.asset.json";
 import story3 from "@/assets/cases/vtb/story-3.png.asset.json";
@@ -339,8 +340,11 @@ function VtbCase() {
               text="Один показатель — один макет. Крупная цифра держит всю композицию, а подпись объясняет контекст. Сюжетная фотография подключается по необходимости."
             />
             <ScrollReveal direction="up">
-              <img src={i07.url} alt="Макеты рубрики «Цифра дня» для ВТБ Капитал" className="mt-20 w-full" />
-              <img src={i08.url} alt="Вариант макета «Цифра дня» с фотографией здания" className="mt-8 md:mt-12 w-full" />
+              <div className="mt-20 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
+                <img src={num1.url} alt="Макет «Цифра дня» с купюрами и выручкой девелоперов" className="w-full" />
+                <img src={num2.url} alt="Макет «Цифра дня» с фотографией здания" className="w-full" />
+                <img src={num3.url} alt="Типографский макет «Цифра дня» без фотографии" className="w-full" />
+              </div>
             </ScrollReveal>
           </div>
         </section>
