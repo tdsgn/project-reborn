@@ -416,13 +416,21 @@ function DalreftransCase() {
 
               <div className="mt-32 w-full md:w-[80%] mx-auto">
                  <ScrollReveal direction="up">
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                       <img src="/assets/cases/fesco/develop-1.jpg" alt="Разработка 1" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
-                       <img src="/assets/cases/fesco/develop-2.jpg" alt="Разработка 2" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
-                       <img src="/assets/cases/fesco/develop-3.jpg" alt="Разработка 3" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                    <h3 className="font-medium tracking-tight" style={{ fontSize: "clamp(32px, 3vw, 56px)", lineHeight: 1.05, letterSpacing: "-0.03em" }}>
+                      Мультиязычность сайта
+                    </h3>
+                    <p className="mt-8 max-w-4xl text-black/70" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                      У&nbsp;компании контент для разных стран отличался, поэтому нужна была возможность редактировать каждую версию независимо от&nbsp;других. В&nbsp;итоге каждая языковая версия сайта в&nbsp;админ. системе редактируется отдельно.
+                    </p>
+                    <div className="mt-20 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+                       <img src={drt13.url} alt="Мультиязычность: английская версия" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                       <img src={drt14.url} alt="Мультиязычность: китайская версия" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                       <img src={drt15.url} alt="Пункты отправления в админ. системе" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                       <img src={drt16.url} alt="Построение маршрута: информационные блоки" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
                     </div>
                  </ScrollReveal>
               </div>
+
             </div>
           </div>
         </section>
