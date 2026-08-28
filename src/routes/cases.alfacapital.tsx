@@ -334,8 +334,8 @@ function AlfaCapitalCase() {
         </section>
 
         {/* RESULT SCREENS */}
-        <section className="px-8 py-40 md:px-12 md:py-64">
-          <div className="w-full md:w-[80%] mx-auto">
+        <section className="py-40 md:py-64">
+          <div className="w-full">
             <ScrollReveal direction="up">
               <div className="grid grid-cols-1 gap-12">
                 <img src={alfa5.url} alt="Итоговые экраны личного кабинета" className="w-full" />
