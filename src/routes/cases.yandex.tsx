@@ -151,18 +151,19 @@ function YandexCase() {
         </section>
 
         {/* HERO VIDEO */}
-        <section className="pb-24 md:pb-40">
+        <section className="px-8 pb-24 md:px-12 md:pb-40">
           <ScrollReveal direction="up">
-            <div className="relative w-full aspect-[16/9] md:aspect-[21/9] overflow-hidden bg-neutral-100">
+            <div className="relative mx-auto w-full max-w-[980px] aspect-[5/4] overflow-hidden bg-neutral-100">
               <CoverVideo
                 mp4={CASE_MEDIA.yandex.mp4}
                 webm={CASE_MEDIA.yandex.webm}
                 poster={CASE_MEDIA.yandex.poster}
-                className="h-full w-full object-cover"
+                className="h-full w-full object-contain"
               />
             </div>
           </ScrollReveal>
         </section>
+
 
         {/* CLIENT & TASK */}
         <section className="px-8 py-40 md:px-12 md:py-64">
