@@ -1,4 +1,4 @@
-import { byName } from "@/data/team";
+import { byName, captionRole } from "@/data/team";
 import { CASE_MEDIA } from "@/data/caseMedia";
 import { CoverVideo } from "@/components/CoverVideo";
 import { createFileRoute, Link } from "@tanstack/react-router";
@@ -316,7 +316,6 @@ function RealShipsCase() {
           </div>
           <Quote
             name="Валерий"
-            role="Арт-директор"
             text="Всю концепцию идеально дополняют плавные анимации переходов, которые, помимо того что выглядят современно и эстетично, позволяют удерживать внимание пользователя"
           />
           <img src={home.url} alt="Главная страница сайта Real Ships" className="w-full" />
@@ -495,7 +494,8 @@ function NumberedList({ label, items }: { label: string; items: string[] }) {
   );
 }
 
-function Quote({ name, role, text }: { name: string; role: string; text: string }) {
+function Quote({ name, text }: { name: string; role?: string; text: string }) {
+  const role = captionRole(byName(name).role);
   return (
     <div className="flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
       <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">

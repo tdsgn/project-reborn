@@ -1,4 +1,4 @@
-import { byName } from "@/data/team";
+import { byName, captionRole } from "@/data/team";
 import { CASE_MEDIA } from "@/data/caseMedia";
 import { CoverVideo } from "@/components/CoverVideo";
 import { createFileRoute, Link } from "@tanstack/react-router";
@@ -346,7 +346,6 @@ function NeoStackCase() {
               <ScrollReveal direction="up">
                 <Quote
                   name="Евгения"
-                  role="Системный аналитик"
                   text="Исходя из дополненных вводных, обсудили с командой и согласовали итоговый вариант структуры с заказчиком. После перешли к прототипированию страниц сайта"
                 />
               </ScrollReveal>
@@ -383,7 +382,6 @@ function NeoStackCase() {
               <ScrollReveal direction="up">
                 <Quote
                   name="Дмитрий"
-                  role="UX/UI дизайнер"
                   text="Чтобы синхронизироваться с заказчиком по направлению стилевого решения, мы разработали стайлборд, где рассмотрели две концепции"
                 />
               </ScrollReveal>
@@ -442,7 +440,6 @@ function NeoStackCase() {
             <ScrollReveal direction="up">
               <Quote
                 name="Дмитрий"
-                role="UX/UI дизайнер"
                 text="Многие концепции не понравились, и для нас это было хорошей обратной связью — мы точно поняли, какие решения не стоит использовать в итоговых дизайн-концепциях. Определили с заказчиком цвета в порядке приоритетности, пересобрали концепцию в мудборде, внесли правки и отправили на согласование"
               />
             </ScrollReveal>
@@ -485,7 +482,6 @@ function NeoStackCase() {
               <ScrollReveal direction="up">
                 <Quote
                   name="Дмитрий"
-                  role="Арт-директор"
                   text="Главная задача — разработать современный дизайн-концепт, который бы пришёлся по вкусу и тёртым инженерам, и техническим директорам, и потенциальным сотрудникам компании. Поэтому выбор пал на строгие формы, крупную типографику и порционную подачу информации"
                 />
               </ScrollReveal>
@@ -541,7 +537,6 @@ function NeoStackCase() {
               <ScrollReveal direction="up">
                 <Quote
                   name="Евгения"
-                  role="Менеджер проекта"
                   text="Почти все специалисты работали параллельно над проектом. И это очень сильно ускорило процесс"
                 />
               </ScrollReveal>
@@ -584,7 +579,7 @@ function NeoStackCase() {
                 </div>
               </ScrollReveal>
               <ScrollReveal direction="up">
-                <Quote name="Илья" role="Frontend-разработчик" text="Анимации делали порционно: сначала логика страницы, потом появления блоков и микровзаимодействия" />
+                <Quote name="Илья" text="Анимации делали порционно: сначала логика страницы, потом появления блоков и микровзаимодействия" />
               </ScrollReveal>
             </div>
           </div>
@@ -624,8 +619,7 @@ function NeoStackCase() {
               </ScrollReveal>
               <ScrollReveal direction="up">
                 <Quote
-                  name="Валерий"
-                  role="Backend-разработчик"
+                  name="Илья"
                   text="В итоге мы успели сделать на Laravel и получили отличный опыт. Теперь все проекты Студии разрабатываются на этом фреймворке"
                 />
               </ScrollReveal>
@@ -678,14 +672,12 @@ function NeoStackCase() {
               <ScrollReveal direction="up">
                 <Quote
                   name="Александр"
-                  role="Тестировщик"
                   text="Много внимания и времени уделили анимации сайта. Углублялись в тонкости и делали появления блоков, правили миллисекунды появления блоков — и в результате пришли к рабочему продукту, готовому к релизу"
                 />
               </ScrollReveal>
               <ScrollReveal direction="up">
                 <Quote
                   name="Евгения"
-                  role="Менеджер проекта"
                   text="В итоге мы уложились в сроки. Перед релизом ещё внесли пул правок и зарелизили сайт. Опыт получился хороший: перешли на новые технологии, улучшили процессы разработки в сжатые сроки и сделали красивый сайт"
                 />
               </ScrollReveal>
@@ -776,7 +768,8 @@ function NeoStackCase() {
   );
 }
 
-function Quote({ name, role, text }: { name: string; role: string; text: string }) {
+function Quote({ name, text }: { name: string; role?: string; text: string }) {
+  const role = captionRole(byName(name).role);
   return (
     <div className="flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
       <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
