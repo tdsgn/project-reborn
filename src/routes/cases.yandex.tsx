@@ -330,10 +330,54 @@ function YandexCase() {
               <div className="mt-20 grid grid-cols-1 gap-8 md:gap-12">
                 <img src={img1.url} alt="Креатив: 37,6% сайтов рунета принимают платежи через Яндекс.Кассу" className="w-full" />
                 <img src={img8.url} alt="Креатив: 55% продавцов отметили рост доли продаж в социальных каналах" className="w-full" />
+                <img src={img4.url} alt="Инфографика: с каких устройств чаще всего делают покупки в интернете" className="w-full" />
               </div>
             </ScrollReveal>
           </div>
         </section>
+
+        {/* CAROUSELS */}
+        <section className="px-8 py-40 md:px-12 md:py-64 border-t border-black/10 bg-neutral-50">
+          <div className="w-full md:w-[80%] mx-auto">
+            <ScrollReveal direction="up">
+              <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
+                этап 5
+              </span>
+              <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                Карусели для&nbsp;соцсетей
+              </h2>
+              <p
+                className="mt-12 max-w-3xl text-black/70"
+                style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
+              >
+                Отдельный формат для&nbsp;длинных историй: обложка задаёт вопрос, а&nbsp;следующие слайды раскрывают его по&nbsp;шагам.
+                Единая сетка, крупная типографика и&nbsp;сквозной сюжет с&nbsp;курсорами связывают карточки в&nbsp;цельную ленту.
+              </p>
+            </ScrollReveal>
+
+            <ScrollReveal direction="up">
+              <div className="mt-20 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+                <img src={c1.url} alt="Обложка карусели: три причины, по которым клиент уходит без покупки" className="w-full" />
+                <img src={c2.url} alt="Слайд карусели: пришёл за одним товаром, но не вписался в бюджет" className="w-full" />
+                <img src={c3.url} alt="Слайд карусели: нашёл, что искал, но оказалось дороже" className="w-full" />
+                <img src={c4.url} alt="Слайд карусели: пришёл прицениться, а покупку отложил до зарплаты" className="w-full" />
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal direction="up">
+              <p className="mt-24 mb-12 text-black/40 uppercase" style={{ fontSize: "14px", fontWeight: 500, letterSpacing: "0.2em" }}>
+                Вертикальные адаптации для сторис
+              </p>
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+                <img src={v1.url} alt="Вертикальная адаптация слайда с репликой клиента" className="w-full" />
+                <img src={v2.url} alt="Вертикальная адаптация слайда с банковскими картами" className="w-full" />
+                <img src={v3.url} alt="Вертикальная адаптация слайда с монетой и смартфоном" className="w-full" />
+                <img src={v4.url} alt="Вертикальная адаптация слайда с копилкой" className="w-full" />
+              </div>
+            </ScrollReveal>
+          </div>
+        </section>
+
 
         {/* TASKS DONE */}
         <section className="bg-neutral-900 text-white px-8 py-40 md:px-12 md:py-80 overflow-hidden border-t border-black/10">
