@@ -1,6 +1,9 @@
-import { CLIENT_LOGOS as ALL_CLIENT_LOGOS } from "@/data/clientLogos";
+import { CLIENT_LOGOS } from "@/data/clientLogos";
+import { CASE_MEDIA } from "@/data/caseMedia";
+import { CoverVideo } from "@/components/CoverVideo";
+import { Link } from "@tanstack/react-router";
 import { useEffect, useRef } from "react";
-import { CornerDownRight, Play } from "lucide-react";
+import { Play } from "lucide-react";
 
 /**
  * Sticky-stacked services accordion — silent-house.com style.
@@ -12,10 +15,10 @@ const NAV_H = 90;
 const NAV_H_SM = 60;
 
 type Work = {
+  /** id кейса из CASE_MEDIA */
+  id: string;
   client: string;
   title: string;
-  cover: string;
-  poster: string;
   href: string;
 };
 
@@ -24,15 +27,25 @@ type Service = {
   title: string;
   lead: string;
   tag: string;
-  href: string;
   clients: { name: string; url: string }[];
   works: [Work, Work];
 };
 
-const CLIENT_LOGOS = ALL_CLIENT_LOGOS.slice(0, 5);
+const logo = (name: string) => {
+  const l = CLIENT_LOGOS.find((c) => c.name === name);
+  return l ? { name: l.name, url: l.url } : null;
+};
+const logos = (...names: string[]) =>
+  names.map(logo).filter(Boolean) as { name: string; url: string }[];
 
-const VID_A = "https://storage.yandexcloud.net/storage-chulakov-ru/home/162/68ad79825de82.mp4";
-const VID_B = "https://storage.yandexcloud.net/storage-chulakov-ru/home/161/686b929320bd3.mp4";
+/** Страницы кейсов, которые уже существуют на сайте. */
+const CASE_ROUTES: Record<string, string> = {
+  rudn: "/cases/rudn",
+  s7: "/cases/s7",
+  tishina: "/cases/tishina",
+  dalreftrans: "/cases/dalreftrans",
+};
+const caseHref = (id: string) => CASE_ROUTES[id] ?? "/cases";
 
 const services: Service[] = [
   {
@@ -41,23 +54,10 @@ const services: Service[] = [
     lead:
       "Проектируем и разрабатываем корпоративные сайты, порталы и веб-сервисы с интеграциями в CRM, ERP и SSO.",
     tag: "Разработка",
-    href: "https://tdsgn.ru/services/sites",
-    clients: CLIENT_LOGOS.slice(0, 4),
+    clients: logos("Axoft", "RUDN University", "Альфа Банк", "Первый ЦУПИС"),
     works: [
-      {
-        client: "СберМаркет",
-        title: "B2B-портал для поставщиков",
-        cover: VID_A,
-        poster: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900w=900&q=65q=65",
-        href: "#",
-      },
-      {
-        client: "СИБУР",
-        title: "Промышленная платформа данных",
-        cover: VID_B,
-        poster: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900w=900&q=65q=65",
-        href: "#",
-      },
+      { id: "axoft", client: "Axoft Global", title: "Контент-платформа и ЛК с SSO", href: caseHref("axoft") },
+      { id: "rudn", client: "RUDN", title: "Библиотека и личные кабинеты для РУДН", href: caseHref("rudn") },
     ],
   },
   {
@@ -66,23 +66,10 @@ const services: Service[] = [
     lead:
       "Берём на себя техническую поддержку сайтов и сервисов — с SLA, прозрачными отчётами и планом развития.",
     tag: "Поддержка",
-    href: "https://tdsgn.ru/services/support",
-    clients: CLIENT_LOGOS.slice(1, 5),
+    clients: logos("Первый ЦУПИС", "Альфа Банк", "Кредит Урал Банк", "Уральский Банк реконструкции и развития"),
     works: [
-      {
-        client: "Аэрофлот",
-        title: "Поддержка мобильного сервиса",
-        cover: VID_B,
-        poster: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900w=900&q=65q=65",
-        href: "#",
-      },
-      {
-        client: "ВТБ Капитал",
-        title: "Развитие инвест-платформы",
-        cover: VID_A,
-        poster: "https://images.unsplash.com/photo-1554260570-e9689a3418b8?auto=format&fit=crop&w=900w=900&q=65q=65",
-        href: "#",
-      },
+      { id: "cupis", client: "Единый ЦУПИС", title: "Поддержка проектов ЕДИНЫЙ ЦУПИС", href: caseHref("cupis") },
+      { id: "alfacapital", client: "Альфа Капитал", title: "Альфа-Капитал и Госуслуги", href: caseHref("alfacapital") },
     ],
   },
   {
@@ -91,23 +78,10 @@ const services: Service[] = [
     lead:
       "Разрабатываем нативные и кроссплатформенные приложения для iOS и Android — от MVP до продуктов с миллионной аудиторией.",
     tag: "Разработка",
-    href: "https://tdsgn.ru/services/mobile",
-    clients: [CLIENT_LOGOS[2], CLIENT_LOGOS[0], CLIENT_LOGOS[4], CLIENT_LOGOS[1]],
+    clients: logos("1С", "Альфа Банк", "S7 Airlines", "Auchan"),
     works: [
-      {
-        client: "Аэрофлот",
-        title: "Мобильный сервис бронирования",
-        cover: VID_A,
-        poster: "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=900w=900&q=65q=65",
-        href: "#",
-      },
-      {
-        client: "СберМаркет",
-        title: "Приложение курьера",
-        cover: VID_B,
-        poster: "https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=900w=900&q=65q=65",
-        href: "#",
-      },
+      { id: "vodabro", client: "Доставка воды", title: "Магазин и личный кабинет с интеграцией 1С", href: caseHref("vodabro") },
+      { id: "urban", client: "Urban Development", title: "Сервис для девелопера с чат-ботом", href: caseHref("urban") },
     ],
   },
   {
@@ -116,23 +90,10 @@ const services: Service[] = [
     lead:
       "Продуктовая дизайн-поддержка: развитие интерфейсов, работа с дизайн-системой, регулярные спринты и итерации.",
     tag: "Дизайн",
-    href: "https://tdsgn.ru/services/design-support",
-    clients: [CLIENT_LOGOS[3], CLIENT_LOGOS[1], CLIENT_LOGOS[0], CLIENT_LOGOS[2]],
+    clients: logos("Яндекс", "ВТБ Капитал", "Сбер Капитал", "Kaspersky"),
     works: [
-      {
-        client: "ВТБ Капитал",
-        title: "Дизайн-система 220+ компонентов",
-        cover: VID_B,
-        poster: "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=900w=900&q=65q=65",
-        href: "#",
-      },
-      {
-        client: "СИБУР",
-        title: "Редизайн внутренних сервисов",
-        cover: VID_A,
-        poster: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=900w=900&q=65q=65",
-        href: "#",
-      },
+      { id: "yandex", client: "Яндекс", title: "Дизайн-концепция и иллюстрации", href: caseHref("yandex") },
+      { id: "vtb", client: "ВТБ", title: "Цифровые сервисы для ВТБ", href: caseHref("vtb") },
     ],
   },
   {
@@ -141,23 +102,10 @@ const services: Service[] = [
     lead:
       "Быстрый запуск: лендинги, промо и небольшие корпоративные сайты на Tilda с кастомным дизайном и Zero-block вёрсткой.",
     tag: "Разработка",
-    href: "https://tdsgn.ru/services/tilda",
-    clients: [CLIENT_LOGOS[4], CLIENT_LOGOS[2], CLIENT_LOGOS[3], CLIENT_LOGOS[0]],
+    clients: logos("Kärcher", "Pandora", "Auchan", "Axoft"),
     works: [
-      {
-        client: "Simple Group",
-        title: "Промо-лендинг новой коллекции",
-        cover: VID_A,
-        poster: "https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=900w=900&q=65q=65",
-        href: "#",
-      },
-      {
-        client: "Ingrad",
-        title: "Сайт жилого комплекса",
-        cover: VID_B,
-        poster: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900w=900&q=65q=65",
-        href: "#",
-      },
+      { id: "inpro", client: "INPRO", title: "Промо-сайт продукта", href: caseHref("inpro") },
+      { id: "volta", client: "Volta Yachts", title: "Сайт производителя электрояхт", href: caseHref("volta") },
     ],
   },
   {
@@ -166,34 +114,27 @@ const services: Service[] = [
     lead:
       "Собираем прототипы, лендинги и внутренние инструменты в сжатые сроки с использованием AI — от идеи до релиза за дни.",
     tag: "AI / Rapid",
-    href: "https://tdsgn.ru/services/ai",
-    clients: [CLIENT_LOGOS[0], CLIENT_LOGOS[4], CLIENT_LOGOS[1], CLIENT_LOGOS[3]],
+    clients: logos("Axoft", "Яндекс", "S7 Airlines", "Kaspersky"),
     works: [
-      {
-        client: "Novabev",
-        title: "AI-ассистент для отдела продаж",
-        cover: VID_B,
-        poster: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900w=900&q=65q=65",
-        href: "#",
-      },
-      {
-        client: "Альфа Банк",
-        title: "Генератор промо-страниц",
-        cover: VID_A,
-        poster: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=900w=900&q=65q=65",
-        href: "#",
-      },
+      { id: "neostack", client: "NeoStack", title: "Корпоративный сайт IT-компании", href: caseHref("neostack") },
+      { id: "realships", client: "Real Ships", title: "Сайт «Ушаковские Верфи»", href: caseHref("realships") },
     ],
   },
 ];
 
 function WorkCard({ w }: { w: Work }) {
+  const media = CASE_MEDIA[w.id];
   return (
-    <a
-      href={w.href}
-      className="group flex flex-col"
-    >
+    <Link to={w.href} className="group flex flex-col">
       <div className="relative block aspect-[4/5] w-full overflow-hidden rounded-[16px] bg-neutral-200 transition-shadow duration-500 group-hover:shadow-[0_0_40px_rgba(0,0,0,0.15)] md:rounded-[20px]">
+        {media && (
+          <CoverVideo
+            mp4={media.mp4}
+            webm={media.webm}
+            poster={media.poster}
+            className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+          />
+        )}
         <span
           className="absolute left-3 top-3 rounded-full bg-white/80 px-2.5 py-1 uppercase text-[#0a0a0a] ring-1 ring-black/10"
           style={{ fontSize: "10px", fontWeight: 500, letterSpacing: "0.14em" }}
@@ -215,7 +156,7 @@ function WorkCard({ w }: { w: Work }) {
       >
         {w.title}
       </p>
-    </a>
+    </Link>
   );
 }
 
@@ -401,19 +342,7 @@ export function Services() {
                       letterSpacing: "-0.02em",
                     }}
                   >
-                    {s.lead}{" "}
-                    <a
-                      href={s.href}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="whitespace-nowrap text-black/40 transition-colors hover:text-[#0a0a0a]"
-                    >
-                      <CornerDownRight
-                        className="mr-1 inline h-[0.9em] w-[0.9em] -translate-y-[0.05em]"
-                        strokeWidth={1.5}
-                      />
-                      Подробнее
-                    </a>
+                    {s.lead}
                   </p>
 
                   {/* 2. Client logos */}

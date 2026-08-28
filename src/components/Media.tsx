@@ -1,74 +1,24 @@
 import { CLIENT_LOGOS_SHORT } from "@/data/clientLogos";
-import { byName } from "@/data/team";
 import { useEffect, useRef } from "react";
 import { Play, ArrowUpRight, ArrowLeft, ArrowRight } from "lucide-react";
 import podcastVideo from "@/assets/odnoy.mp4.asset.json";
-import pressVc from "@/assets/press/vcru.svg.asset.json";
-import pressHabr from "@/assets/press/habr.svg.asset.json";
-import pressVtomske from "@/assets/press/vtomske.svg.asset.json";
-import article1 from "@/assets/articles/article-1.jpg.asset.json";
-import article2 from "@/assets/articles/article-2.jpg.asset.json";
-import article3 from "@/assets/articles/article-3.jpg.asset.json";
-import article4 from "@/assets/articles/article-4.jpg.asset.json";
-
-const pressLogos: Record<string, string> = {
-  "vc.ru": pressVc.url,
-  habr: pressHabr.url,
-  "news.vtomske.ru": pressVtomske.url,
-};
+import { POSTS } from "@/data/blogPosts";
+import { Link } from "@tanstack/react-router";
 
 const clientLogos = CLIENT_LOGOS_SHORT;
 
-const articles = [
-  {
-    author: byName("Карина").name,
-    role: byName("Карина").role,
-    avatar: byName("Карина").photo,
-    cover:
-      article1.url,
-    title:
-      "Продуктовый подход и CustDev в проектах — как применить продуктовые знания при разработке",
-    reads: "5 105",
-    href: "https://vc.ru/marketing/513177-provalili-produkt-no-uluchshili-zakaznuyu-razrabotku",
-    source: "vc.ru",
-  },
-  {
-    author: byName("Александр").name,
-    role: byName("Александр").role,
-    avatar: byName("Александр").photo,
-    cover:
-      article2.url,
-    title:
-      "«Я не буду за это платить!» — роль тестировщиков в проектах и шаблоны документов",
-    reads: "3 338",
-    href: "https://habr.com/ru/post/692976/",
-    source: "habr",
-  },
-  {
-    author: byName("Валерий").name,
-    role: byName("Валерий").role,
-    avatar: byName("Валерий").photo,
-    cover:
-      article3.url,
-    title:
-      "Как выбрать разработчика для сайта: советы поиска студии и на что обратить внимание",
-    reads: "4 497",
-    href: "https://vc.ru/flood/28646-kak-vybrat-razrabotchika-dlya-sayta-sovety-poiska-studii",
-    source: "vc.ru",
-  },
-  {
-    author: byName("Анастасия").name,
-    role: byName("Анастасия").role,
-    avatar: byName("Анастасия").photo,
-    cover:
-      article4.url,
-    title:
-      "Студия ТМ — одно из самых награждаемых digital-агентств Сибири",
-    reads: "1 245",
-    href: "https://news.vtomske.ru/news/155974-studiya-t-odno-iz-samyh-nagrajdaemyh-digital-agentstv-v-sibiri",
-    source: "news.vtomske.ru",
-  },
-];
+/** Первые 4 материала из раздела «Медиа» — всегда актуальные. */
+const articles = POSTS.slice(0, 4).map((p) => ({
+  author: p.author.name,
+  role: p.author.role,
+  avatar: p.author.avatar,
+  cover: p.image,
+  title: p.title,
+  date: p.date,
+  tag: p.tags[0] ?? "",
+  href: p.slug ? `/blog/${p.slug}` : p.href,
+  internal: Boolean(p.slug),
+}));
 
 /**
  * Full "YouTube" wordmark — red rounded play badge + bold word.
@@ -397,12 +347,15 @@ export function Media() {
           data-reveal-stagger="0.1"
           style={{ touchAction: "pan-y" }}
         >
-          {articles.map((a) => (
-            <a
+          {articles.map((a) => {
+            const Wrapper: React.ElementType = a.internal ? Link : "a";
+            const wrapperProps = a.internal
+              ? { to: a.href }
+              : { href: a.href, target: "_blank", rel: "noreferrer" };
+            return (
+            <Wrapper
               key={a.href}
-              href={a.href}
-              target="_blank"
-              rel="noreferrer"
+              {...wrapperProps}
               draggable={false}
               className="lv-media-card group flex w-[85vw] shrink-0 flex-col sm:w-[60vw] md:w-[calc((100vw-3rem-12rem)/2.1)]"
             >
@@ -419,13 +372,13 @@ export function Media() {
                   className="absolute left-4 top-4 rounded-full bg-white px-3.5 py-1.5 uppercase text-[#0a0a0a]"
                   style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.06em" }}
                 >
-                  {a.source}
+                  {a.tag}
                 </span>
                 <span
                   className="absolute right-4 top-4 rounded-full bg-white px-3.5 py-1.5 uppercase text-[#0a0a0a]"
                   style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.06em" }}
                 >
-                  {a.reads} прочтений
+                  {a.date}
                 </span>
 
                 <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/55 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
@@ -491,18 +444,11 @@ export function Media() {
                     {a.role}
                   </span>
                 </span>
-                {pressLogos[a.source] && (
-                  <img
-                    src={pressLogos[a.source]}
-                    alt={a.source}
-                    draggable={false}
-                    className="pointer-events-none ml-auto h-7 w-auto shrink-0 object-contain md:h-9"
-                  />
-                )}
               </div>
 
-            </a>
-          ))}
+            </Wrapper>
+            );
+          })}
         </div>
       </div>
 
