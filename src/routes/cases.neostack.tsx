@@ -1,4 +1,4 @@
-import { byName } from "@/data/team";
+import { byName, captionRole } from "@/data/team";
 import { CASE_MEDIA } from "@/data/caseMedia";
 import { CoverVideo } from "@/components/CoverVideo";
 import { createFileRoute, Link } from "@tanstack/react-router";
@@ -13,6 +13,12 @@ import concept1 from "@/assets/cases/neostack/concept-1.png.asset.json";
 import concept2 from "@/assets/cases/neostack/concept-2.jpg.asset.json";
 import frontDesktop from "@/assets/cases/neostack/front-desktop.jpg.asset.json";
 import frontMobile from "@/assets/cases/neostack/front-mobile.jpg.asset.json";
+import tasksMp4 from "@/assets/cases/neostack/video-tasks.mp4.asset.json";
+import tasksWebm from "@/assets/cases/neostack/video-tasks.webm.asset.json";
+import tasksJpg from "@/assets/cases/neostack/video-tasks.jpg.asset.json";
+import motionMp4 from "@/assets/cases/neostack/video-motion.mp4.asset.json";
+import motionWebm from "@/assets/cases/neostack/video-motion.webm.asset.json";
+import motionJpg from "@/assets/cases/neostack/video-motion.jpg.asset.json";
 
 export const Route = createFileRoute("/cases/neostack")({
   head: () => ({
@@ -163,7 +169,28 @@ function NeoStackCase() {
                     </span>
                   ))}
                 </div>
+                <a
+                  href="https://www.neostk.com/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group relative mt-10 inline-flex items-center gap-6 overflow-hidden rounded-full border border-black/25 py-5 pl-10 pr-4 text-white bg-black transition-colors hover:border-black hover:bg-white hover:text-black"
+                >
+                  <span
+                    className="relative block overflow-hidden"
+                    style={{ fontWeight: 500, fontSize: "clamp(16px, 1.1vw, 19px)", lineHeight: 1.1, letterSpacing: "-0.01em" }}
+                  >
+                    <span className="block transition-transform duration-500 group-hover:-translate-y-full">Открыть сайт</span>
+                    <span className="absolute inset-0 block translate-y-full transition-transform duration-500 group-hover:translate-y-0">
+                      Открыть сайт
+                    </span>
+                  </span>
+                  <span className="relative grid h-14 w-14 shrink-0 overflow-hidden place-items-center rounded-full bg-white text-black transition-colors group-hover:bg-black group-hover:text-white">
+                    <ArrowUpRight className="h-6 w-6 transition-transform duration-500 group-hover:translate-x-[200%] group-hover:-translate-y-[200%]" strokeWidth={1.75} />
+                    <ArrowUpRight className="absolute h-6 w-6 -translate-x-[200%] translate-y-[200%] transition-transform duration-500 group-hover:translate-x-0 group-hover:translate-y-0" strokeWidth={1.75} />
+                  </span>
+                </a>
               </div>
+
 
               <div className="md:col-span-8">
                 <p
@@ -254,8 +281,17 @@ function NeoStackCase() {
                       </div>
                     ))}
                   </div>
+                  <div className="mt-16">
+                    <CoverVideo
+                      mp4={tasksMp4.url}
+                      webm={tasksWebm.url}
+                      poster={tasksJpg.url}
+                      className="w-full h-auto object-contain"
+                    />
+                  </div>
                 </div>
               </ScrollReveal>
+
 
               <ScrollReveal direction="up">
                 <div>
@@ -346,7 +382,6 @@ function NeoStackCase() {
               <ScrollReveal direction="up">
                 <Quote
                   name="Евгения"
-                  role="Системный аналитик"
                   text="Исходя из дополненных вводных, обсудили с командой и согласовали итоговый вариант структуры с заказчиком. После перешли к прототипированию страниц сайта"
                 />
               </ScrollReveal>
@@ -383,7 +418,6 @@ function NeoStackCase() {
               <ScrollReveal direction="up">
                 <Quote
                   name="Дмитрий"
-                  role="UX/UI дизайнер"
                   text="Чтобы синхронизироваться с заказчиком по направлению стилевого решения, мы разработали стайлборд, где рассмотрели две концепции"
                 />
               </ScrollReveal>
@@ -442,7 +476,6 @@ function NeoStackCase() {
             <ScrollReveal direction="up">
               <Quote
                 name="Дмитрий"
-                role="UX/UI дизайнер"
                 text="Многие концепции не понравились, и для нас это было хорошей обратной связью — мы точно поняли, какие решения не стоит использовать в итоговых дизайн-концепциях. Определили с заказчиком цвета в порядке приоритетности, пересобрали концепцию в мудборде, внесли правки и отправили на согласование"
               />
             </ScrollReveal>
@@ -483,12 +516,20 @@ function NeoStackCase() {
                 </div>
               </ScrollReveal>
               <ScrollReveal direction="up">
+                <CoverVideo
+                  mp4={motionMp4.url}
+                  webm={motionWebm.url}
+                  poster={motionJpg.url}
+                  className="w-full h-auto object-contain"
+                />
+              </ScrollReveal>
+              <ScrollReveal direction="up">
                 <Quote
                   name="Дмитрий"
-                  role="Арт-директор"
                   text="Главная задача — разработать современный дизайн-концепт, который бы пришёлся по вкусу и тёртым инженерам, и техническим директорам, и потенциальным сотрудникам компании. Поэтому выбор пал на строгие формы, крупную типографику и порционную подачу информации"
                 />
               </ScrollReveal>
+
             </div>
           </div>
         </section>
@@ -541,7 +582,6 @@ function NeoStackCase() {
               <ScrollReveal direction="up">
                 <Quote
                   name="Евгения"
-                  role="Менеджер проекта"
                   text="Почти все специалисты работали параллельно над проектом. И это очень сильно ускорило процесс"
                 />
               </ScrollReveal>
@@ -584,7 +624,7 @@ function NeoStackCase() {
                 </div>
               </ScrollReveal>
               <ScrollReveal direction="up">
-                <Quote name="Илья" role="Frontend-разработчик" text="Анимации делали порционно: сначала логика страницы, потом появления блоков и микровзаимодействия" />
+                <Quote name="Илья" text="Анимации делали порционно: сначала логика страницы, потом появления блоков и микровзаимодействия" />
               </ScrollReveal>
             </div>
           </div>
@@ -624,8 +664,7 @@ function NeoStackCase() {
               </ScrollReveal>
               <ScrollReveal direction="up">
                 <Quote
-                  name="Валерий"
-                  role="Backend-разработчик"
+                  name="Илья"
                   text="В итоге мы успели сделать на Laravel и получили отличный опыт. Теперь все проекты Студии разрабатываются на этом фреймворке"
                 />
               </ScrollReveal>
@@ -678,14 +717,12 @@ function NeoStackCase() {
               <ScrollReveal direction="up">
                 <Quote
                   name="Александр"
-                  role="Тестировщик"
                   text="Много внимания и времени уделили анимации сайта. Углублялись в тонкости и делали появления блоков, правили миллисекунды появления блоков — и в результате пришли к рабочему продукту, готовому к релизу"
                 />
               </ScrollReveal>
               <ScrollReveal direction="up">
                 <Quote
                   name="Евгения"
-                  role="Менеджер проекта"
                   text="В итоге мы уложились в сроки. Перед релизом ещё внесли пул правок и зарелизили сайт. Опыт получился хороший: перешли на новые технологии, улучшили процессы разработки в сжатые сроки и сделали красивый сайт"
                 />
               </ScrollReveal>
@@ -776,7 +813,8 @@ function NeoStackCase() {
   );
 }
 
-function Quote({ name, role, text }: { name: string; role: string; text: string }) {
+function Quote({ name, text }: { name: string; role?: string; text: string }) {
+  const role = captionRole(byName(name).role);
   return (
     <div className="flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
       <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">

@@ -1,4 +1,4 @@
-import { byName } from "@/data/team";
+import { byName, captionRole } from "@/data/team";
 import { CASE_MEDIA } from "@/data/caseMedia";
 import { CoverVideo } from "@/components/CoverVideo";
 import { createFileRoute, Link } from "@tanstack/react-router";
@@ -189,7 +189,6 @@ function VoltaCase() {
         <Stage num="1" title={"Входящие данные\nи аналитика"} bg>
           <Quote
             name="Евгения"
-            role="Менеджер проекта"
             text="Первое, что мы увидели — фотографии от клиента. Посмотрели их с командой и поймали волну вдохновения: красивые лодки, шикарные виды, всё сочно, стильно и со вкусом. Сразу захотелось сделать красиво, очень"
           />
           <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
@@ -214,7 +213,6 @@ function VoltaCase() {
           </div>
           <Quote
             name="Мария"
-            role="Системный аналитик"
             text="Технически система не сложная, но большой акцент нужно было сделать на анимации, продумать навигацию, доступность и поработать с интерфейсом административной системы, чтобы администраторы могли легко редактировать контент"
           />
         </Stage>
@@ -243,7 +241,6 @@ function VoltaCase() {
           </p>
           <Quote
             name="Ольга"
-            role="Дизайнер"
             text="Основа концепции — свет, лёгкость и красочные фото. Предполагается использовать сдержанную цветовую палитру, нестандартное расположение тематических блоков, стильные декоративные элементы — графику, навигацию, контрастные шрифтовые сочетания"
           />
           <img src={shot10.url} alt="Стайлборд и дизайн-концепция сайта Volta" className="w-full" />
@@ -326,7 +323,6 @@ function VoltaCase() {
         <Stage num="6" title="Мультиязычность">
           <Quote
             name="Александр"
-            role="Менеджер проекта"
             text="Запустились, сайт в продакшне. А как же испанская аудитория? Сайт доступен только на английском языке. Решаем сделать акцент на мультиязычности и по готовности сразу выкатить в продакшн. Большое количество контента долго переводить вручную, поэтому остановились на Google API Translate"
           />
           <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
@@ -440,7 +436,8 @@ function NumberedList({ label, items }: { label: string; items: string[] }) {
   );
 }
 
-function Quote({ name, role, text }: { name: string; role: string; text: string }) {
+function Quote({ name, text }: { name: string; role?: string; text: string }) {
+  const role = captionRole(byName(name).role);
   return (
     <div className="flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
       <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
