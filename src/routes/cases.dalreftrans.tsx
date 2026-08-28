@@ -543,7 +543,7 @@ function DalreftransCase() {
              <div className="max-w-4xl">
                 <ScrollReveal direction="up">
                   <h2 style={{ fontSize: "clamp(48px, 4.5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
-                    Готовы обсудить <br /> ваш логистический <br /> проект?
+                    Готовы обсудить <br /> ваш проект?
                   </h2>
                   <p className="mt-12 text-black/50 text-2xl max-w-2xl leading-relaxed">
                     Мы поможем автоматизировать процессы и создать современный цифровой продукт для вашей компании.
