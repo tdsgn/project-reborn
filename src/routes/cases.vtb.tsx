@@ -250,9 +250,15 @@ function VtbCase() {
               text="Главная новость рынка: короткий заголовок, крупный акцент на цифре и предметная фотография на светлом фоне."
             />
             <ScrollReveal direction="up">
-              <img src={eventPlane.url} alt="Макет рубрики «Событие дня» для ВТБ Капитал" className="mt-20 w-full md:w-1/2" />
+              <div className="mt-20 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
+                <img src={event1.url} alt="Макет рубрики «Событие дня»: кредит «Газпрома» у Mitsubishi UFJ" className="w-full" />
+                <img src={event2.url} alt="Макет рубрики «Событие дня»: IPO ГК «Самолет» на Мосбирже" className="w-full" />
+              </div>
               <Caption>Пример постов ВК</Caption>
-              <img src={eventPlanePost.url} alt="Макет «События дня» в контексте поста ВКонтакте" className="w-full md:w-1/2" />
+              <div className="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
+                <img src={eventPost1.url} alt="Пост ВКонтакте с макетом «Событие дня» про «Газпром»" className="w-full" />
+                <img src={eventPost2.url} alt="Пост ВКонтакте с макетом «Событие дня» про ГК «Самолет»" className="w-full" />
+              </div>
             </ScrollReveal>
 
           </div>
