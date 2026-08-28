@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useRouterState } from "@tanstack/react-router";
-import { Instagram, Facebook, Send, MessageCircle } from "lucide-react";
+import { Instagram, Facebook, Send, MessageCircle, Menu } from "lucide-react";
 import { markHydrated } from "@/lib/hydration";
 import { Logo } from "./Logo";
 
@@ -143,16 +143,7 @@ export function Header() {
             className="parametr-burger"
             data-open={open}
           >
-            <span className="parametr-burger__icon">
-              <span className="parametr-burger__stack parametr-burger__stack--primary">
-                <span className="parametr-burger__line" />
-                <span className="parametr-burger__line" />
-              </span>
-              <span className="parametr-burger__stack parametr-burger__stack--hover" aria-hidden="true">
-                <span className="parametr-burger__line" />
-                <span className="parametr-burger__line" />
-              </span>
-            </span>
+            <Menu className="h-7 w-7 transition-transform duration-300 group-hover:scale-110" strokeWidth={1.5} aria-hidden="true" />
           </button>
         </div>
 
@@ -258,16 +249,7 @@ export function Header() {
               className="parametr-burger"
               data-open={open}
             >
-              <span className="parametr-burger__icon">
-                <span className="parametr-burger__stack parametr-burger__stack--primary">
-                  <span className="parametr-burger__line" />
-                  <span className="parametr-burger__line" />
-                </span>
-                <span className="parametr-burger__stack parametr-burger__stack--hover" aria-hidden="true">
-                  <span className="parametr-burger__line" />
-                  <span className="parametr-burger__line" />
-                </span>
-              </span>
+              <Menu className="h-7 w-7 transition-transform duration-300 group-hover:scale-110" strokeWidth={1.5} aria-hidden="true" />
             </button>
           </div>
         </div>
