@@ -196,6 +196,8 @@ const CASE_ROUTES: Record<string, string> = {
   vodabro: "/cases/vodabro",
   urban: "/cases/urban",
   neostack: "/cases/neostack",
+  realships: "/cases/realships",
+  volta: "/cases/volta",
 };
 
 function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {

@@ -18,11 +18,13 @@ import { Route as CasesIndexRouteImport } from './routes/cases.index'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as CasesYandexRouteImport } from './routes/cases.yandex'
 import { Route as CasesVtbRouteImport } from './routes/cases.vtb'
+import { Route as CasesVoltaRouteImport } from './routes/cases.volta'
 import { Route as CasesVodabroRouteImport } from './routes/cases.vodabro'
 import { Route as CasesUrbanRouteImport } from './routes/cases.urban'
 import { Route as CasesTishinaRouteImport } from './routes/cases.tishina'
 import { Route as CasesS7RouteImport } from './routes/cases.s7'
 import { Route as CasesRudnRouteImport } from './routes/cases.rudn'
+import { Route as CasesRealshipsRouteImport } from './routes/cases.realships'
 import { Route as CasesNeostackRouteImport } from './routes/cases.neostack'
 import { Route as CasesDalreftransRouteImport } from './routes/cases.dalreftrans'
 import { Route as CasesAlfacapitalRouteImport } from './routes/cases.alfacapital'
@@ -74,6 +76,11 @@ const CasesVtbRoute = CasesVtbRouteImport.update({
   path: '/cases/vtb',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CasesVoltaRoute = CasesVoltaRouteImport.update({
+  id: '/cases/volta',
+  path: '/cases/volta',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CasesVodabroRoute = CasesVodabroRouteImport.update({
   id: '/cases/vodabro',
   path: '/cases/vodabro',
@@ -97,6 +104,11 @@ const CasesS7Route = CasesS7RouteImport.update({
 const CasesRudnRoute = CasesRudnRouteImport.update({
   id: '/cases/rudn',
   path: '/cases/rudn',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CasesRealshipsRoute = CasesRealshipsRouteImport.update({
+  id: '/cases/realships',
+  path: '/cases/realships',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CasesNeostackRoute = CasesNeostackRouteImport.update({
@@ -137,11 +149,13 @@ export interface FileRoutesByFullPath {
   '/cases/alfacapital': typeof CasesAlfacapitalRoute
   '/cases/dalreftrans': typeof CasesDalreftransRoute
   '/cases/neostack': typeof CasesNeostackRoute
+  '/cases/realships': typeof CasesRealshipsRoute
   '/cases/rudn': typeof CasesRudnRoute
   '/cases/s7': typeof CasesS7Route
   '/cases/tishina': typeof CasesTishinaRoute
   '/cases/urban': typeof CasesUrbanRoute
   '/cases/vodabro': typeof CasesVodabroRoute
+  '/cases/volta': typeof CasesVoltaRoute
   '/cases/vtb': typeof CasesVtbRoute
   '/cases/yandex': typeof CasesYandexRoute
   '/blog/': typeof BlogIndexRoute
@@ -158,11 +172,13 @@ export interface FileRoutesByTo {
   '/cases/alfacapital': typeof CasesAlfacapitalRoute
   '/cases/dalreftrans': typeof CasesDalreftransRoute
   '/cases/neostack': typeof CasesNeostackRoute
+  '/cases/realships': typeof CasesRealshipsRoute
   '/cases/rudn': typeof CasesRudnRoute
   '/cases/s7': typeof CasesS7Route
   '/cases/tishina': typeof CasesTishinaRoute
   '/cases/urban': typeof CasesUrbanRoute
   '/cases/vodabro': typeof CasesVodabroRoute
+  '/cases/volta': typeof CasesVoltaRoute
   '/cases/vtb': typeof CasesVtbRoute
   '/cases/yandex': typeof CasesYandexRoute
   '/blog': typeof BlogIndexRoute
@@ -180,11 +196,13 @@ export interface FileRoutesById {
   '/cases/alfacapital': typeof CasesAlfacapitalRoute
   '/cases/dalreftrans': typeof CasesDalreftransRoute
   '/cases/neostack': typeof CasesNeostackRoute
+  '/cases/realships': typeof CasesRealshipsRoute
   '/cases/rudn': typeof CasesRudnRoute
   '/cases/s7': typeof CasesS7Route
   '/cases/tishina': typeof CasesTishinaRoute
   '/cases/urban': typeof CasesUrbanRoute
   '/cases/vodabro': typeof CasesVodabroRoute
+  '/cases/volta': typeof CasesVoltaRoute
   '/cases/vtb': typeof CasesVtbRoute
   '/cases/yandex': typeof CasesYandexRoute
   '/blog/': typeof BlogIndexRoute
@@ -203,11 +221,13 @@ export interface FileRouteTypes {
     | '/cases/alfacapital'
     | '/cases/dalreftrans'
     | '/cases/neostack'
+    | '/cases/realships'
     | '/cases/rudn'
     | '/cases/s7'
     | '/cases/tishina'
     | '/cases/urban'
     | '/cases/vodabro'
+    | '/cases/volta'
     | '/cases/vtb'
     | '/cases/yandex'
     | '/blog/'
@@ -224,11 +244,13 @@ export interface FileRouteTypes {
     | '/cases/alfacapital'
     | '/cases/dalreftrans'
     | '/cases/neostack'
+    | '/cases/realships'
     | '/cases/rudn'
     | '/cases/s7'
     | '/cases/tishina'
     | '/cases/urban'
     | '/cases/vodabro'
+    | '/cases/volta'
     | '/cases/vtb'
     | '/cases/yandex'
     | '/blog'
@@ -245,11 +267,13 @@ export interface FileRouteTypes {
     | '/cases/alfacapital'
     | '/cases/dalreftrans'
     | '/cases/neostack'
+    | '/cases/realships'
     | '/cases/rudn'
     | '/cases/s7'
     | '/cases/tishina'
     | '/cases/urban'
     | '/cases/vodabro'
+    | '/cases/volta'
     | '/cases/vtb'
     | '/cases/yandex'
     | '/blog/'
@@ -267,11 +291,13 @@ export interface RootRouteChildren {
   CasesAlfacapitalRoute: typeof CasesAlfacapitalRoute
   CasesDalreftransRoute: typeof CasesDalreftransRoute
   CasesNeostackRoute: typeof CasesNeostackRoute
+  CasesRealshipsRoute: typeof CasesRealshipsRoute
   CasesRudnRoute: typeof CasesRudnRoute
   CasesS7Route: typeof CasesS7Route
   CasesTishinaRoute: typeof CasesTishinaRoute
   CasesUrbanRoute: typeof CasesUrbanRoute
   CasesVodabroRoute: typeof CasesVodabroRoute
+  CasesVoltaRoute: typeof CasesVoltaRoute
   CasesVtbRoute: typeof CasesVtbRoute
   CasesYandexRoute: typeof CasesYandexRoute
   BlogIndexRoute: typeof BlogIndexRoute
@@ -343,6 +369,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CasesVtbRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cases/volta': {
+      id: '/cases/volta'
+      path: '/cases/volta'
+      fullPath: '/cases/volta'
+      preLoaderRoute: typeof CasesVoltaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/cases/vodabro': {
       id: '/cases/vodabro'
       path: '/cases/vodabro'
@@ -376,6 +409,13 @@ declare module '@tanstack/react-router' {
       path: '/cases/rudn'
       fullPath: '/cases/rudn'
       preLoaderRoute: typeof CasesRudnRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cases/realships': {
+      id: '/cases/realships'
+      path: '/cases/realships'
+      fullPath: '/cases/realships'
+      preLoaderRoute: typeof CasesRealshipsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cases/neostack': {
@@ -428,11 +468,13 @@ const rootRouteChildren: RootRouteChildren = {
   CasesAlfacapitalRoute: CasesAlfacapitalRoute,
   CasesDalreftransRoute: CasesDalreftransRoute,
   CasesNeostackRoute: CasesNeostackRoute,
+  CasesRealshipsRoute: CasesRealshipsRoute,
   CasesRudnRoute: CasesRudnRoute,
   CasesS7Route: CasesS7Route,
   CasesTishinaRoute: CasesTishinaRoute,
   CasesUrbanRoute: CasesUrbanRoute,
   CasesVodabroRoute: CasesVodabroRoute,
+  CasesVoltaRoute: CasesVoltaRoute,
   CasesVtbRoute: CasesVtbRoute,
   CasesYandexRoute: CasesYandexRoute,
   BlogIndexRoute: BlogIndexRoute,
