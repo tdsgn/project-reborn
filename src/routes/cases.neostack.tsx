@@ -32,7 +32,7 @@ export const Route = createFileRoute("/cases/neostack")({
       { property: "og:type", content: "article" },
     ],
   }),
-  component: NeoStackCase;
+  component: NeoStackCase,
 });
 
 const TAGS = ["Аналитика", "Прототипирование", "Брендинг", "Дизайн", "Разработка сайта", "Тестирование"];
