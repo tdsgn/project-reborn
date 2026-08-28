@@ -299,7 +299,10 @@ function VtbCase() {
                 <img src={trade2.url} alt="Имидж рубрики «Торговая идея» с графиком котировок" className="w-full" />
               </div>
               <Caption>Пример непосредственно поста ВК</Caption>
-              <img src={tradePost.url} alt="Пост ВКонтакте с макетом «Торговая идея»" className="w-full md:w-1/2" />
+              <div className="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
+                <img src={tradePost.url} alt="Пост ВКонтакте с макетом «Торговая идея»" className="w-full" />
+                <img src={tradePost2.url} alt="Пост ВКонтакте «Торговая идея» с графиком «Северстали»" className="w-full" />
+              </div>
             </ScrollReveal>
 
           </div>
