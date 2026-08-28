@@ -203,7 +203,7 @@ function AlfaCapitalCase() {
                 </h2>
               </ScrollReveal>
             </div>
-            <div className="md:col-span-8">
+            <div className="md:col-span-8 md:pt-[36px]">
               <ScrollReveal direction="up">
                 <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
