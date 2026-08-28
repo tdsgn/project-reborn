@@ -512,9 +512,11 @@ function DalreftransCase() {
                <ScrollReveal direction="right">
                   <div className="relative z-10 scale-110 md:scale-125">
                      <div className="grid grid-cols-1 gap-8">
-                        <img src="/assets/cases/fesco/testing-1.jpg" alt="Итоги 1" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
-                        <img src="/assets/cases/fesco/testing-2.jpg" alt="Итоги 2" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
+                        <img src={drt18.url} alt="Раздел «Активы»" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
+                        <img src={drt17.url} alt="Страница 404" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
+                        <img src={drt19.url} alt="Страница «Контакты» с интерактивной картой" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
                      </div>
+
                   </div>
                   <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[150%] h-[150%] bg-white/5 blur-[120px] rounded-full pointer-events-none" />
                </ScrollReveal>
