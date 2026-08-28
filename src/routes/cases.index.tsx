@@ -333,13 +333,14 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
   return (
     <article className="lv-case-card mx-auto flex w-[95%] flex-col">
       {(() => {
-        const Wrapper: any = (c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" || c.id === "alfacapital") ? Link : "a";
+        const Wrapper: any = (c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" || c.id === "alfacapital" || c.id === "yandex") ? Link : "a";
         const wrapperProps: any = 
           c.id === "tishina" ? { to: "/cases/tishina" } : 
           c.id === "rudn" ? { to: "/cases/rudn" } : 
           c.id === "s7" ? { to: "/cases/s7" } : 
           c.id === "dalreftrans" ? { to: "/cases/dalreftrans" } : 
           c.id === "alfacapital" ? { to: "/cases/alfacapital" } : 
+          c.id === "yandex" ? { to: "/cases/yandex" } : 
           { href: `#case-${c.id}` };
 
         return (
@@ -363,13 +364,14 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
 
       <div className="mt-5 flex flex-col gap-6 md:flex-row md:items-start md:justify-between md:gap-10">
         <div className={`min-w-0 flex-1 ${c.video ? "" : "lv-case-textblock"}`}>
-          {c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" || c.id === "alfacapital" ? (
+          {c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" || c.id === "alfacapital" || c.id === "yandex" ? (
             <Link
               to={
                 c.id === "tishina" ? "/cases/tishina" : 
                 c.id === "rudn" ? "/cases/rudn" : 
                 c.id === "s7" ? "/cases/s7" : 
                 c.id === "alfacapital" ? "/cases/alfacapital" : 
+                c.id === "yandex" ? "/cases/yandex" : 
                 "/cases/dalreftrans"
               }
 
