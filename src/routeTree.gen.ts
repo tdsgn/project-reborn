@@ -18,6 +18,7 @@ import { Route as CasesIndexRouteImport } from './routes/cases.index'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as CasesYandexRouteImport } from './routes/cases.yandex'
 import { Route as CasesVtbRouteImport } from './routes/cases.vtb'
+import { Route as CasesVodabroRouteImport } from './routes/cases.vodabro'
 import { Route as CasesTishinaRouteImport } from './routes/cases.tishina'
 import { Route as CasesS7RouteImport } from './routes/cases.s7'
 import { Route as CasesRudnRouteImport } from './routes/cases.rudn'
@@ -71,6 +72,11 @@ const CasesVtbRoute = CasesVtbRouteImport.update({
   path: '/cases/vtb',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CasesVodabroRoute = CasesVodabroRouteImport.update({
+  id: '/cases/vodabro',
+  path: '/cases/vodabro',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CasesTishinaRoute = CasesTishinaRouteImport.update({
   id: '/cases/tishina',
   path: '/cases/tishina',
@@ -121,6 +127,7 @@ export interface FileRoutesByFullPath {
   '/cases/rudn': typeof CasesRudnRoute
   '/cases/s7': typeof CasesS7Route
   '/cases/tishina': typeof CasesTishinaRoute
+  '/cases/vodabro': typeof CasesVodabroRoute
   '/cases/vtb': typeof CasesVtbRoute
   '/cases/yandex': typeof CasesYandexRoute
   '/blog/': typeof BlogIndexRoute
@@ -139,6 +146,7 @@ export interface FileRoutesByTo {
   '/cases/rudn': typeof CasesRudnRoute
   '/cases/s7': typeof CasesS7Route
   '/cases/tishina': typeof CasesTishinaRoute
+  '/cases/vodabro': typeof CasesVodabroRoute
   '/cases/vtb': typeof CasesVtbRoute
   '/cases/yandex': typeof CasesYandexRoute
   '/blog': typeof BlogIndexRoute
@@ -158,6 +166,7 @@ export interface FileRoutesById {
   '/cases/rudn': typeof CasesRudnRoute
   '/cases/s7': typeof CasesS7Route
   '/cases/tishina': typeof CasesTishinaRoute
+  '/cases/vodabro': typeof CasesVodabroRoute
   '/cases/vtb': typeof CasesVtbRoute
   '/cases/yandex': typeof CasesYandexRoute
   '/blog/': typeof BlogIndexRoute
@@ -178,6 +187,7 @@ export interface FileRouteTypes {
     | '/cases/rudn'
     | '/cases/s7'
     | '/cases/tishina'
+    | '/cases/vodabro'
     | '/cases/vtb'
     | '/cases/yandex'
     | '/blog/'
@@ -196,6 +206,7 @@ export interface FileRouteTypes {
     | '/cases/rudn'
     | '/cases/s7'
     | '/cases/tishina'
+    | '/cases/vodabro'
     | '/cases/vtb'
     | '/cases/yandex'
     | '/blog'
@@ -214,6 +225,7 @@ export interface FileRouteTypes {
     | '/cases/rudn'
     | '/cases/s7'
     | '/cases/tishina'
+    | '/cases/vodabro'
     | '/cases/vtb'
     | '/cases/yandex'
     | '/blog/'
@@ -233,6 +245,7 @@ export interface RootRouteChildren {
   CasesRudnRoute: typeof CasesRudnRoute
   CasesS7Route: typeof CasesS7Route
   CasesTishinaRoute: typeof CasesTishinaRoute
+  CasesVodabroRoute: typeof CasesVodabroRoute
   CasesVtbRoute: typeof CasesVtbRoute
   CasesYandexRoute: typeof CasesYandexRoute
   BlogIndexRoute: typeof BlogIndexRoute
@@ -304,6 +317,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CasesVtbRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cases/vodabro': {
+      id: '/cases/vodabro'
+      path: '/cases/vodabro'
+      fullPath: '/cases/vodabro'
+      preLoaderRoute: typeof CasesVodabroRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/cases/tishina': {
       id: '/cases/tishina'
       path: '/cases/tishina'
@@ -370,6 +390,7 @@ const rootRouteChildren: RootRouteChildren = {
   CasesRudnRoute: CasesRudnRoute,
   CasesS7Route: CasesS7Route,
   CasesTishinaRoute: CasesTishinaRoute,
+  CasesVodabroRoute: CasesVodabroRoute,
   CasesVtbRoute: CasesVtbRoute,
   CasesYandexRoute: CasesYandexRoute,
   BlogIndexRoute: BlogIndexRoute,

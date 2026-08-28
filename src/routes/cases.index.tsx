@@ -333,7 +333,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
   return (
     <article className="lv-case-card mx-auto flex w-[95%] flex-col">
       {(() => {
-        const Wrapper: any = (c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" || c.id === "alfacapital" || c.id === "yandex" || c.id === "vtb") ? Link : "a";
+        const Wrapper: any = (c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" || c.id === "alfacapital" || c.id === "yandex" || c.id === "vtb" || c.id === "vodabro") ? Link : "a";
         const wrapperProps: any = 
           c.id === "tishina" ? { to: "/cases/tishina" } : 
           c.id === "rudn" ? { to: "/cases/rudn" } : 
@@ -342,6 +342,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
           c.id === "alfacapital" ? { to: "/cases/alfacapital" } : 
           c.id === "yandex" ? { to: "/cases/yandex" } : 
           c.id === "vtb" ? { to: "/cases/vtb" } : 
+          c.id === "vodabro" ? { to: "/cases/vodabro" } : 
           { href: `#case-${c.id}` };
 
         return (
@@ -365,7 +366,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
 
       <div className="mt-5 flex flex-col gap-6 md:flex-row md:items-start md:justify-between md:gap-10">
         <div className={`min-w-0 flex-1 ${c.video ? "" : "lv-case-textblock"}`}>
-          {c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" || c.id === "alfacapital" || c.id === "yandex" || c.id === "vtb" ? (
+          {c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" || c.id === "alfacapital" || c.id === "yandex" || c.id === "vtb" || c.id === "vodabro" ? (
             <Link
               to={
                 c.id === "tishina" ? "/cases/tishina" : 
@@ -374,6 +375,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
                 c.id === "alfacapital" ? "/cases/alfacapital" : 
                 c.id === "yandex" ? "/cases/yandex" : 
                 c.id === "vtb" ? "/cases/vtb" : 
+                c.id === "vodabro" ? "/cases/vodabro" : 
                 "/cases/dalreftrans"
               }
 

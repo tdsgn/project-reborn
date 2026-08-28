@@ -193,6 +193,7 @@ const CASE_ROUTES: Record<string, string> = {
   alfacapital: "/cases/alfacapital",
   yandex: "/cases/yandex",
   vtb: "/cases/vtb",
+  vodabro: "/cases/vodabro",
 };
 
 function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
