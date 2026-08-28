@@ -187,6 +187,7 @@ const cases: Case[] = [
 
 const CASE_ROUTES: Record<string, string> = {
   rudn: "/cases/rudn",
+  cupis: "/cases/cupis",
   s7: "/cases/s7",
   tishina: "/cases/tishina",
   dalreftrans: "/cases/dalreftrans",
