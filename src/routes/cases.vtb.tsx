@@ -7,11 +7,14 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ScrollReveal } from "@/components/ScrollAnimations";
 import logo from "@/assets/cases/vtb/vtb-logo.png.asset.json";
-import eventPlane from "@/assets/cases/vtb/event-plane.png.asset.json";
-import eventPlanePost from "@/assets/cases/vtb/event-plane-post.png.asset.json";
+import event1 from "@/assets/cases/vtb/event-1.png.asset.json";
+import event2 from "@/assets/cases/vtb/event-2.png.asset.json";
+import eventPost1 from "@/assets/cases/vtb/event-post-1.png.asset.json";
+import eventPost2 from "@/assets/cases/vtb/event-post-2.png.asset.json";
 import trade1 from "@/assets/cases/vtb/trade-1.png.asset.json";
 import trade2 from "@/assets/cases/vtb/trade-2.png.asset.json";
 import tradePost from "@/assets/cases/vtb/trade-post.png.asset.json";
+import tradePost2 from "@/assets/cases/vtb/trade-post-2.png.asset.json";
 import book1 from "@/assets/cases/vtb/book-1.png.asset.json";
 import book2 from "@/assets/cases/vtb/book-2.png.asset.json";
 import book3 from "@/assets/cases/vtb/book-3.png.asset.json";
@@ -250,9 +253,15 @@ function VtbCase() {
               text="Главная новость рынка: короткий заголовок, крупный акцент на цифре и предметная фотография на светлом фоне."
             />
             <ScrollReveal direction="up">
-              <img src={eventPlane.url} alt="Макет рубрики «Событие дня» для ВТБ Капитал" className="mt-20 w-full md:w-1/2" />
+              <div className="mt-20 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
+                <img src={event1.url} alt="Макет рубрики «Событие дня»: кредит «Газпрома» у Mitsubishi UFJ" className="w-full" />
+                <img src={event2.url} alt="Макет рубрики «Событие дня»: IPO ГК «Самолет» на Мосбирже" className="w-full" />
+              </div>
               <Caption>Пример постов ВК</Caption>
-              <img src={eventPlanePost.url} alt="Макет «События дня» в контексте поста ВКонтакте" className="w-full md:w-1/2" />
+              <div className="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
+                <img src={eventPost1.url} alt="Пост ВКонтакте с макетом «Событие дня» про «Газпром»" className="w-full" />
+                <img src={eventPost2.url} alt="Пост ВКонтакте с макетом «Событие дня» про ГК «Самолет»" className="w-full" />
+              </div>
             </ScrollReveal>
 
           </div>
@@ -293,7 +302,10 @@ function VtbCase() {
                 <img src={trade2.url} alt="Имидж рубрики «Торговая идея» с графиком котировок" className="w-full" />
               </div>
               <Caption>Пример непосредственно поста ВК</Caption>
-              <img src={tradePost.url} alt="Пост ВКонтакте с макетом «Торговая идея»" className="w-full md:w-1/2" />
+              <div className="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
+                <img src={tradePost.url} alt="Пост ВКонтакте с макетом «Торговая идея»" className="w-full" />
+                <img src={tradePost2.url} alt="Пост ВКонтакте «Торговая идея» с графиком «Северстали»" className="w-full" />
+              </div>
             </ScrollReveal>
 
           </div>
