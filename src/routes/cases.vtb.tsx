@@ -7,20 +7,20 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ScrollReveal } from "@/components/ScrollAnimations";
 import logo from "@/assets/cases/vtb/vtb-logo.png.asset.json";
-import i01 from "@/assets/cases/vtb/vtb-01.jpg.asset.json";
-import i02 from "@/assets/cases/vtb/vtb-02.jpg.asset.json";
-import i03 from "@/assets/cases/vtb/vtb-03.jpg.asset.json";
-import i04 from "@/assets/cases/vtb/vtb-04.jpg.asset.json";
-import i05 from "@/assets/cases/vtb/vtb-05.jpg.asset.json";
-import i06 from "@/assets/cases/vtb/vtb-06.jpg.asset.json";
+import eventPlane from "@/assets/cases/vtb/event-plane.png.asset.json";
+import eventPlanePost from "@/assets/cases/vtb/event-plane-post.png.asset.json";
+import trade1 from "@/assets/cases/vtb/trade-1.png.asset.json";
+import trade2 from "@/assets/cases/vtb/trade-2.png.asset.json";
+import tradePost from "@/assets/cases/vtb/trade-post.png.asset.json";
+import book1 from "@/assets/cases/vtb/book-1.png.asset.json";
+import book2 from "@/assets/cases/vtb/book-2.png.asset.json";
+import book3 from "@/assets/cases/vtb/book-3.png.asset.json";
 import i07 from "@/assets/cases/vtb/vtb-07.jpg.asset.json";
 import i08 from "@/assets/cases/vtb/vtb-08.jpg.asset.json";
 import i09 from "@/assets/cases/vtb/vtb-09.jpg.asset.json";
 import i10 from "@/assets/cases/vtb/vtb-10.jpg.asset.json";
 import i11 from "@/assets/cases/vtb/vtb-11.jpg.asset.json";
-import i12 from "@/assets/cases/vtb/vtb-12.jpg.asset.json";
-import i13 from "@/assets/cases/vtb/vtb-13.jpg.asset.json";
-import i14 from "@/assets/cases/vtb/vtb-14.jpg.asset.json";
+
 
 export const Route = createFileRoute("/cases/vtb")({
   head: () => ({
@@ -206,7 +206,7 @@ function VtbCase() {
             <div className="md:col-span-4 sticky top-[120px] self-start z-[20]">
               <Stage num="этап 1" title="Клиент и задача" />
             </div>
-            <div className="md:col-span-8">
+            <div className="md:col-span-8 md:pt-[36px]">
               <ScrollReveal direction="up">
                 <div
                   className="space-y-12 text-black/80"
@@ -220,13 +220,10 @@ function VtbCase() {
                     Задача&nbsp;— придумать систему оформления публикаций: чтобы новости рынка, торговые идеи, цифры и&nbsp;инфографика
                     считывались за&nbsp;секунду, выделялись в&nbsp;ленте и&nbsp;при этом оставались в&nbsp;рамках корпоративного стиля банка.
                   </p>
-                  <p>
-                    Мы&nbsp;подготовили две концепции: светлую&nbsp;— эстетика минимализма, и&nbsp;альтернативную&nbsp;— строгую,
-                    построенную на&nbsp;фирменном синем цвете из&nbsp;брендбука.
-                  </p>
                 </div>
               </ScrollReveal>
             </div>
+
           </div>
         </section>
 
@@ -250,10 +247,11 @@ function VtbCase() {
               text="Главная новость рынка: короткий заголовок, крупный акцент на цифре и предметная фотография на светлом фоне."
             />
             <ScrollReveal direction="up">
-              <img src={i01.url} alt="Макеты рубрики «Событие дня» для ВТБ Капитал" className="mt-20 w-full" />
+              <img src={eventPlane.url} alt="Макет рубрики «Событие дня» для ВТБ Капитал" className="mt-20 w-full md:w-1/2" />
               <Caption>Пример постов ВК</Caption>
-              <img src={i02.url} alt="Макеты «События дня» в контексте постов ВКонтакте" className="w-full" />
+              <img src={eventPlanePost.url} alt="Макет «События дня» в контексте поста ВКонтакте" className="w-full md:w-1/2" />
             </ScrollReveal>
+
           </div>
         </section>
 
@@ -287,10 +285,14 @@ function VtbCase() {
               text="Аналитический формат: имидж с биржевым графиком, затемнение, белый заголовок по центру и кнопка «Читать» — визуальный намёк на переход к полному материалу."
             />
             <ScrollReveal direction="up">
-              <img src={i03.url} alt="Имиджи рубрики «Торговая идея» для соцсетей ВТБ Капитал" className="mt-20 w-full" />
+              <div className="mt-20 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
+                <img src={trade1.url} alt="Имидж рубрики «Торговая идея» с фотографией биржевого терминала" className="w-full" />
+                <img src={trade2.url} alt="Имидж рубрики «Торговая идея» с графиком котировок" className="w-full" />
+              </div>
               <Caption>Пример непосредственно поста ВК</Caption>
-              <img src={i04.url} alt="Пост ВКонтакте с макетом «Торговая идея»" className="w-full" />
+              <img src={tradePost.url} alt="Пост ВКонтакте с макетом «Торговая идея»" className="w-full md:w-1/2" />
             </ScrollReveal>
+
           </div>
         </section>
 
@@ -303,9 +305,13 @@ function VtbCase() {
               text="Рубрика для лонгридов: обложка книги в объёме, аннотация в две-три строки и имя автора. Показали три варианта композиции — от акцентного фирменного пятна до полностью белой сцены."
             />
             <ScrollReveal direction="up">
-              <img src={i05.url} alt="Варианты макетов рубрики «Обзор книги»" className="mt-20 w-full" />
-              <img src={i06.url} alt="Вариант макета «Обзор книги» с книгой в перспективе" className="mt-8 md:mt-12 w-full" />
+              <div className="mt-20 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
+                <img src={book1.url} alt="Макет «Обзор книги» с фирменным синим пятном" className="w-full" />
+                <img src={book2.url} alt="Макет «Обзор книги» на светлом фоне" className="w-full" />
+              </div>
+              <img src={book3.url} alt="Вариант макета «Обзор книги» с книгой в перспективе" className="mt-8 md:mt-12 w-full md:w-1/2" />
             </ScrollReveal>
+
           </div>
         </section>
 
@@ -353,23 +359,8 @@ function VtbCase() {
           </div>
         </section>
 
-        {/* CONCEPT 2 */}
-        <section className="px-8 py-40 md:px-12 md:py-64 border-t border-black/10">
-          <div className="w-full md:w-[80%] mx-auto">
-            <Stage
-              num="2 концепция (альтернатива)"
-              title="Строгость, лаконичность, фирменный цвет"
-              text="Были проанализированы макеты для печати из брендбука, где основу придаёт фирменный синий цвет, занимающий бОльшую площадь макета на тёмных вариантах. Также акцентно выделяется типографика, подчёркнутая линией 20°. Такие решения будут хорошо узнаваться устоявшимися клиентами банка и продолжать концептуальную идею фирменного стиля всей корпорации, не выбиваться из общего ряда."
-            />
-            <ScrollReveal direction="up">
-              <Caption>Несколько вариантов реализации концепции на примере первого поста</Caption>
-              <img src={i12.url} alt="Тёмные макеты второй концепции для ВТБ Капитал" className="w-full" />
-              <img src={i13.url} alt="Ещё три варианта тёмных макетов второй концепции" className="mt-8 md:mt-12 w-full" />
-              <Caption>Пример постов ВК данной стилистики</Caption>
-              <img src={i14.url} alt="Посты ВКонтакте в тёмной стилистике второй концепции" className="w-full" />
-            </ScrollReveal>
-          </div>
-        </section>
+
+
 
         {/* QUOTE DESIGNER */}
         <section className="px-8 py-32 md:px-12 md:py-48 border-t border-black/10 bg-neutral-50">
