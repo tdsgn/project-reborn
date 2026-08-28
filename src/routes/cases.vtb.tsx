@@ -14,6 +14,7 @@ import eventPost2 from "@/assets/cases/vtb/event-post-2.png.asset.json";
 import trade1 from "@/assets/cases/vtb/trade-1.png.asset.json";
 import trade2 from "@/assets/cases/vtb/trade-2.png.asset.json";
 import tradePost from "@/assets/cases/vtb/trade-post.png.asset.json";
+import tradePost2 from "@/assets/cases/vtb/trade-post-2.png.asset.json";
 import book1 from "@/assets/cases/vtb/book-1.png.asset.json";
 import book2 from "@/assets/cases/vtb/book-2.png.asset.json";
 import book3 from "@/assets/cases/vtb/book-3.png.asset.json";
