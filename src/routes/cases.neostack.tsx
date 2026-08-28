@@ -254,8 +254,17 @@ function NeoStackCase() {
                       </div>
                     ))}
                   </div>
+                  <div className="mt-16">
+                    <CoverVideo
+                      mp4={tasksMp4.url}
+                      webm={tasksWebm.url}
+                      poster={tasksJpg.url}
+                      className="w-full h-auto object-contain"
+                    />
+                  </div>
                 </div>
               </ScrollReveal>
+
 
               <ScrollReveal direction="up">
                 <div>
