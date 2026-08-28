@@ -307,6 +307,8 @@ function YandexCase() {
               <div className="mt-20 grid grid-cols-1 gap-8 md:gap-12">
                 <img src={img9.url} alt="Рекламный пост: настройте приём платежей под свой бизнес" className="w-full" />
                 <img src={img6.url} alt="Рекламный пост: настройте рекламу за несколько минут" className="w-full" />
+                <img src={img23.url} alt="Пост-подборка: три сервиса для тех, кто работает без бухгалтера" className="w-full" />
+
               </div>
             </ScrollReveal>
           </div>
