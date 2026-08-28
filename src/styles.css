@@ -760,3 +760,6 @@ html, body {
 }
 .lv-story-slide[data-active="false"] { filter: brightness(0.2); }
 .lv-story-slide[data-active="false"]:hover { filter: brightness(1); }
+
+/* Urban case: crop 2px black edge from top and right of screenshots */
+.lv-urban-shot { clip-path: inset(2px 2px 0 0); }
