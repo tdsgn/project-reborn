@@ -480,11 +480,20 @@ function NeoStackCase() {
                 </div>
               </ScrollReveal>
               <ScrollReveal direction="up">
+                <CoverVideo
+                  mp4={motionMp4.url}
+                  webm={motionWebm.url}
+                  poster={motionJpg.url}
+                  className="w-full h-auto object-contain"
+                />
+              </ScrollReveal>
+              <ScrollReveal direction="up">
                 <Quote
                   name="Дмитрий"
                   text="Главная задача — разработать современный дизайн-концепт, который бы пришёлся по вкусу и тёртым инженерам, и техническим директорам, и потенциальным сотрудникам компании. Поэтому выбор пал на строгие формы, крупную типографику и порционную подачу информации"
                 />
               </ScrollReveal>
+
             </div>
           </div>
         </section>
