@@ -238,13 +238,13 @@ function AlfaCapitalCase() {
                 <h3 className="mb-10 text-black/40 uppercase" style={{ fontSize: "14px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   Основные компоненты форм
                 </h3>
-                <img src={comp8.url} alt="Основные компоненты форм" className="w-full bg-white shadow-lg rounded-[20px] md:rounded-[40px]" />
+                <img src={comp8.url} alt="Основные компоненты форм" className="w-full" />
               </ScrollReveal>
               <ScrollReveal direction="up">
                 <h3 className="mb-10 text-black/40 uppercase" style={{ fontSize: "14px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   Для мобильной версии
                 </h3>
-                <img src={comp9.url} alt="Компоненты форм для мобильной версии" className="w-full bg-white shadow-lg rounded-[20px] md:rounded-[40px]" />
+                <img src={comp9.url} alt="Компоненты форм для мобильной версии" className="w-full" />
               </ScrollReveal>
             </div>
           </div>
@@ -263,8 +263,8 @@ function AlfaCapitalCase() {
             </ScrollReveal>
 
             <ScrollReveal direction="up">
-              <div className="mt-20 overflow-hidden rounded-[20px] md:rounded-[40px] bg-neutral-50">
-                <img src={alfa1.url} alt="Формы авторизации Альфа-Капитал" className="w-full object-cover" />
+              <div className="mt-20 md:w-[60%]">
+                <img src={alfa1.url} alt="Формы авторизации Альфа-Капитал" className="w-full h-auto" />
               </div>
             </ScrollReveal>
 
@@ -296,10 +296,10 @@ function AlfaCapitalCase() {
 
             <ScrollReveal direction="up">
               <div className="mt-20 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
-                <img src={alfa3.url} alt="Личный кабинет — экраны" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
-                <img src={alfa2.url} alt="Мобильные формы" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
-                <img src={alfa4.url} alt="Формы регистрации" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
-                <img src={alfa7.url} alt="Интеграция с Госуслугами" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                <img src={alfa3.url} alt="Личный кабинет — экраны" className="w-full" />
+                <img src={alfa2.url} alt="Мобильные формы" className="w-full" />
+                <img src={alfa4.url} alt="Формы регистрации" className="w-full" />
+                <img src={alfa7.url} alt="Интеграция с Госуслугами" className="w-full" />
               </div>
             </ScrollReveal>
           </div>
@@ -338,8 +338,8 @@ function AlfaCapitalCase() {
           <div className="w-full md:w-[80%] mx-auto">
             <ScrollReveal direction="up">
               <div className="grid grid-cols-1 gap-12">
-                <img src={alfa5.url} alt="Итоговые экраны личного кабинета" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
-                <img src={alfa6.url} alt="Итоговые экраны форм" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                <img src={alfa5.url} alt="Итоговые экраны личного кабинета" className="w-full" />
+                <img src={alfa6.url} alt="Итоговые экраны форм" className="w-full" />
               </div>
             </ScrollReveal>
           </div>
