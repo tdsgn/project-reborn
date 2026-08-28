@@ -7,18 +7,28 @@ import { Link } from "@tanstack/react-router";
 
 const clientLogos = CLIENT_LOGOS_SHORT;
 
-/** Первые 4 материала из раздела «Медиа» — всегда актуальные. */
-const articles = POSTS.slice(0, 4).map((p) => ({
-  author: p.author.name,
-  role: p.author.role,
-  avatar: p.author.avatar,
-  cover: p.image,
-  title: p.title,
-  date: p.date,
-  tag: p.tags[0] ?? "",
-  href: p.slug ? `/blog/${p.slug}` : p.href,
-  internal: Boolean(p.slug),
-}));
+/** Подборка материалов из раздела «Медиа» для главной. */
+const FEATURED_SLUGS = [
+  "uluchshili-zakaznuyu-razrabotku-provaliv-product",
+  "programmatic-platform-hybrid-tambov",
+  "nalogovie-lgoti-i-it-podderzhka",
+  "studia-t-v-top20-smm-agentstv-rossii",
+];
+
+const articles = FEATURED_SLUGS.map((s) => POSTS.find((p) => p.slug === s))
+  .filter((p): p is (typeof POSTS)[number] => Boolean(p))
+  .map((p) => ({
+    author: p.author.name,
+    role: p.author.role,
+    avatar: p.author.avatar,
+    cover: p.image,
+    title: p.title,
+    date: p.date,
+    tag: p.tags[0] ?? "",
+    href: p.slug ? `/blog/${p.slug}` : p.href,
+    internal: Boolean(p.slug),
+  }));
+
 
 /**
  * Full "YouTube" wordmark — red rounded play badge + bold word.
