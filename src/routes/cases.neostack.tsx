@@ -169,7 +169,28 @@ function NeoStackCase() {
                     </span>
                   ))}
                 </div>
+                <a
+                  href="https://www.neostk.com/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group relative mt-10 inline-flex items-center gap-6 overflow-hidden rounded-full border border-black/25 py-5 pl-10 pr-4 text-white bg-black transition-colors hover:border-black hover:bg-white hover:text-black"
+                >
+                  <span
+                    className="relative block overflow-hidden"
+                    style={{ fontWeight: 500, fontSize: "clamp(16px, 1.1vw, 19px)", lineHeight: 1.1, letterSpacing: "-0.01em" }}
+                  >
+                    <span className="block transition-transform duration-500 group-hover:-translate-y-full">Открыть сайт</span>
+                    <span className="absolute inset-0 block translate-y-full transition-transform duration-500 group-hover:translate-y-0">
+                      Открыть сайт
+                    </span>
+                  </span>
+                  <span className="relative grid h-14 w-14 shrink-0 overflow-hidden place-items-center rounded-full bg-white text-black transition-colors group-hover:bg-black group-hover:text-white">
+                    <ArrowUpRight className="h-6 w-6 transition-transform duration-500 group-hover:translate-x-[200%] group-hover:-translate-y-[200%]" strokeWidth={1.75} />
+                    <ArrowUpRight className="absolute h-6 w-6 -translate-x-[200%] translate-y-[200%] transition-transform duration-500 group-hover:translate-x-0 group-hover:translate-y-0" strokeWidth={1.75} />
+                  </span>
+                </a>
               </div>
+
 
               <div className="md:col-span-8">
                 <p
