@@ -13,6 +13,12 @@ import concept1 from "@/assets/cases/neostack/concept-1.png.asset.json";
 import concept2 from "@/assets/cases/neostack/concept-2.jpg.asset.json";
 import frontDesktop from "@/assets/cases/neostack/front-desktop.jpg.asset.json";
 import frontMobile from "@/assets/cases/neostack/front-mobile.jpg.asset.json";
+import tasksMp4 from "@/assets/cases/neostack/video-tasks.mp4.asset.json";
+import tasksWebm from "@/assets/cases/neostack/video-tasks.webm.asset.json";
+import tasksJpg from "@/assets/cases/neostack/video-tasks.jpg.asset.json";
+import motionMp4 from "@/assets/cases/neostack/video-motion.mp4.asset.json";
+import motionWebm from "@/assets/cases/neostack/video-motion.webm.asset.json";
+import motionJpg from "@/assets/cases/neostack/video-motion.jpg.asset.json";
 
 export const Route = createFileRoute("/cases/neostack")({
   head: () => ({
