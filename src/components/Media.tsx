@@ -1,19 +1,9 @@
 import { CLIENT_LOGOS_SHORT } from "@/data/clientLogos";
-import { byName } from "@/data/team";
 import { useEffect, useRef } from "react";
 import { Play, ArrowUpRight, ArrowLeft, ArrowRight } from "lucide-react";
 import podcastVideo from "@/assets/odnoy.mp4.asset.json";
-import pressVc from "@/assets/press/vcru.svg.asset.json";
-import pressHabr from "@/assets/press/habr.svg.asset.json";
-import pressVtomske from "@/assets/press/vtomske.svg.asset.json";
 import { POSTS } from "@/data/blogPosts";
 import { Link } from "@tanstack/react-router";
-
-const pressLogos: Record<string, string> = {
-  "vc.ru": pressVc.url,
-  habr: pressHabr.url,
-  "news.vtomske.ru": pressVtomske.url,
-};
 
 const clientLogos = CLIENT_LOGOS_SHORT;
 
