@@ -17,9 +17,13 @@ import book2 from "@/assets/cases/vtb/book-2.png.asset.json";
 import book3 from "@/assets/cases/vtb/book-3.png.asset.json";
 import i07 from "@/assets/cases/vtb/vtb-07.jpg.asset.json";
 import i08 from "@/assets/cases/vtb/vtb-08.jpg.asset.json";
-import i09 from "@/assets/cases/vtb/vtb-09.jpg.asset.json";
-import i10 from "@/assets/cases/vtb/vtb-10.jpg.asset.json";
-import i11 from "@/assets/cases/vtb/vtb-11.jpg.asset.json";
+import story1 from "@/assets/cases/vtb/story-1.png.asset.json";
+import story2 from "@/assets/cases/vtb/story-2.png.asset.json";
+import story3 from "@/assets/cases/vtb/story-3.png.asset.json";
+import info1 from "@/assets/cases/vtb/info-1.png.asset.json";
+import info1blob from "@/assets/cases/vtb/info-1-blob.png.asset.json";
+import info2 from "@/assets/cases/vtb/info-2.png.asset.json";
+import info2blob from "@/assets/cases/vtb/info-2-blob.png.asset.json";
 
 
 export const Route = createFileRoute("/cases/vtb")({
