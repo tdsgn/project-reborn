@@ -203,7 +203,7 @@ function DalreftransCase() {
                 </p>
                 
                 {/* Analyst Quote */}
-                <div className="mb-32 flex flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%]">
+                <div className="mb-32 flex flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%] lg:w-[84%]">
                   <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
                     <img 
                       src={byName("Мария").photo} 
@@ -278,7 +278,7 @@ function DalreftransCase() {
               {/* Designer Quote 1 & Screenshots */}
               <div className="w-full md:w-[80%] mx-auto">
                 <ScrollReveal direction="up">
-                  <div className="mb-24 flex flex-col md:flex-row gap-12 items-start bg-white p-12 rounded-[40px] border border-black/5 md:w-[60%]">
+                  <div className="mb-24 flex flex-col md:flex-row gap-12 items-start bg-white p-12 rounded-[40px] border border-black/5 md:w-[60%] lg:w-[84%]">
                     <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
                       <img 
                         src={byName("Мария").photo} 
@@ -307,7 +307,7 @@ function DalreftransCase() {
               {/* Designer Quote 2 */}
               <div className="w-full md:w-[80%] mx-auto pb-32">
                 <ScrollReveal direction="up">
-                  <div className="flex flex-col md:flex-row gap-12 items-start bg-white p-12 rounded-[40px] border border-black/5 md:w-[60%]">
+                  <div className="flex flex-col md:flex-row gap-12 items-start bg-white p-12 rounded-[40px] border border-black/5 md:w-[60%] lg:w-[84%]">
                     <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
                       <img 
                         src={byName("Мария").photo} 
@@ -465,7 +465,7 @@ function DalreftransCase() {
                   </p>
                 </div>
 
-                <div className="mt-20 flex flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%]">
+                <div className="mt-20 flex flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%] lg:w-[84%]">
                   <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
                     <img src={byName("Александр").photo} alt="Александр" className="h-full w-full object-cover object-top scale-110" />
                   </div>
@@ -528,7 +528,7 @@ function DalreftransCase() {
         <section className="bg-white px-8 py-40 md:px-12 md:py-64 border-t border-black/10">
           <div className="w-full md:w-[80%] mx-auto">
              <ScrollReveal direction="up">
-                <div className="flex flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%]">
+                <div className="flex flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%] lg:w-[84%]">
                    <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
                       <img src={byName("Валерий").photo} alt="Валерий Пеньков" className="h-full w-full object-cover object-top scale-110" />
                    </div>

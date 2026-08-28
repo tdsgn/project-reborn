@@ -271,7 +271,7 @@ function VtbCase() {
         {/* QUOTE ART DIRECTOR */}
         <section className="px-8 py-32 md:px-12 md:py-48 border-t border-black/10">
           <ScrollReveal direction="up">
-            <div className="mx-auto flex w-full max-w-[720px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
+            <div className="mx-auto flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
               <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
                 <img src={byName("Дмитрий").photo} alt="Дмитрий" className="h-full w-full object-cover object-top scale-110" />
               </div>
@@ -393,7 +393,7 @@ function VtbCase() {
         {/* QUOTE DESIGNER */}
         <section className="px-8 py-32 md:px-12 md:py-48 border-t border-black/10 bg-neutral-50">
           <ScrollReveal direction="up">
-            <div className="mx-auto flex w-full max-w-[720px] flex-col md:flex-row gap-12 items-start bg-white p-12 rounded-[40px] border border-black/5">
+            <div className="mx-auto flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-white p-12 rounded-[40px] border border-black/5">
               <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
                 <img src={byName("Мария").photo} alt="Мария" className="h-full w-full object-cover object-top scale-110" />
               </div>

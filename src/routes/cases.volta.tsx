@@ -442,7 +442,7 @@ function NumberedList({ label, items }: { label: string; items: string[] }) {
 
 function Quote({ name, role, text }: { name: string; role: string; text: string }) {
   return (
-    <div className="flex w-full max-w-[720px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
+    <div className="flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
       <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
         <img src={byName(name).photo} alt={name} className="h-full w-full object-cover object-top scale-110" />
       </div>
@@ -459,7 +459,7 @@ function Quote({ name, role, text }: { name: string; role: string; text: string 
 
 function ClientQuote({ name, role, text }: { name: string; role: string; text: string }) {
   return (
-    <div className="w-full max-w-[720px] bg-neutral-50 p-12 rounded-[40px] border border-black/5">
+    <div className="w-full max-w-[720px] lg:max-w-[1000px] bg-neutral-50 p-12 rounded-[40px] border border-black/5">
       <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">«{text}»</p>
       <div className="mt-6 flex flex-col">
         <span className="font-bold text-lg uppercase tracking-wider">{name}</span>
