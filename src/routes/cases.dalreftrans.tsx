@@ -15,6 +15,13 @@ import dsLong1 from "@/assets/cases/fesco/design-system-long-1.png.asset.json";
 import dsLong2 from "@/assets/cases/fesco/design-system-long-2.png.asset.json";
 import dsShort1 from "@/assets/cases/fesco/design-system-2-1.png.asset.json";
 import dsShort2 from "@/assets/cases/fesco/design-system-2-2.png.asset.json";
+import drt13 from "@/assets/cases/fesco/drt-13.jpg.asset.json";
+import drt14 from "@/assets/cases/fesco/drt-14.jpg.asset.json";
+import drt15 from "@/assets/cases/fesco/drt-15.jpg.asset.json";
+import drt16 from "@/assets/cases/fesco/drt-16.jpg.asset.json";
+import drt17 from "@/assets/cases/fesco/drt-17.jpg.asset.json";
+import drt18 from "@/assets/cases/fesco/drt-18.jpg.asset.json";
+import drt19 from "@/assets/cases/fesco/drt-19.jpg.asset.json";
 
 export const Route = createFileRoute("/cases/dalreftrans")({
   head: () => ({
@@ -416,13 +423,21 @@ function DalreftransCase() {
 
               <div className="mt-32 w-full md:w-[80%] mx-auto">
                  <ScrollReveal direction="up">
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                       <img src="/assets/cases/fesco/develop-1.jpg" alt="Разработка 1" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
-                       <img src="/assets/cases/fesco/develop-2.jpg" alt="Разработка 2" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
-                       <img src="/assets/cases/fesco/develop-3.jpg" alt="Разработка 3" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                    <h3 className="font-medium tracking-tight" style={{ fontSize: "clamp(32px, 3vw, 56px)", lineHeight: 1.05, letterSpacing: "-0.03em" }}>
+                      Мультиязычность сайта
+                    </h3>
+                    <p className="mt-8 max-w-4xl text-black/70" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                      У&nbsp;компании контент для разных стран отличался, поэтому нужна была возможность редактировать каждую версию независимо от&nbsp;других. В&nbsp;итоге каждая языковая версия сайта в&nbsp;админ. системе редактируется отдельно.
+                    </p>
+                    <div className="mt-20 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+                       <img src={drt13.url} alt="Мультиязычность: английская версия" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                       <img src={drt14.url} alt="Мультиязычность: китайская версия" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                       <img src={drt15.url} alt="Пункты отправления в админ. системе" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                       <img src={drt16.url} alt="Построение маршрута: информационные блоки" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
                     </div>
                  </ScrollReveal>
               </div>
+
             </div>
           </div>
         </section>
@@ -497,9 +512,11 @@ function DalreftransCase() {
                <ScrollReveal direction="right">
                   <div className="relative z-10 scale-110 md:scale-125">
                      <div className="grid grid-cols-1 gap-8">
-                        <img src="/assets/cases/fesco/testing-1.jpg" alt="Итоги 1" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
-                        <img src="/assets/cases/fesco/testing-2.jpg" alt="Итоги 2" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
+                        <img src={drt18.url} alt="Раздел «Активы»" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
+                        <img src={drt17.url} alt="Страница 404" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
+                        <img src={drt19.url} alt="Страница «Контакты» с интерактивной картой" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
                      </div>
+
                   </div>
                   <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[150%] h-[150%] bg-white/5 blur-[120px] rounded-full pointer-events-none" />
                </ScrollReveal>
@@ -511,12 +528,12 @@ function DalreftransCase() {
         <section className="bg-white px-8 py-40 md:px-12 md:py-64 border-t border-black/10">
           <div className="w-full md:w-[80%] mx-auto">
              <ScrollReveal direction="up">
-                <div className="flex flex-col md:flex-row gap-16 items-start">
-                   <div className="relative h-48 w-48 shrink-0 overflow-hidden rounded-full border-8 border-white shadow-2xl ring-1 ring-black/5">
+                <div className="flex flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%]">
+                   <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
                       <img src={byName("Валерий").photo} alt="Валерий Пеньков" className="h-full w-full object-cover object-top scale-110" />
                    </div>
-                   <div className="flex flex-col gap-10">
-                      <p className="text-xl md:text-2xl font-light italic text-black/90 leading-snug">
+                   <div className="flex flex-col gap-6">
+                      <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">
                         «В&nbsp;итоге получился хороший кейс. Простой сайт с&nbsp;обилием технических интеграций, оптимизаций и&nbsp;применением новых решений. Новый сайт отлично был встроен в&nbsp;экосистему компании. Я&nbsp;доволен командой и&nbsp;итоговым результатом»
                       </p>
                       <div className="flex flex-col">
@@ -526,6 +543,7 @@ function DalreftransCase() {
                    </div>
                 </div>
              </ScrollReveal>
+
           </div>
         </section>
 
@@ -535,7 +553,7 @@ function DalreftransCase() {
              <div className="max-w-4xl">
                 <ScrollReveal direction="up">
                   <h2 style={{ fontSize: "clamp(48px, 4.5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
-                    Готовы обсудить <br /> ваш логистический <br /> проект?
+                    Готовы обсудить <br /> ваш проект?
                   </h2>
                   <p className="mt-12 text-black/50 text-2xl max-w-2xl leading-relaxed">
                     Мы поможем автоматизировать процессы и создать современный цифровой продукт для вашей компании.
