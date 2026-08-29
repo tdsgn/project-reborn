@@ -169,7 +169,7 @@ export function Numbers() {
                 </div>
 
                 <p
-                  className="max-w-[300px] self-end text-right text-foreground/75"
+                  className="lv-stat-caption max-w-[300px] self-end text-right text-foreground/75"
                   style={{
                     fontWeight: 400,
                     fontSize: "clamp(18px, 1.25vw, 23px)",
