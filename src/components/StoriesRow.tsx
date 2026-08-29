@@ -824,7 +824,7 @@ export function StoriesRow() {
                           </div>
 
                           <div className="absolute left-4 right-4 top-9 z-10 flex items-center gap-2">
-                            <span className="text-[14px] font-medium text-white/90">{g.title}</span>
+                            <span className="text-[15px] font-medium text-white/90">{g.title}</span>
                           </div>
 
                             {/* Кликабельная область поверх картинки */}
