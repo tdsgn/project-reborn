@@ -39,7 +39,7 @@ function AwardChip({
   const stackWidth = ringSize + offset * (shown - 1);
 
   return (
-    <div className="flex flex-col gap-6 p-8 md:p-10">
+    <div className="lv-award-chip flex flex-col gap-6 p-8 md:p-10">
       <div className="flex items-center gap-5">
         <div
           className="relative shrink-0"
