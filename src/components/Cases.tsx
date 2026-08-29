@@ -276,7 +276,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
             {c.title}
           </h3>
           <p
-            className="mt-4 max-w-[980px] text-white/65"
+            className="lv-case-desc mt-4 max-w-[980px] text-white/65"
             style={{
               fontSize: "clamp(19px, 1.3vw, 23px)",
               lineHeight: 1.5,
@@ -405,7 +405,7 @@ export function Cases() {
         </div>
 
         {/* Grid — chulakov-style: airy gaps, second column offset down */}
-        <div className="grid grid-cols-1 gap-x-10 gap-y-36 md:grid-cols-2 md:gap-x-16 md:gap-y-52" data-reveal-stagger="0.1" data-reveal-wrap="2">
+        <div className="grid grid-cols-1 gap-x-10 gap-y-16 md:grid-cols-2 md:gap-x-16 md:gap-y-52" data-reveal-stagger="0.1" data-reveal-wrap="2">
           {cases.map((c, i) => (
             <div key={c.id} className={i % 2 === 1 ? "md:mt-32" : ""}>
               <CaseCard c={c} onPlay={setActive} />

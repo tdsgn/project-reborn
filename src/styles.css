@@ -899,7 +899,16 @@ html, body {
   .lv-award-chip > span:last-child { font-size: 17px !important; line-height: 1.25 !important; }
 
   /* 1 — подписи под сторис: на 3 пункта меньше */
-  .lv-story-cap.lv-story-cap { font-size: 16px !important; }
+  .lv-story-cap.lv-story-cap {
+    font-size: 15px !important;
+    color: #666 !important;
+    line-height: 1.35 !important;
+    letter-spacing: -0.02em !important;
+  }
+
+  /* подпись под заголовком кейсов и медиа — на 2 пункта меньше */
+  .lv-case-desc.lv-case-desc { font-size: 17px !important; }
+  .lv-media-title.lv-media-title { font-size: 19px !important; }
 
   /* 10 — награды на обложках кейсов */
   .lv-award-coins { zoom: 0.5; }
