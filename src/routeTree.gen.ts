@@ -26,6 +26,7 @@ import { Route as CasesS7RouteImport } from './routes/cases.s7'
 import { Route as CasesRudnRouteImport } from './routes/cases.rudn'
 import { Route as CasesRealshipsRouteImport } from './routes/cases.realships'
 import { Route as CasesNeostackRouteImport } from './routes/cases.neostack'
+import { Route as CasesInproRouteImport } from './routes/cases.inpro'
 import { Route as CasesDalreftransRouteImport } from './routes/cases.dalreftrans'
 import { Route as CasesCupisRouteImport } from './routes/cases.cupis'
 import { Route as CasesAxoftRouteImport } from './routes/cases.axoft'
@@ -118,6 +119,11 @@ const CasesNeostackRoute = CasesNeostackRouteImport.update({
   path: '/cases/neostack',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CasesInproRoute = CasesInproRouteImport.update({
+  id: '/cases/inpro',
+  path: '/cases/inpro',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CasesDalreftransRoute = CasesDalreftransRouteImport.update({
   id: '/cases/dalreftrans',
   path: '/cases/dalreftrans',
@@ -162,6 +168,7 @@ export interface FileRoutesByFullPath {
   '/cases/axoft': typeof CasesAxoftRoute
   '/cases/cupis': typeof CasesCupisRoute
   '/cases/dalreftrans': typeof CasesDalreftransRoute
+  '/cases/inpro': typeof CasesInproRoute
   '/cases/neostack': typeof CasesNeostackRoute
   '/cases/realships': typeof CasesRealshipsRoute
   '/cases/rudn': typeof CasesRudnRoute
@@ -187,6 +194,7 @@ export interface FileRoutesByTo {
   '/cases/axoft': typeof CasesAxoftRoute
   '/cases/cupis': typeof CasesCupisRoute
   '/cases/dalreftrans': typeof CasesDalreftransRoute
+  '/cases/inpro': typeof CasesInproRoute
   '/cases/neostack': typeof CasesNeostackRoute
   '/cases/realships': typeof CasesRealshipsRoute
   '/cases/rudn': typeof CasesRudnRoute
@@ -213,6 +221,7 @@ export interface FileRoutesById {
   '/cases/axoft': typeof CasesAxoftRoute
   '/cases/cupis': typeof CasesCupisRoute
   '/cases/dalreftrans': typeof CasesDalreftransRoute
+  '/cases/inpro': typeof CasesInproRoute
   '/cases/neostack': typeof CasesNeostackRoute
   '/cases/realships': typeof CasesRealshipsRoute
   '/cases/rudn': typeof CasesRudnRoute
@@ -240,6 +249,7 @@ export interface FileRouteTypes {
     | '/cases/axoft'
     | '/cases/cupis'
     | '/cases/dalreftrans'
+    | '/cases/inpro'
     | '/cases/neostack'
     | '/cases/realships'
     | '/cases/rudn'
@@ -265,6 +275,7 @@ export interface FileRouteTypes {
     | '/cases/axoft'
     | '/cases/cupis'
     | '/cases/dalreftrans'
+    | '/cases/inpro'
     | '/cases/neostack'
     | '/cases/realships'
     | '/cases/rudn'
@@ -290,6 +301,7 @@ export interface FileRouteTypes {
     | '/cases/axoft'
     | '/cases/cupis'
     | '/cases/dalreftrans'
+    | '/cases/inpro'
     | '/cases/neostack'
     | '/cases/realships'
     | '/cases/rudn'
@@ -316,6 +328,7 @@ export interface RootRouteChildren {
   CasesAxoftRoute: typeof CasesAxoftRoute
   CasesCupisRoute: typeof CasesCupisRoute
   CasesDalreftransRoute: typeof CasesDalreftransRoute
+  CasesInproRoute: typeof CasesInproRoute
   CasesNeostackRoute: typeof CasesNeostackRoute
   CasesRealshipsRoute: typeof CasesRealshipsRoute
   CasesRudnRoute: typeof CasesRudnRoute
@@ -451,6 +464,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CasesNeostackRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cases/inpro': {
+      id: '/cases/inpro'
+      path: '/cases/inpro'
+      fullPath: '/cases/inpro'
+      preLoaderRoute: typeof CasesInproRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/cases/dalreftrans': {
       id: '/cases/dalreftrans'
       path: '/cases/dalreftrans'
@@ -509,6 +529,7 @@ const rootRouteChildren: RootRouteChildren = {
   CasesAxoftRoute: CasesAxoftRoute,
   CasesCupisRoute: CasesCupisRoute,
   CasesDalreftransRoute: CasesDalreftransRoute,
+  CasesInproRoute: CasesInproRoute,
   CasesNeostackRoute: CasesNeostackRoute,
   CasesRealshipsRoute: CasesRealshipsRoute,
   CasesRudnRoute: CasesRudnRoute,
