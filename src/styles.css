@@ -703,6 +703,10 @@ html, body {
 @media (min-device-width: 768px) and (max-device-width: 1919.98px) {
   .lv-tiles-grid { width: 142% !important; height: 142% !important; }
   .lv-client-logo { height: 60px !important; max-width: 195px !important; }
+  .p-8:not(.lv-award-chip) {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
   .lv-media-scroller { gap: 4rem !important; }
 }
 
@@ -729,6 +733,10 @@ html, body {
   .lv-tiles { height: 90vh !important; }
   .lv-tiles-grid { width: 180% !important; height: 156% !important; }
   .lv-client-logo { height: 40px !important; max-width: 130px !important; }
+  .p-8:not(.lv-award-chip) {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
   .lv-media-scroller { gap: 6rem !important; }
   .lv-media-card { width: calc((100vw - 3rem - 12rem) / 2.1) !important; }
   .lv-br { display: initial !important; }
@@ -815,6 +823,10 @@ html, body {
 @media (max-width: 767.98px) {
   /* 6 — единые отступы слева/справа по всему сайту */
   .px-6, .px-8, .px-10, .px-12, .px-14, .px-\[40px\] {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .p-8:not(.lv-award-chip) {
     padding-left: 20px !important;
     padding-right: 20px !important;
   }
