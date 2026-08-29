@@ -107,7 +107,7 @@ export function Footer() {
               </button>
 
               {/* Messenger buttons — thinner + longer, nav-flip style (same label on hover) */}
-              <div className="mt-10 flex flex-wrap items-center gap-4">
+              <div className="mt-10 flex flex-nowrap items-center gap-3 md:gap-4">
                 {contacts.map(({ label, value, href, Icon }) => (
                   <a
                     key={label}
@@ -115,7 +115,7 @@ export function Footer() {
                     target="_blank"
                     rel="noreferrer"
                     aria-label={`${label} ${value}`}
-                    className="group/more relative inline-flex items-center gap-8 overflow-hidden rounded-full border border-black/25 py-2 pl-10 pr-2 text-[#0a0a0a] transition-colors hover:border-[#0a0a0a] hover:bg-[#0a0a0a] hover:text-white md:py-2.5 md:pl-14 md:pr-2.5"
+                    className="lv-contact-pill group/more relative inline-flex items-center gap-8 overflow-hidden rounded-full border border-black/25 py-2 pl-10 pr-2 text-[#0a0a0a] transition-colors hover:border-[#0a0a0a] hover:bg-[#0a0a0a] hover:text-white md:py-2.5 md:pl-14 md:pr-2.5"
                   >
                     <span
                       className="relative block overflow-hidden"
