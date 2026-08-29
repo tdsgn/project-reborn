@@ -12,8 +12,8 @@ import pressHabr from "@/assets/press/habr.svg.asset.json";
 import pressVtomske from "@/assets/press/vtomske.svg.asset.json";
 import ceoPhoto from "@/assets/ceo-penkov.jpg.asset.json";
 import anastasiaPhoto from "@/assets/anastasia-penkova.jpg.asset.json";
-import pressForbes from "@/assets/press/forbes.png";
-import pressRbc from "@/assets/press/rbc.png";
+import pressForbes from "@/assets/press/forbes.webp";
+import pressRbc from "@/assets/press/rbc.webp";
 import {
   AUTHORS,
   CATEGORIES,

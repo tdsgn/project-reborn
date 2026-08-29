@@ -2,10 +2,10 @@
   "version": 1,
   "asset_id": "43a57ca0-8922-4c8a-b9b9-7bf1df7568d7",
   "project_id": "e4bfedb7-fd1a-4b4e-a5ec-bcf6779eecc8",
-  "url": "/media/43a57ca0-8922-4c8a-b9b9-7bf1df7568d7/team_4.jpg",
+  "url": "/media/43a57ca0-8922-4c8a-b9b9-7bf1df7568d7/team_4.webp",
   "r2_key": "a/v1/e4bfedb7-fd1a-4b4e-a5ec-bcf6779eecc8/43a57ca0-8922-4c8a-b9b9-7bf1df7568d7/team_4.jpg",
-  "original_filename": "team_4.jpg",
-  "size": 479729,
-  "content_type": "image/jpeg",
+  "original_filename": "team_4.webp",
+  "size": 62130,
+  "content_type": "image/webp",
   "created_at": "2026-08-27T16:23:46Z"
 }

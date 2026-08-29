@@ -2,10 +2,10 @@
   "version": 1,
   "asset_id": "aad1baf4-622f-469c-a1ff-79f51cbc488e",
   "project_id": "e4bfedb7-fd1a-4b4e-a5ec-bcf6779eecc8",
-  "url": "/media/aad1baf4-622f-469c-a1ff-79f51cbc488e/axoft-cover.jpg",
+  "url": "/media/aad1baf4-622f-469c-a1ff-79f51cbc488e/axoft-cover.webp",
   "r2_key": "a/v1/e4bfedb7-fd1a-4b4e-a5ec-bcf6779eecc8/aad1baf4-622f-469c-a1ff-79f51cbc488e/axoft-cover.jpg",
-  "original_filename": "axoft-cover.jpg",
-  "size": 20288,
-  "content_type": "image/jpeg",
+  "original_filename": "axoft-cover.webp",
+  "size": 10948,
+  "content_type": "image/webp",
   "created_at": "2026-08-27T16:30:07Z"
 }

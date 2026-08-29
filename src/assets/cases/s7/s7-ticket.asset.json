@@ -2,10 +2,10 @@
   "version": 1,
   "asset_id": "023c05c7-4380-4ed9-97d7-c5592c7fe893",
   "project_id": "e4bfedb7-fd1a-4b4e-a5ec-bcf6779eecc8",
-  "url": "/media/023c05c7-4380-4ed9-97d7-c5592c7fe893/s7-ticket.jpg",
+  "url": "/media/023c05c7-4380-4ed9-97d7-c5592c7fe893/s7-ticket.webp",
   "r2_key": "a/v1/e4bfedb7-fd1a-4b4e-a5ec-bcf6779eecc8/023c05c7-4380-4ed9-97d7-c5592c7fe893/s7-ticket.jpg",
-  "original_filename": "s7-ticket.jpg",
-  "size": 850424,
-  "content_type": "image/png",
+  "original_filename": "s7-ticket.webp",
+  "size": 114274,
+  "content_type": "image/webp",
   "created_at": "2026-08-27T16:28:00Z"
 }

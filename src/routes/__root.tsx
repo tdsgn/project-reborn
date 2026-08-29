@@ -87,8 +87,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:title", content: "Студия Т — создание сайтов, сервисов и мобильных приложений, реклама и соцсети" },
       { property: "og:description", content: "Digital-агентство Студия Т: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
       { name: "twitter:description", content: "Digital-агентство Студия Т: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
-      { property: "og:image", content: "https://tdsgn.ru/media/site/og-cover.png" },
-      { name: "twitter:image", content: "https://tdsgn.ru/media/site/og-cover.png" },
+      { property: "og:image", content: "https://tdsgn.ru/media/site/og-cover.webp" },
+      { name: "twitter:image", content: "https://tdsgn.ru/media/site/og-cover.webp" },
     ],
     links: [{ rel: "icon", href: "/favicon.png", type: "image/png" }],
     scripts: [
