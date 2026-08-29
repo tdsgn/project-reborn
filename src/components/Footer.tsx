@@ -70,7 +70,7 @@ export function Footer() {
           filter: "saturate(1.05)",
         }}
       />
-      <div className="w-full px-[32px] pb-[32px] pt-[40vh] md:px-[40px] md:pb-[40px] md:pt-[40vh]">
+      <div className="w-full px-0 pb-0 pt-[90px] md:px-[40px] md:pb-[40px] md:pt-[40vh]">
         <footer className="relative w-full overflow-hidden bg-white text-[#0a0a0a]">
 
 
