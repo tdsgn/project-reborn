@@ -98,8 +98,10 @@ export function Showreel() {
 
 
   // Interpolate horizontal padding from 40px down to 0.
-  const pad = `${(1 - progress) * 40}px`;
-  const radius = `${(1 - progress) * 8}px`;
+  // На мобильных шоурил сразу во всю ширину экрана.
+  const isMobile = typeof window !== "undefined" && window.innerWidth < 768;
+  const pad = isMobile ? "0px" : `${(1 - progress) * 40}px`;
+  const radius = isMobile ? "0px" : `${(1 - progress) * 8}px`;
 
   return (
     <section ref={ref} className="w-full pt-2 md:pt-3" style={{ paddingLeft: pad, paddingRight: pad }}>
