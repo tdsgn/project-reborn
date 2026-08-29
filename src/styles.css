@@ -806,3 +806,97 @@ html, body {
 @media (max-width: 767.98px) {
   :root { --lv-ring: 92px; }
 }
+
+
+/* ==================================================================
+   МОБИЛЬНАЯ АДАПТАЦИЯ (только телефоны, ≤767px)
+   Единый горизонтальный отступ 20px — как у лого и бургера в шапке.
+================================================================== */
+@media (max-width: 767.98px) {
+  /* 6 — единые отступы слева/справа по всему сайту */
+  .px-6, .px-8, .px-10, .px-12 {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .lv-media-scroller {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+    gap: 20px !important;
+  }
+
+  /* 15 + 18 — единый стиль мелких капсовых подписей и шильдиков */
+  [style*="letter-spacing: 0.06em"],
+  [style*="letter-spacing: 0.08em"],
+  [style*="letter-spacing: 0.14em"],
+  [style*="letter-spacing: 0.16em"],
+  [style*="letter-spacing: 0.18em"] {
+    letter-spacing: 0.02em !important;
+    font-size: 11px !important;
+    line-height: 1.3 !important;
+  }
+
+  /* 2 — воздух над лидом в hero */
+  .lv-m-hero-lead { margin-top: 30px !important; }
+
+  /* 3 — «слово учредителя» */
+  .lv-founder-kicker.lv-founder-kicker {
+    font-size: 9px !important;
+    letter-spacing: 0.02em !important;
+  }
+
+  /* 7 — видеокарточка под блоком «Компания»: центрируем и вписываем */
+  .lv-voice-wrap {
+    justify-content: center !important;
+    padding-right: 0 !important;
+  }
+  .lv-voice-card { zoom: 0.62; }
+
+  /* 8 — цифры: колонка вместо ряда, ничего не вылезает */
+  .lv-stat-row {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 14px !important;
+    min-height: 0 !important;
+    padding-top: 56px !important;
+    padding-bottom: 56px !important;
+  }
+  .lv-stat-row > div > span:first-child { font-size: 88px !important; }
+  .lv-stat-caption {
+    max-width: 100% !important;
+    text-align: left !important;
+    align-self: flex-start !important;
+  }
+
+  /* 9 — награды в блоке «Компания» */
+  .lv-award-chip { zoom: 0.68; }
+
+  /* 10 — награды на обложках кейсов */
+  .lv-award-coins { zoom: 0.5; }
+
+  /* 11 — ховер-кружок «Смотреть кейс» пропорционально десктопу */
+  .lv-cta-circle.lv-cta-circle { width: 112px; height: 112px; }
+  .lv-cta-circle svg { width: 28px; height: 28px; }
+  .lv-cta-circle { font-size: 13px !important; }
+  .lv-cta-circle .flex.flex-col { gap: 6px !important; }
+
+  /* 12 — карусель фото: сохраняем оригинальные пропорции */
+  .lv-tile { background: transparent !important; }
+  .lv-tile-img { object-fit: contain !important; }
+
+  /* 13 — кнопка play в подкасте */
+  .lv-podcast-play.lv-podcast-play { height: 74px !important; width: 74px !important; }
+
+  /* 14 — «Смотреть все выпуски» ближе к тексту */
+  .lv-allep { margin-top: 48px !important; }
+
+  /* 16 — карточка медиа во всю ширину экрана */
+  .lv-media-card.lv-media-card { width: calc(100vw - 40px) !important; }
+
+  /* 17 — услуги */
+  .lv-svc-title { font-size: 21px !important; letter-spacing: -0.02em !important; }
+  .lv-svc-body { padding-top: 18px !important; }
+
+  /* 19 — подвал */
+  .lv-contact-pill { padding-left: 18px !important; gap: 12px !important; }
+  .lv-contact-pill > span:first-child { font-size: 15px !important; }
+}
