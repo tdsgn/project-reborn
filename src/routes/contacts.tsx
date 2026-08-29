@@ -76,13 +76,13 @@ function ContactsPage() {
         <div className="h-[60px] lg:h-[90px]" />
 
         {/* Top: two giant phone/email columns */}
-        <section className="w-full px-5 pt-[calc(96px+6vh)] md:px-10 md:pt-[calc(112px+6vh)]">
+        <section className="w-full px-5 pt-[calc(67px+4vh)] md:px-10 md:pt-[calc(112px+6vh)]">
           <div className="grid grid-cols-1 gap-16 md:grid-cols-12 md:gap-16">
             <div className="md:col-span-5">
               <p className="uppercase text-muted-foreground" style={LABEL_STYLE}>
                 Написать нам
               </p>
-              <div className="mt-6 flex items-end gap-4">
+              <div className="mt-6 flex items-center gap-4">
                 <a
                   href="mailto:mail@tdsgn.ru"
                   className="block text-foreground transition-opacity hover:opacity-70"
@@ -95,9 +95,9 @@ function ContactsPage() {
                   onClick={handleCopyEmail}
                   aria-label={emailCopied ? "Email скопирован" : "Скопировать email"}
                   title={emailCopied ? "Скопировано" : "Скопировать"}
-                  className="mb-2 inline-flex h-14 w-14 shrink-0 translate-y-[4px] items-center justify-center rounded-full border border-border text-foreground transition-all hover:bg-foreground hover:text-background"
+                  className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-border text-foreground transition-all hover:bg-foreground hover:text-background md:mb-2 md:h-14 md:w-14 md:translate-y-[4px]"
                 >
-                  {emailCopied ? <Check size={24} /> : <Copy size={24} />}
+                  {emailCopied ? <Check className="h-4 w-4 md:h-6 md:w-6" /> : <Copy className="h-4 w-4 md:h-6 md:w-6" />}
                 </button>
               </div>
 
@@ -214,13 +214,13 @@ function ContactsPage() {
                         </span>
                       </span>
                       <p
-                        className="mt-1 opacity-60"
+                        className="ceo-caption mt-1 opacity-60"
                         style={{ fontSize: "13px", letterSpacing: "0.02em" }}
                       >
                         Валерий Пеньков — из первых рук про бизнес и саморазвитие
                       </p>
                     </div>
-                    <span className="relative ml-4 flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full bg-background text-foreground transition-colors duration-300 group-hover:bg-foreground group-hover:text-background">
+                    <span className="ceo-arrow relative ml-4 flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full bg-background text-foreground transition-colors duration-300 group-hover:bg-foreground group-hover:text-background">
                       <svg viewBox="0 0 24 24" className="h-5 w-5 transition-transform duration-500 ease-out group-hover:translate-x-[200%] group-hover:-translate-y-[200%]" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
                         <path strokeLinecap="round" strokeLinejoin="round" d="M7 17L17 7M9 7h8v8" />
                       </svg>
@@ -235,7 +235,7 @@ function ContactsPage() {
           </div>
 
           {/* В социальных сетях */}
-          <div className="mt-[-12px]">
+          <div className="mt-10 md:mt-[-12px]">
             <p className="uppercase text-muted-foreground" style={LABEL_STYLE}>
               В социальных сетях
             </p>
@@ -261,15 +261,15 @@ function ContactsPage() {
                 </a>
               ))}
             </div>
-            <div className="h-[120px]" />
+            <div className="h-8 md:h-[120px]" />
           </div>
 
           {/* Spacer before legal */}
-          <div className="h-40 md:h-56" />
+          <div className="h-6 md:h-56" />
 
           {/* Legal fine print */}
           <p
-            className="max-w-[520px] uppercase text-muted-foreground"
+            className="contacts-legal max-w-[520px] uppercase text-muted-foreground"
             style={{
               fontSize: "11px",
               fontWeight: 500,
@@ -407,7 +407,7 @@ function ContactsPage() {
                     <button
                       type="submit"
                       disabled={!agreePersonal}
-                      className="group/submit relative inline-flex items-center gap-6 self-start overflow-hidden rounded-full border border-foreground bg-foreground py-4 pl-8 pr-3 text-background transition-colors hover:bg-background hover:text-foreground disabled:opacity-40 md:self-end md:py-5 md:pl-10 md:pr-4"
+                      className="contacts-cta group/submit relative inline-flex items-center gap-6 self-start overflow-hidden rounded-full border border-foreground bg-foreground py-4 pl-8 pr-3 text-background transition-colors hover:bg-background hover:text-foreground disabled:opacity-40 md:self-end md:py-5 md:pl-10 md:pr-4"
                     >
                       <span
                         className="relative block overflow-hidden"
@@ -739,7 +739,7 @@ function DirectorQuoteSection() {
               href="https://t.me/vpenkoff"
               target="_blank"
               rel="noreferrer"
-              className="group/writepersonal relative inline-flex items-center gap-6 overflow-hidden rounded-full border border-white/25 py-4 pl-8 pr-3 text-white transition-colors hover:border-white hover:bg-white hover:text-[oklch(0.08_0_0)] md:py-5 md:pl-10 md:pr-4"
+              className="contacts-cta group/writepersonal relative inline-flex items-center gap-6 overflow-hidden rounded-full border border-white/25 py-4 pl-8 pr-3 text-white transition-colors hover:border-white hover:bg-white hover:text-[oklch(0.08_0_0)] md:py-5 md:pl-10 md:pr-4"
             >
               <span
                 className="relative block overflow-hidden"
@@ -784,7 +784,7 @@ function DirectorQuoteSection() {
         </div>
 
         {/* Right — portrait card, top-aligned with the heading */}
-        <div className="relative mr-auto w-[55%]">
+        <div className="relative -order-1 w-full md:order-none md:mr-auto md:w-[55%]">
           <div
             className="relative overflow-hidden rounded-[24px] border border-white/10"
             style={{
@@ -825,7 +825,7 @@ function DirectorQuoteSection() {
                 Валерий Пеньков
               </div>
               <div
-                className="mt-1 uppercase text-white/50"
+                className="founder-sign-sub mt-1 uppercase text-white/50"
                 style={{ fontSize: "10px", fontWeight: 500, letterSpacing: "0.22em" }}
               >
                 Основатель · 17 лет в digital
@@ -835,7 +835,7 @@ function DirectorQuoteSection() {
               href="https://t.me/vpenkoff"
               target="_blank"
               rel="noreferrer"
-              className="text-white transition-opacity hover:opacity-70"
+              className="hidden text-white transition-opacity hover:opacity-70 md:block"
               style={{ fontSize: "14px", fontWeight: 500, letterSpacing: "-0.01em" }}
             >
               @vpenkoff →
