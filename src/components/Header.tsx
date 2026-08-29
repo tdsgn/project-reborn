@@ -401,9 +401,9 @@ export function Header() {
             <button
               onClick={() => setOpen(false)}
               aria-label="Закрыть"
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-border bg-background text-foreground transition-colors duration-300 ease-out hover:border-foreground hover:bg-foreground hover:text-background lg:hidden"
+              className="flex h-[53px] w-[53px] items-center justify-center rounded-full border border-foreground bg-foreground text-background transition-colors duration-300 ease-out hover:bg-background hover:text-foreground lg:hidden"
             >
-              <svg width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round">
+              <svg width="15" height="15" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round">
                 <path d="M1 1l12 12M13 1L1 13" />
               </svg>
             </button>
