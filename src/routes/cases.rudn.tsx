@@ -249,7 +249,7 @@ function RudnCase() {
                     </p>
                     <ScrollReveal direction="up">
                       <div className="mt-20 overflow-hidden shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.01] duration-700 w-full rounded-[20px]">
-                         <img loading="lazy" decoding="async" src="/assets/cases/rudn/analytics.png" alt="Проектирование" className="w-full object-cover" />
+                         <img loading="lazy" decoding="async" src="/assets/cases/rudn/analytics.jpg" alt="Проектирование" className="w-full object-cover" />
                       </div>
                     </ScrollReveal>
 
