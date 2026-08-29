@@ -108,7 +108,7 @@ function YandexCase() {
           <div className="w-full">
             <h1
               className="text-black"
-              style={{ fontWeight: 500, fontSize: "clamp(64px, 11vw, 220px)", lineHeight: 0.8, letterSpacing: "-0.06em" }}
+              style={{ fontWeight: 500, fontSize: "clamp(65px, 11vw, 221px)", lineHeight: 0.8, letterSpacing: "-0.06em" }}
             >
               Платежи<br />с характером
             </h1>
@@ -138,7 +138,7 @@ function YandexCase() {
               <div className="md:col-span-8">
                 <p
                   className="text-black/80 font-normal"
-                  style={{ fontSize: "clamp(24px, 2.5vw, 42px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
+                  style={{ fontSize: "clamp(25px, 2.5vw, 43px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
                 >
                   Разработали визуальный стиль, шаблоны для&nbsp;социальных сетей и&nbsp;гайдлайн по&nbsp;их дальнейшему использованию.
                   Отрисовали иллюстрации и&nbsp;создали рекламные посты.
@@ -151,7 +151,7 @@ function YandexCase() {
                     { v: "24/7", l: "режим дизайн-поддержки" },
                   ].map((s, i) => (
                     <div key={i} className="flex flex-col gap-3">
-                      <div style={{ fontWeight: 500, fontSize: "clamp(48px, 5vw, 104px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                      <div style={{ fontWeight: 500, fontSize: "clamp(49px, 5vw, 105px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                         {s.v}
                       </div>
                       <div className="text-black/50 text-sm md:text-base font-medium uppercase tracking-widest leading-tight">{s.l}</div>
@@ -186,7 +186,7 @@ function YandexCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 1
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Клиент и задача
                 </h2>
               </ScrollReveal>
@@ -195,7 +195,7 @@ function YandexCase() {
               <ScrollReveal direction="up">
                 <div
                   className="space-y-12 text-black/80"
-                  style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
+                  style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
                 >
                   <p>
                     Яндекс.Касса&nbsp;— российский платёжный провайдер, сервис по&nbsp;приёму платежей через интернет в&nbsp;пользу юридических
@@ -219,12 +219,12 @@ function YandexCase() {
               <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                 этап 2
               </span>
-              <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Визуальный язык
               </h2>
               <p
                 className="mt-12 max-w-4xl text-black/70"
-                style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
+                style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
               >
                 В&nbsp;основе&nbsp;— голографические градиенты, ломаная графика «гор» и&nbsp;фирменная палитра: глубокий синий, электрик,
                 мятный и&nbsp;оранжевый акцент. Такой набор одинаково живо работает и&nbsp;на&nbsp;баннере, и&nbsp;в&nbsp;ленте соцсетей.
@@ -266,12 +266,12 @@ function YandexCase() {
               <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                 этап 3
               </span>
-              <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Иллюстрации
               </h2>
               <p
                 className="mt-12 max-w-3xl text-black/70"
-                style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
+                style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
               >
                 Отрисовали серию персонажей и&nbsp;сезонных сюжетов&nbsp;— от&nbsp;повседневных сцен до&nbsp;праздничных спецвыпусков.
               </p>
@@ -293,12 +293,12 @@ function YandexCase() {
               <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                 этап 4
               </span>
-              <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Посты и&nbsp;шаблоны
               </h2>
               <p
                 className="mt-12 max-w-3xl text-black/70"
-                style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
+                style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
               >
                 Рекламные макеты и&nbsp;шаблоны публикаций: продуктовые сообщения, цифры исследований и&nbsp;короткие поводы&nbsp;— всё
                 в&nbsp;единой сетке и&nbsp;типографике.
@@ -320,12 +320,12 @@ function YandexCase() {
         <section className="px-8 py-40 md:px-12 md:py-64 border-t border-black/10">
           <div className="w-full md:w-[80%] mx-auto">
             <ScrollReveal direction="up">
-              <h2 style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Цифры исследований
               </h2>
               <p
                 className="mt-12 max-w-3xl text-black/70"
-                style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
+                style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
               >
                 Для&nbsp;аналитики сервиса собрали отдельный формат: крупная цифра, лаконичный текст и&nbsp;фирменная графика.
               </p>
@@ -347,12 +347,12 @@ function YandexCase() {
               <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                 этап 5
               </span>
-              <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Карусели для&nbsp;соцсетей
               </h2>
               <p
                 className="mt-12 max-w-3xl text-black/70"
-                style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
+                style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
               >
                 Отдельный формат для&nbsp;длинных историй: обложка задаёт вопрос, а&nbsp;следующие слайды раскрывают его по&nbsp;шагам.
                 Единая сетка, крупная типографика и&nbsp;сквозной сюжет с&nbsp;курсорами связывают карточки в&nbsp;цельную ленту.
@@ -391,7 +391,7 @@ function YandexCase() {
                 <span className="block uppercase text-white/40 mb-10" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   финал
                 </span>
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 88px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 89px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Выполненные задачи
                 </h2>
               </ScrollReveal>
@@ -416,7 +416,7 @@ function YandexCase() {
           <div className="w-full flex flex-col md:flex-row justify-between items-end gap-20">
             <div className="max-w-4xl">
               <ScrollReveal direction="up">
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
                   Готовы обсудить <br /> ваш проект?
                 </h2>
                 <p className="mt-12 text-black/50 text-2xl max-w-2xl leading-relaxed">

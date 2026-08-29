@@ -85,7 +85,7 @@ function RudnCase() {
               className="text-black"
               style={{
                 fontWeight: 500,
-                fontSize: "clamp(64px, 11vw, 220px)",
+                fontSize: "clamp(65px, 11vw, 221px)",
                 lineHeight: 0.8,
                 letterSpacing: "-0.06em",
               }}
@@ -120,7 +120,7 @@ function RudnCase() {
                       className="relative block overflow-hidden"
                       style={{
                         fontWeight: 500,
-                        fontSize: "clamp(17px, 1.2vw, 20px)",
+                        fontSize: "clamp(18px, 1.2vw, 21px)",
                         lineHeight: 1.1,
                         letterSpacing: "-0.01em",
                       }}
@@ -149,7 +149,7 @@ function RudnCase() {
               <div className="md:col-span-8">
                 <p
                   className="text-black/80 font-normal"
-                  style={{ fontSize: "clamp(24px, 2.5vw, 42px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
+                  style={{ fontSize: "clamp(25px, 2.5vw, 43px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
                 >
                   Учебно-научный информационный библиотечный центр РУДН — это крупнейший образовательный и научный ресурс университета, обслуживающий более 30 000 студентов и сотрудников.
                 </p>
@@ -161,7 +161,7 @@ function RudnCase() {
                     { v: "5", l: "адаптивных разрешений" },
                   ].map((s, i) => (
                     <div key={i} className="flex flex-col gap-3">
-                      <div style={{ fontWeight: 500, fontSize: "clamp(64px, 7vw, 140px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                      <div style={{ fontWeight: 500, fontSize: "clamp(65px, 7vw, 141px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                         {s.v}
                       </div>
                       <div className="text-black/50 text-sm md:text-base font-medium uppercase tracking-widest leading-tight">{s.l}</div>
@@ -193,12 +193,12 @@ function RudnCase() {
             <div className="md:col-span-4 sticky top-[120px] self-start z-[20]">
               <ScrollReveal direction="up">
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>что стояло на кону</span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>Проблематика</h2>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>Проблематика</h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8">
               <ScrollReveal direction="up">
-                <p className="mb-20 text-black/90" style={{ fontSize: "clamp(20px, 1.8vw, 32px)", lineHeight: 1.35, letterSpacing: "-0.02em" }}>
+                <p className="mb-20 text-black/90" style={{ fontSize: "clamp(21px, 1.8vw, 33px)", lineHeight: 1.35, letterSpacing: "-0.02em" }}>
                   На старом сайте библиотеки (mega.rudn.ru) был накоплен огромный массив информации и функций, но инфраструктура не справлялась с запросами современного университета.
                 </p>
                 <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
@@ -227,7 +227,7 @@ function RudnCase() {
              <div className="w-full md:w-[60%] ml-auto">
                <ScrollReveal direction="up">
                   <span className="block uppercase text-black/50" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.18em" }}>задача</span>
-                  <h2 className="mt-10 text-left" style={{ fontWeight: 500, fontSize: "clamp(32px, 3.5vw, 64px)", lineHeight: 1.1, letterSpacing: "-0.02em" }}>
+                  <h2 className="mt-10 text-left" style={{ fontWeight: 500, fontSize: "clamp(33px, 3.5vw, 65px)", lineHeight: 1.1, letterSpacing: "-0.02em" }}>
                     Создать современный портал с личным кабинетом, который объединит все цифровые сервисы библиотеки, будет интегрирован с внутренними системами РУДН и обеспечит комфортную работу пользователей на любом устройстве.
                   </h2>
                </ScrollReveal>
@@ -242,7 +242,7 @@ function RudnCase() {
               <div>
                 <ScrollReveal direction="up">
                   <span className="block uppercase text-black/40" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>глубокая аналитика</span>
-                  <h2 className="mt-8 md:w-[80%]" style={{ fontSize: "clamp(56px, 5vw, 96px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Проектирование</h2>
+                  <h2 className="mt-8 md:w-[80%]" style={{ fontSize: "clamp(57px, 5vw, 97px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Проектирование</h2>
                   <div className="w-full md:w-[80%]">
                     <p className="mt-12 text-black/70 text-2xl leading-relaxed max-w-4xl">
                       Мы начали с подробного изучения текущих бизнес-процессов библиотеки, цепочек взаимодействия пользователей и технической инфраструктуры.
@@ -309,7 +309,7 @@ function RudnCase() {
             <div className="w-full md:w-[70%] ml-auto">
               <ScrollReveal direction="up">
                 <span className="block uppercase text-white/40" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>личный кабинет</span>
-                <h2 className="mt-8" style={{ fontSize: "clamp(56px, 5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Центр управления</h2>
+                <h2 className="mt-8" style={{ fontSize: "clamp(57px, 5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Центр управления</h2>
               </ScrollReveal>
             </div>
             <div className="w-full md:w-[70%] ml-auto space-y-24">
@@ -349,7 +349,7 @@ function RudnCase() {
               <div className="w-full md:w-[64%] mx-auto">
                 <ScrollReveal direction="up">
                   <span className="block uppercase text-black/40" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>экосистема</span>
-                  <h2 className="mt-8 mb-16" style={{ fontSize: "clamp(56px, 5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Интеграции</h2>
+                  <h2 className="mt-8 mb-16" style={{ fontSize: "clamp(57px, 5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Интеграции</h2>
                   <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
                     {[
                       { t: "АИБС «МегаПро»", d: "МегаAPI для глубокой синхронизации каталогов и бронирования." },
@@ -410,7 +410,7 @@ function RudnCase() {
             <div className="flex flex-col gap-24">
               <ScrollReveal direction="up">
                 <span className="block uppercase text-white/40" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.18em" }}>тестирование и ввод в эксплуатацию</span>
-                <h2 className="mt-12" style={{ fontSize: "clamp(48px, 4vw, 72px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Перед запуском мы провели:</h2>
+                <h2 className="mt-12" style={{ fontSize: "clamp(49px, 4vw, 73px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Перед запуском мы провели:</h2>
               </ScrollReveal>
               
               <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-4">
@@ -438,7 +438,7 @@ function RudnCase() {
           <div className="w-full">
             <ScrollReveal direction="up">
               <span className="block uppercase text-black/40" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>технологии</span>
-              <h2 className="mt-8 mb-20" style={{ fontSize: "clamp(56px, 5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Стек проекта</h2>
+              <h2 className="mt-8 mb-20" style={{ fontSize: "clamp(57px, 5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Стек проекта</h2>
               <div className="flex flex-wrap gap-6">
                 {[
                   { icon: Zap, label: "PHP 8.2 & Laravel 10", color: "bg-indigo-50 text-indigo-700" },
@@ -465,7 +465,7 @@ function RudnCase() {
                 <div className="md:col-span-5">
                   <ScrollReveal direction="up">
                      <span className="block uppercase text-black/40" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>результаты</span>
-                     <h2 className="mt-8" style={{ fontSize: "clamp(48px, 4vw, 72px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Показатели эффективности</h2>
+                     <h2 className="mt-8" style={{ fontSize: "clamp(49px, 4vw, 73px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Показатели эффективности</h2>
                    <div className="mt-20 space-y-16">
                      {[
                        { v: "100%", l: "Доступность 24/7 под высокой нагрузкой" },
@@ -487,7 +487,7 @@ function RudnCase() {
                       <div className="absolute top-20 right-20 text-neutral-200">
                          <Layout className="h-24 w-24 opacity-20" />
                       </div>
-                      <p className="leading-tight text-black/80 relative z-10" style={{ fontSize: "clamp(28px, 3vw, 48px)" }}>
+                      <p className="leading-tight text-black/80 relative z-10" style={{ fontSize: "clamp(29px, 3vw, 49px)" }}>
                         «Проект по обновлению учебно-научного информационного библиотечного центра РУДН (УНИБЦ РУДН) стал для нас настоящим вызовом. Нам нужно было не просто обновить дизайн, а полностью переосмыслить подход к предоставлению цифровых услуг в университете, объединив десятки разрозненных сервисов в единую, удобную и безопасную экосистему».
                       </p>
                       <div className="mt-16 flex items-center gap-8">
@@ -560,7 +560,7 @@ function RudnCase() {
           <ScrollReveal direction="up">
             <h2 
               className="max-w-5xl mx-auto leading-[1.1] mb-20 text-black"
-              style={{ fontWeight: 500, fontSize: "clamp(32px, 4.5vw, 72px)", letterSpacing: "-0.04em" }}
+              style={{ fontWeight: 500, fontSize: "clamp(33px, 4.5vw, 73px)", letterSpacing: "-0.04em" }}
             >
               Проведём аналитику вашего проекта и предложим лучшие решения
             </h2>
@@ -572,7 +572,7 @@ function RudnCase() {
                 className="relative block overflow-hidden"
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(17px, 1.2vw, 20px)",
+                  fontSize: "clamp(18px, 1.2vw, 21px)",
                   lineHeight: 1.1,
                   letterSpacing: "-0.01em",
                 }}

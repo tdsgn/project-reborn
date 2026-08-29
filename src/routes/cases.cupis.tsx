@@ -221,7 +221,7 @@ function CupisCase() {
           <div className="w-full">
             <h1
               className="text-black"
-              style={{ fontWeight: 500, fontSize: "clamp(56px, 10vw, 200px)", lineHeight: 0.85, letterSpacing: "-0.06em" }}
+              style={{ fontWeight: 500, fontSize: "clamp(57px, 10vw, 201px)", lineHeight: 0.85, letterSpacing: "-0.06em" }}
             >
               Пять продуктов<br />одной экосистемы
             </h1>
@@ -250,7 +250,7 @@ function CupisCase() {
                 >
                   <span
                     className="relative block overflow-hidden"
-                    style={{ fontWeight: 500, fontSize: "clamp(17px, 1.2vw, 20px)", lineHeight: 1.1, letterSpacing: "-0.01em" }}
+                    style={{ fontWeight: 500, fontSize: "clamp(18px, 1.2vw, 21px)", lineHeight: 1.1, letterSpacing: "-0.01em" }}
                   >
                     <span className="block transition-transform duration-500 group-hover:-translate-y-full">Открыть сайт</span>
                     <span className="absolute inset-0 block translate-y-full transition-transform duration-500 group-hover:translate-y-0">
@@ -267,7 +267,7 @@ function CupisCase() {
               <div className="md:col-span-8">
                 <p
                   className="text-black/80 font-normal"
-                  style={{ fontSize: "clamp(24px, 2.5vw, 42px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
+                  style={{ fontSize: "clamp(25px, 2.5vw, 43px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
                 >
                   ЕДИНЫЙ ЦУПИС&nbsp;— центр учёта переводов интерактивных ставок. Это не&nbsp;один сайт,
                   а&nbsp;группа связанных продуктов: основной сайт в&nbsp;реестре ЦБ, платёжный сервис,
@@ -278,7 +278,7 @@ function CupisCase() {
                 <div className="mt-24 grid grid-cols-2 gap-16 md:gap-24 border-t border-black/10 pt-20">
                   {STATS.map((s, i) => (
                     <div key={i} className="flex flex-col gap-3">
-                      <div style={{ fontWeight: 500, fontSize: "clamp(34px, 4.4vw, 88px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                      <div style={{ fontWeight: 500, fontSize: "clamp(35px, 4.4vw, 89px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                         {s.v}
                       </div>
                       <div className="text-black/50 text-sm md:text-base font-medium uppercase tracking-widest leading-tight">{s.l}</div>
@@ -322,7 +322,7 @@ function CupisCase() {
                       {p.n}
                     </span>
                     <span className="flex flex-col gap-2">
-                      <span style={{ fontWeight: 500, fontSize: "clamp(24px, 2vw, 38px)", lineHeight: 1.05, letterSpacing: "-0.03em" }}>
+                      <span style={{ fontWeight: 500, fontSize: "clamp(25px, 2vw, 39px)", lineHeight: 1.05, letterSpacing: "-0.03em" }}>
                         {p.name}
                       </span>
                       <span className="text-black/45" style={{ fontSize: "16px", lineHeight: 1.4 }}>
@@ -349,7 +349,7 @@ function CupisCase() {
                   <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                     проект {p.n}
                   </span>
-                  <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(40px, 3.6vw, 68px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                  <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(41px, 3.6vw, 69px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                     {p.name}
                   </h2>
                   <p className="mt-6 text-black/45" style={{ fontSize: "18px", lineHeight: 1.4 }}>
@@ -364,7 +364,7 @@ function CupisCase() {
                     >
                       <span
                         className="relative block overflow-hidden"
-                        style={{ fontWeight: 500, fontSize: "clamp(17px, 1.2vw, 20px)", lineHeight: 1.1, letterSpacing: "-0.01em" }}
+                        style={{ fontWeight: 500, fontSize: "clamp(18px, 1.2vw, 21px)", lineHeight: 1.1, letterSpacing: "-0.01em" }}
                       >
                         <span className="block transition-transform duration-500 group-hover:-translate-y-full">{p.link.label}</span>
                         <span className="absolute inset-0 block translate-y-full transition-transform duration-500 group-hover:translate-y-0">
@@ -382,7 +382,7 @@ function CupisCase() {
 
               <div className="md:col-span-8 md:pt-[36px] space-y-16">
                 <ScrollReveal direction="up">
-                  <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                  <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                     <p>{p.lead}</p>
                     {p.body.map((t, i) => (
                       <p key={i}>{t}</p>
@@ -398,7 +398,7 @@ function CupisCase() {
                           <span className="text-black/30 tabular-nums" style={{ fontSize: "18px", fontWeight: 500, letterSpacing: "0.05em" }}>
                             {String(i + 1).padStart(2, "0")}
                           </span>
-                          <p className="text-black/80" style={{ fontSize: "clamp(18px, 1.3vw, 24px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
+                          <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.3vw, 25px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
                             {t}
                           </p>
                         </div>
@@ -433,7 +433,7 @@ function CupisCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   процесс
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Как устроена<br />поддержка
                 </h2>
               </ScrollReveal>
@@ -446,7 +446,7 @@ function CupisCase() {
                       <span className="text-black/30 tabular-nums" style={{ fontSize: "18px", fontWeight: 500, letterSpacing: "0.05em" }}>
                         {String(i + 1).padStart(2, "0")}
                       </span>
-                      <p className="text-black/80" style={{ fontSize: "clamp(18px, 1.3vw, 24px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
+                      <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.3vw, 25px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
                         {t}
                       </p>
                     </div>
@@ -478,7 +478,7 @@ function CupisCase() {
                 <span className="block uppercase text-white/40 mb-10" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   финал
                 </span>
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 88px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 89px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Результаты
                 </h2>
               </ScrollReveal>
@@ -503,7 +503,7 @@ function CupisCase() {
           <div className="w-full flex flex-col md:flex-row justify-between items-end gap-20">
             <div className="max-w-4xl">
               <ScrollReveal direction="up">
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
                   Готовы обсудить <br /> ваш проект?
                 </h2>
                 <p className="mt-12 text-black/50 text-2xl max-w-2xl leading-relaxed">

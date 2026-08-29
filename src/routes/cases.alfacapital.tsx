@@ -99,7 +99,7 @@ function AlfaCapitalCase() {
           <div className="w-full">
             <h1
               className="text-black"
-              style={{ fontWeight: 500, fontSize: "clamp(64px, 11vw, 220px)", lineHeight: 0.8, letterSpacing: "-0.06em" }}
+              style={{ fontWeight: 500, fontSize: "clamp(65px, 11vw, 221px)", lineHeight: 0.8, letterSpacing: "-0.06em" }}
             >
               Инвестиции<br />в один вход
             </h1>
@@ -129,7 +129,7 @@ function AlfaCapitalCase() {
                   >
                     <span
                       className="relative block overflow-hidden"
-                      style={{ fontWeight: 500, fontSize: "clamp(17px, 1.2vw, 20px)", lineHeight: 1.1, letterSpacing: "-0.01em" }}
+                      style={{ fontWeight: 500, fontSize: "clamp(18px, 1.2vw, 21px)", lineHeight: 1.1, letterSpacing: "-0.01em" }}
                     >
                       <span className="block transition-transform duration-500 group-hover:-translate-y-full">Открыть сайт</span>
                       <span className="absolute inset-0 block translate-y-full transition-transform duration-500 group-hover:translate-y-0">
@@ -153,7 +153,7 @@ function AlfaCapitalCase() {
               <div className="md:col-span-8">
                 <p
                   className="text-black/80 font-normal"
-                  style={{ fontSize: "clamp(24px, 2.5vw, 42px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
+                  style={{ fontSize: "clamp(25px, 2.5vw, 43px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
                 >
                   Разработка личного кабинета и&nbsp;форм авторизации для инвестиционной компании. Интеграция с&nbsp;Госуслугами.
                 </p>
@@ -165,7 +165,7 @@ function AlfaCapitalCase() {
                     { v: "100%", l: "адаптив под мобильные" },
                   ].map((s, i) => (
                     <div key={i} className="flex flex-col gap-3">
-                      <div style={{ fontWeight: 500, fontSize: "clamp(56px, 6vw, 120px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                      <div style={{ fontWeight: 500, fontSize: "clamp(57px, 6vw, 121px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                         {s.v}
                       </div>
                       <div className="text-black/50 text-sm md:text-base font-medium uppercase tracking-widest leading-tight">{s.l}</div>
@@ -200,14 +200,14 @@ function AlfaCapitalCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 1
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Клиент и задача
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px]">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     УК&nbsp;«Альфа-Капитал» является частью консорциума «Альфа-Групп», который входит в&nbsp;число самых крупных и&nbsp;надежных
                     финансово-промышленных структур России.
@@ -231,7 +231,7 @@ function AlfaCapitalCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 2
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Подготовительный этап
                 </h2>
               </ScrollReveal>
@@ -260,7 +260,7 @@ function AlfaCapitalCase() {
               <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                 этап 3
               </span>
-              <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Решение
               </h2>
             </ScrollReveal>
@@ -291,7 +291,7 @@ function AlfaCapitalCase() {
             </ScrollReveal>
 
             <ScrollReveal direction="up">
-              <p className="mt-20 max-w-4xl text-black/70" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+              <p className="mt-20 max-w-4xl text-black/70" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                 Действующий сайт и&nbsp;кабинет работают на&nbsp;React&apos;е, поэтому стек оставили такой&nbsp;же, чтобы доработки было легко
                 интегрировать.
               </p>
@@ -316,7 +316,7 @@ function AlfaCapitalCase() {
                 <span className="block uppercase text-white/40 mb-10" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   финал
                 </span>
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 88px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 89px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Выполненные задачи
                 </h2>
               </ScrollReveal>
@@ -353,7 +353,7 @@ function AlfaCapitalCase() {
           <div className="w-full flex flex-col md:flex-row justify-between items-end gap-20">
             <div className="max-w-4xl">
               <ScrollReveal direction="up">
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
                   Готовы обсудить <br /> ваш проект?
                 </h2>
                 <p className="mt-12 text-black/50 text-2xl max-w-2xl leading-relaxed">

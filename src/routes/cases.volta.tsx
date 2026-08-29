@@ -123,7 +123,7 @@ function VoltaCase() {
         {/* INTRO */}
         <section className="px-8 pt-12 pb-24 md:px-12 md:pt-20 md:pb-40">
           <div className="w-full">
-            <h1 className="text-black" style={{ fontWeight: 500, fontSize: "clamp(44px, 8vw, 168px)", lineHeight: 0.88, letterSpacing: "-0.06em" }}>
+            <h1 className="text-black" style={{ fontWeight: 500, fontSize: "clamp(45px, 8vw, 169px)", lineHeight: 0.88, letterSpacing: "-0.06em" }}>
               Как продать яхту<br />за 5 000 000 €<br />с помощью сайта?
             </h1>
 
@@ -147,7 +147,7 @@ function VoltaCase() {
                     className="relative block overflow-hidden"
                     style={{
                       fontWeight: 500,
-                      fontSize: "clamp(17px, 1.2vw, 20px)",
+                      fontSize: "clamp(18px, 1.2vw, 21px)",
                       lineHeight: 1.1,
                       letterSpacing: "-0.01em",
                     }}
@@ -173,7 +173,7 @@ function VoltaCase() {
               </div>
 
               <div className="md:col-span-8">
-                <p className="text-black/80 font-normal" style={{ fontSize: "clamp(24px, 2.5vw, 42px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}>
+                <p className="text-black/80 font-normal" style={{ fontSize: "clamp(25px, 2.5vw, 43px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}>
                   Этот вопрос мы&nbsp;часто обсуждали с&nbsp;командой на&nbsp;этапе аналитики и&nbsp;дизайна.
                   Потом переводили стоимость в&nbsp;рубли и&nbsp;задавали этот вопрос ещё раз. Volta&nbsp;— первая
                   морская компания в&nbsp;Европе, специализирующаяся на&nbsp;гибридных, электрических и&nbsp;солнечных
@@ -187,7 +187,7 @@ function VoltaCase() {
                     { v: "Mobile", l: "first — подход к разработке" },
                   ].map((s, i) => (
                     <div key={i} className="flex flex-col gap-3">
-                      <div style={{ fontWeight: 500, fontSize: "clamp(34px, 4.4vw, 84px)", lineHeight: 1, letterSpacing: "-0.04em" }}>{s.v}</div>
+                      <div style={{ fontWeight: 500, fontSize: "clamp(35px, 4.4vw, 85px)", lineHeight: 1, letterSpacing: "-0.04em" }}>{s.v}</div>
                       <div className="text-black/50 text-sm md:text-base font-medium uppercase tracking-widest leading-tight">{s.l}</div>
                     </div>
                   ))}
@@ -217,7 +217,7 @@ function VoltaCase() {
             name="Евгения"
             text="Первое, что мы увидели — фотографии от клиента. Посмотрели их с командой и поймали волну вдохновения: красивые лодки, шикарные виды, всё сочно, стильно и со вкусом. Сразу захотелось сделать красиво, очень"
           />
-          <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+          <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
             <p>
               <strong className="font-medium">Цель проекта.</strong> Заменить старый сайт на&nbsp;новый. Нужен больший
               контроль над сайтом и&nbsp;его управлением, более современный интерфейс и&nbsp;рост лояльности
@@ -230,7 +230,7 @@ function VoltaCase() {
           </div>
           <NumberedList label="Составляющие задачи" items={DECOMPOSITION} />
           <div className="space-y-10">
-            <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+            <p className="text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
               Собрали данные с&nbsp;Google Analytics текущих сайтов, проанализировали ЦА, с&nbsp;каких устройств
               и&nbsp;какое количество пользователей заходит, и&nbsp;пришли к&nbsp;решению разрабатывать сайт
               по&nbsp;<strong className="font-medium">mobile first</strong>.
@@ -245,7 +245,7 @@ function VoltaCase() {
 
         {/* STAGE 2 */}
         <Stage num="2" title="Прототипирование">
-          <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+          <p className="text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
             На&nbsp;этапе прототипирования определяли расположение контента на&nbsp;страницах, необходимые акценты
             и&nbsp;наполнение. В&nbsp;процессе работы периодически созванивались с&nbsp;заказчиком, обсуждали
             прототипы, вносили изменения, опирались на&nbsp;аналитику и&nbsp;user experience. В&nbsp;итоге пришли
@@ -261,7 +261,7 @@ function VoltaCase() {
 
         {/* STAGE 3 */}
         <Stage num="3" title={"Дизайн-проектирование"} bg>
-          <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+          <p className="text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
             Этап дизайна начали с&nbsp;анализа конкурентов и&nbsp;сайтов, на&nbsp;которые ориентируется наш клиент
             в&nbsp;плане дизайна. Составили style-board и&nbsp;определили дизайн-концепцию сайта.
           </p>
@@ -270,7 +270,7 @@ function VoltaCase() {
             text="Основа концепции — свет, лёгкость и красочные фото. Предполагается использовать сдержанную цветовую палитру, нестандартное расположение тематических блоков, стильные декоративные элементы — графику, навигацию, контрастные шрифтовые сочетания"
           />
           <img loading="lazy" decoding="async" src={shot10.url} alt="Стайлборд и дизайн-концепция сайта Volta" className="w-full" />
-          <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+          <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
             <p>
               <strong className="font-medium">Mobile first.</strong> Так как работали по&nbsp;mobile first, вначале
               разрабатывали макеты для мобильной версии. Пробовали разные решения, концепции, шрифты, обсуждали
@@ -284,12 +284,12 @@ function VoltaCase() {
             </p>
           </div>
           <img loading="lazy" decoding="async" src={shot7.url} alt="Мобильные макеты сайта Volta" className="w-full" />
-          <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+          <p className="text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
             Собираем последний фидбэк, выбираем итоговый вариант и&nbsp;доделываем мелочи. Транслируем идею
             на&nbsp;фирменный стиль, собираем всё в&nbsp;гайдлайн.
           </p>
           <img loading="lazy" decoding="async" src={shot8.url} alt="Каталог лодок в десктопной версии сайта Volta" className="w-full" />
-          <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+          <p className="text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
             Простые слайдеры мобильной версии превратились в&nbsp;слайдеры с&nbsp;двумя фото, описанием,
             переключением по&nbsp;табам и&nbsp;плавным переключением. Десктопная версия стала воздушной, просторной
             и&nbsp;лёгкой&nbsp;— старались передать морской вайб: свобода, лёгкость, приятный ветерок.
@@ -301,7 +301,7 @@ function VoltaCase() {
         <Stage num="4" title={"Разработка\nминимальной версии"}>
           <NumberedList label="Frontend" items={FRONTEND} />
           <img loading="lazy" decoding="async" src={shot30.url} alt="Мобильные экраны сайта Volta" className="w-full" />
-          <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+          <p className="text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
             <strong className="font-medium">Backend.</strong> Сделали админ-систему на&nbsp;Metronic. Пришлось
             перевести все компоненты и&nbsp;всю систему на&nbsp;другие языки, чтобы все администраторы могли
             управлять сайтом. При начале интеграции с&nbsp;фронтом запутались в&nbsp;данных, пришлось корректировать
@@ -313,7 +313,7 @@ function VoltaCase() {
 
         {/* STAGE 5 */}
         <Stage num="5" title="Тестирование" bg>
-          <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+          <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
             <p>
               На&nbsp;этапе фронтенда тестирование делали по&nbsp;pixel perfect. Особое внимание&nbsp;— обтравленные
               лодки: проверяли как можно больше ситуаций, в&nbsp;которых можно получить некорректное отображение
@@ -351,7 +351,7 @@ function VoltaCase() {
             name="Александр"
             text="Запустились, сайт в продакшне. А как же испанская аудитория? Сайт доступен только на английском языке. Решаем сделать акцент на мультиязычности и по готовности сразу выкатить в продакшн. Большое количество контента долго переводить вручную, поэтому остановились на Google API Translate"
           />
-          <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+          <p className="text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
             Подключились к&nbsp;API, настроили автоматический перевод, израсходовали все бесплатные символы
             для&nbsp;тестирования. Взяли пакет на&nbsp;несколько месяцев вперёд, тщательно протестировали
             на&nbsp;разных языках и&nbsp;поехали в&nbsp;продакшн.
@@ -364,7 +364,7 @@ function VoltaCase() {
             <div className="md:col-span-5">
               <ScrollReveal direction="left">
                 <span className="block uppercase text-white/40 mb-10" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>итоги</span>
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 88px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Результаты</h2>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 89px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Результаты</h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-7">
@@ -387,7 +387,7 @@ function VoltaCase() {
           <div className="w-full flex flex-col md:flex-row justify-between items-end gap-20">
             <div className="max-w-4xl">
               <ScrollReveal direction="up">
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
                   Готовы обсудить <br /> ваш проект?
                 </h2>
                 <p className="mt-12 text-black/50 text-2xl max-w-2xl leading-relaxed">
@@ -423,7 +423,7 @@ function Stage({ num, title, bg, children }: { num: string; title: string; bg?: 
             <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
               этап {num}
             </span>
-            <h2 className="mt-8 whitespace-pre-line" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+            <h2 className="mt-8 whitespace-pre-line" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
               {title}
             </h2>
           </ScrollReveal>
@@ -454,7 +454,7 @@ function NumberedList({ label, items }: { label: string; items: string[] }) {
             <span className="text-black/30 tabular-nums" style={{ fontSize: "18px", fontWeight: 500, letterSpacing: "0.05em" }}>
               {String(i + 1).padStart(2, "0")}
             </span>
-            <p className="text-black/80" style={{ fontSize: "clamp(18px, 1.3vw, 24px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>{t}</p>
+            <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.3vw, 25px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>{t}</p>
           </div>
         ))}
       </div>

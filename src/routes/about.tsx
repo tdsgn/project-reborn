@@ -171,7 +171,7 @@ function AboutIntro() {
             className="text-foreground"
             style={{
               fontWeight: 450,
-              fontSize: "clamp(32px, 4.4vw, 76px)",
+              fontSize: "clamp(33px, 4.4vw, 77px)",
               lineHeight: 1.02,
               letterSpacing: "-0.04em",
             }}
@@ -307,7 +307,7 @@ function VideoTheses() {
                   style={{
                     color: wordColor,
                     fontWeight: 500,
-                    fontSize: "clamp(36px, 5.2vw, 96px)",
+                    fontSize: "clamp(37px, 5.2vw, 97px)",
                     lineHeight: 1,
                     letterSpacing: "-0.04em",
                   }}
@@ -322,7 +322,7 @@ function VideoTheses() {
                     opacity: p3,
                     transform: `translateX(${(1 - p3) * -8}px)`,
                     fontWeight: 400,
-                    fontSize: "clamp(17px, 1.15vw, 20px)",
+                    fontSize: "clamp(18px, 1.15vw, 21px)",
                     lineHeight: 1.5,
                     letterSpacing: "-0.01em",
                   }}
@@ -348,7 +348,7 @@ function Numbers() {
           className="text-foreground"
           style={{
             fontWeight: 500,
-            fontSize: "clamp(56px, 6.5vw, 112px)",
+            fontSize: "clamp(57px, 6.5vw, 113px)",
             lineHeight: 0.95,
             letterSpacing: "-0.04em",
           }}
@@ -370,7 +370,7 @@ function Numbers() {
                 className="text-foreground"
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(96px, 10vw, 180px)",
+                  fontSize: "clamp(97px, 10vw, 181px)",
                   lineHeight: 0.85,
                   letterSpacing: "-0.055em",
                 }}
@@ -381,7 +381,7 @@ function Numbers() {
                 className="mt-2 ml-2 uppercase text-foreground md:mt-3 md:ml-3"
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(12px, 0.85vw, 15px)",
+                  fontSize: "clamp(13px, 0.85vw, 16px)",
                   letterSpacing: "0.06em",
                   lineHeight: 1,
                 }}
@@ -393,7 +393,7 @@ function Numbers() {
               className="max-w-[240px] self-end text-right text-foreground/75"
               style={{
                 fontWeight: 400,
-                fontSize: "clamp(16px, 1.18vw, 20px)",
+                fontSize: "clamp(17px, 1.18vw, 21px)",
                 lineHeight: 1.4,
                 letterSpacing: "-0.01em",
               }}
@@ -464,7 +464,7 @@ function DirectorQuote() {
               className="text-foreground"
               style={{
                 fontWeight: 450,
-                fontSize: "clamp(26px, 2.6vw, 46px)",
+                fontSize: "clamp(27px, 2.6vw, 47px)",
                 lineHeight: 1.2,
                 letterSpacing: "-0.03em",
               }}
@@ -491,7 +491,7 @@ function Products() {
           <h2
             style={{
               fontWeight: 500,
-              fontSize: "clamp(48px, 5.5vw, 96px)",
+              fontSize: "clamp(49px, 5.5vw, 97px)",
               lineHeight: 0.95,
               letterSpacing: "-0.04em",
             }}
@@ -540,7 +540,7 @@ function Products() {
                     className="grid h-56 w-56 place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover/card:scale-100 md:h-72 md:w-72"
                     style={{
                       fontWeight: 400,
-                      fontSize: "clamp(20px, 1.6vw, 24px)",
+                      fontSize: "clamp(21px, 1.6vw, 25px)",
                       lineHeight: 1.2,
                       letterSpacing: "-0.02em",
                     }}
@@ -557,7 +557,7 @@ function Products() {
                 <div
                   style={{
                     fontWeight: 500,
-                    fontSize: "clamp(30px, 2.4vw, 44px)",
+                    fontSize: "clamp(31px, 2.4vw, 45px)",
                     letterSpacing: "-0.028em",
                     lineHeight: 1.08,
                   }}
@@ -566,13 +566,13 @@ function Products() {
                 </div>
                 <p
                   className="mt-4 w-[70%] text-white/65"
-                  style={{ fontWeight: 400, fontSize: "clamp(18px, 1.3vw, 22px)", lineHeight: 1.5, letterSpacing: "-0.005em" }}
+                  style={{ fontWeight: 400, fontSize: "clamp(19px, 1.3vw, 23px)", lineHeight: 1.5, letterSpacing: "-0.005em" }}
                 >
                   {p.body}
                 </p>
                 <div
                   className="mt-10 inline-flex w-full items-center justify-between gap-6 rounded-full border border-white/25 px-8 py-5 text-white transition-colors group-hover/card:bg-white group-hover/card:text-[#0d0d0d] md:w-auto md:min-w-[380px]"
-                  style={{ fontSize: "clamp(18px, 1.35vw, 22px)", letterSpacing: "-0.01em", fontWeight: 500 }}
+                  style={{ fontSize: "clamp(19px, 1.35vw, 23px)", letterSpacing: "-0.01em", fontWeight: 500 }}
                 >
                   <span>{p.urlLabel}</span>
                   <span className="relative block h-6 w-6 overflow-hidden">
@@ -624,7 +624,7 @@ function Industries() {
             className="text-foreground"
             style={{
               fontWeight: 500,
-              fontSize: "clamp(56px, 6.5vw, 112px)",
+              fontSize: "clamp(57px, 6.5vw, 113px)",
               lineHeight: 0.95,
               letterSpacing: "-0.04em",
             }}
@@ -649,7 +649,7 @@ function Industries() {
               <span
                 className="text-foreground/35"
                 style={{
-                  fontSize: "clamp(20px, 1.5vw, 26px)",
+                  fontSize: "clamp(21px, 1.5vw, 27px)",
                   fontWeight: 400,
                   letterSpacing: "-0.02em",
                   lineHeight: 1,
@@ -661,7 +661,7 @@ function Industries() {
                 className="min-w-0 text-foreground"
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(30px, 2.4vw, 44px)",
+                  fontSize: "clamp(31px, 2.4vw, 45px)",
                   lineHeight: 1.02,
                   letterSpacing: "-0.035em",
                 }}
@@ -724,7 +724,7 @@ function TeamGrid() {
           className="text-foreground"
           style={{
             fontWeight: 500,
-            fontSize: "clamp(48px, 6vw, 104px)",
+            fontSize: "clamp(49px, 6vw, 105px)",
             lineHeight: 0.95,
             letterSpacing: "-0.04em",
           }}
@@ -768,7 +768,7 @@ function TeamGrid() {
                 className="text-foreground"
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(24px, 1.9vw, 32px)",
+                  fontSize: "clamp(25px, 1.9vw, 33px)",
                   letterSpacing: "-0.025em",
                   lineHeight: 1.05,
                 }}
@@ -779,7 +779,7 @@ function TeamGrid() {
                 className="text-[#8a8a8a]"
                 style={{
                   fontWeight: 400,
-                  fontSize: "clamp(17px, 1.22vw, 21px)",
+                  fontSize: "clamp(18px, 1.22vw, 22px)",
                   letterSpacing: "-0.01em",
                   lineHeight: 1.25,
                 }}
@@ -806,7 +806,7 @@ function TeamGrid() {
                   data-no-count
                   style={{
                     fontWeight: 500,
-                    fontSize: "clamp(72px, 8vw, 140px)",
+                    fontSize: "clamp(73px, 8vw, 141px)",
                     letterSpacing: "-0.04em",
                     lineHeight: 0.95,
                   }}
@@ -816,7 +816,7 @@ function TeamGrid() {
                 <span
                   style={{
                     fontWeight: 500,
-                    fontSize: "clamp(28px, 2.2vw, 40px)",
+                    fontSize: "clamp(29px, 2.2vw, 41px)",
                     letterSpacing: "-0.025em",
                     lineHeight: 1,
                   }}
@@ -829,7 +829,7 @@ function TeamGrid() {
                   className="relative block overflow-hidden"
                   style={{
                     fontWeight: 500,
-                    fontSize: "clamp(16px, 1.18vw, 19px)",
+                    fontSize: "clamp(17px, 1.18vw, 20px)",
                     lineHeight: 1.1,
                     letterSpacing: "-0.01em",
                   }}
@@ -864,7 +864,7 @@ function TeamGrid() {
                 data-no-count
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(72px, 8vw, 140px)",
+                  fontSize: "clamp(73px, 8vw, 141px)",
                   letterSpacing: "-0.04em",
                   lineHeight: 0.95,
                 }}
@@ -874,7 +874,7 @@ function TeamGrid() {
               <span
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(28px, 2.2vw, 40px)",
+                  fontSize: "clamp(29px, 2.2vw, 41px)",
                   letterSpacing: "-0.025em",
                   lineHeight: 1,
                 }}
@@ -901,7 +901,7 @@ function LifeInside() {
             className="text-foreground"
             style={{
               fontWeight: 500,
-              fontSize: "clamp(44px, 5vw, 88px)",
+              fontSize: "clamp(45px, 5vw, 89px)",
               lineHeight: 0.95,
               letterSpacing: "-0.04em",
             }}

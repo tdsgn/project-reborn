@@ -133,7 +133,7 @@ function UrbanCase() {
           <div className="w-full">
             <h1
               className="text-black"
-              style={{ fontWeight: 500, fontSize: "clamp(64px, 11vw, 220px)", lineHeight: 0.8, letterSpacing: "-0.06em" }}
+              style={{ fontWeight: 500, fontSize: "clamp(65px, 11vw, 221px)", lineHeight: 0.8, letterSpacing: "-0.06em" }}
             >
               Вторая жизнь<br />недвижимости
             </h1>
@@ -165,7 +165,7 @@ function UrbanCase() {
                       className="relative block overflow-hidden"
                       style={{
                         fontWeight: 500,
-                        fontSize: "clamp(17px, 1.2vw, 20px)",
+                        fontSize: "clamp(18px, 1.2vw, 21px)",
                         lineHeight: 1.1,
                         letterSpacing: "-0.01em",
                       }}
@@ -194,7 +194,7 @@ function UrbanCase() {
               <div className="md:col-span-8">
                 <p
                   className="text-black/80 font-normal"
-                  style={{ fontSize: "clamp(24px, 2.5vw, 42px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
+                  style={{ fontSize: "clamp(25px, 2.5vw, 43px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
                 >
                   Компания, которая занимается недвижимостью: реновация, флиппинг, аренда, привлечение инвестиций
                   и&nbsp;управление объектами. Мы&nbsp;разработали современный корпоративный сайт, который подчёркивает
@@ -208,7 +208,7 @@ function UrbanCase() {
                     { v: "100%", l: "адаптив под все устройства" },
                   ].map((s, i) => (
                     <div key={i} className="flex flex-col gap-3">
-                      <div style={{ fontWeight: 500, fontSize: "clamp(56px, 6vw, 120px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                      <div style={{ fontWeight: 500, fontSize: "clamp(57px, 6vw, 121px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                         {s.v}
                       </div>
                       <div className="text-black/50 text-sm md:text-base font-medium uppercase tracking-widest leading-tight">{s.l}</div>
@@ -252,14 +252,14 @@ function UrbanCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 1
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Цели проекта
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px]">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     Создать основной канал привлечения инвесторов и&nbsp;клиентов&nbsp;— для демонстрации услуг и&nbsp;возможностей
                     реновации, флиппинга и&nbsp;управления недвижимостью. Показать кейсы по&nbsp;инвестированию.
@@ -286,14 +286,14 @@ function UrbanCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 2
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Задачи проекта
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px]">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     Сайт должен чётко презентовать услуги и&nbsp;повести по&nbsp;разным сценариям: стать инвестором, отдать объект
                     в&nbsp;управление, купить или продать недвижимость.
@@ -320,7 +320,7 @@ function UrbanCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 3
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Проблемы,<br />которые мы закрыли
                 </h2>
               </ScrollReveal>
@@ -333,7 +333,7 @@ function UrbanCase() {
                       <span className="text-black/30 tabular-nums" style={{ fontSize: "18px", fontWeight: 500, letterSpacing: "0.05em" }}>
                         {String(i + 1).padStart(2, "0")}
                       </span>
-                      <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.4vw, 26px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
+                      <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.4vw, 27px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
                         {p}
                       </p>
                     </div>
@@ -373,7 +373,7 @@ function UrbanCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 4
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Этапы реализации
                 </h2>
                 <p className="mt-10 text-black/50" style={{ fontSize: "18px", lineHeight: 1.5 }}>
@@ -389,7 +389,7 @@ function UrbanCase() {
                       <span className="block uppercase text-black/40 mb-4" style={{ fontSize: "13px", fontWeight: 500, letterSpacing: "0.2em" }}>
                         {String(i + 1).padStart(2, "0")} — {s.title}
                       </span>
-                      <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.4vw, 26px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
+                      <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.4vw, 27px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
                         {s.text}
                       </p>
                     </div>
@@ -421,14 +421,14 @@ function UrbanCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 5
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Решение
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px] space-y-16">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     Спроектировали структуру с&nbsp;нуля: ключевые блоки для услуг, инструмент консультаций, разделы для инвесторов
                     с&nbsp;финансовыми моделями и&nbsp;кейсами. Интегрировали плавную анимацию, отзывчивый дизайн и&nbsp;призывы
@@ -448,7 +448,7 @@ function UrbanCase() {
                       <span className="block uppercase text-black/40 mb-4" style={{ fontSize: "13px", fontWeight: 500, letterSpacing: "0.2em" }}>
                         {s.title}
                       </span>
-                      <div style={{ fontWeight: 500, fontSize: "clamp(22px, 2vw, 36px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
+                      <div style={{ fontWeight: 500, fontSize: "clamp(23px, 2vw, 37px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
                         {s.value}
                       </div>
                     </div>
@@ -467,7 +467,7 @@ function UrbanCase() {
                 <span className="block uppercase text-white/40 mb-10" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   финал
                 </span>
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 88px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 89px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Результаты
                 </h2>
               </ScrollReveal>
@@ -506,7 +506,7 @@ function UrbanCase() {
           <div className="w-full flex flex-col md:flex-row justify-between items-end gap-20">
             <div className="max-w-4xl">
               <ScrollReveal direction="up">
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
                   Готовы обсудить <br /> ваш проект?
                 </h2>
                 <p className="mt-12 text-black/50 text-2xl max-w-2xl leading-relaxed">

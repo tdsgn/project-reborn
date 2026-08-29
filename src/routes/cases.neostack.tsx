@@ -152,7 +152,7 @@ function NeoStackCase() {
           <div className="w-full">
             <h1
               className="text-black"
-              style={{ fontWeight: 500, fontSize: "clamp(56px, 10vw, 200px)", lineHeight: 0.85, letterSpacing: "-0.06em" }}
+              style={{ fontWeight: 500, fontSize: "clamp(57px, 10vw, 201px)", lineHeight: 0.85, letterSpacing: "-0.06em" }}
             >
               Геосистемы — это<br />сложно, но красиво
             </h1>
@@ -179,7 +179,7 @@ function NeoStackCase() {
                 >
                   <span
                     className="relative block overflow-hidden"
-                    style={{ fontWeight: 500, fontSize: "clamp(17px, 1.2vw, 20px)", lineHeight: 1.1, letterSpacing: "-0.01em" }}
+                    style={{ fontWeight: 500, fontSize: "clamp(18px, 1.2vw, 21px)", lineHeight: 1.1, letterSpacing: "-0.01em" }}
                   >
                     <span className="block transition-transform duration-500 group-hover:-translate-y-full">Открыть сайт</span>
                     <span className="absolute inset-0 block translate-y-full transition-transform duration-500 group-hover:translate-y-0">
@@ -197,7 +197,7 @@ function NeoStackCase() {
               <div className="md:col-span-8">
                 <p
                   className="text-black/80 font-normal"
-                  style={{ fontSize: "clamp(24px, 2.5vw, 42px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
+                  style={{ fontSize: "clamp(25px, 2.5vw, 43px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
                 >
                   Компания NeoStack Technology занимается разработкой геоинформационного ПО и&nbsp;IT-консалтингом:
                   нефтегазовая отрасль, сельское хозяйство, городское хозяйство, промышленность, строительство,
@@ -211,7 +211,7 @@ function NeoStackCase() {
                     { v: "1920", l: "px — базовое разрешение макетов" },
                   ].map((s, i) => (
                     <div key={i} className="flex flex-col gap-3">
-                      <div style={{ fontWeight: 500, fontSize: "clamp(48px, 5.5vw, 110px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                      <div style={{ fontWeight: 500, fontSize: "clamp(49px, 5.5vw, 111px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                         {s.v}
                       </div>
                       <div className="text-black/50 text-sm md:text-base font-medium uppercase tracking-widest leading-tight">{s.l}</div>
@@ -245,14 +245,14 @@ function NeoStackCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 1
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Исходные данные
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px] space-y-16">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     Компания обратилась к&nbsp;нам с&nbsp;целью разработать новый сайт. У&nbsp;них уже было собрано
                     предварительное ТЗ, проведён сравнительный анализ в&nbsp;разных аспектах, примерная структура сайта
@@ -277,7 +277,7 @@ function NeoStackCase() {
                         <span className="text-black/30 tabular-nums" style={{ fontSize: "18px", fontWeight: 500, letterSpacing: "0.05em" }}>
                           {String(i + 1).padStart(2, "0")}
                         </span>
-                        <p className="text-black/80" style={{ fontSize: "clamp(18px, 1.3vw, 24px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
+                        <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.3vw, 25px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
                           {t}
                         </p>
                       </div>
@@ -306,7 +306,7 @@ function NeoStackCase() {
                         <span className="text-black/30 tabular-nums" style={{ fontSize: "18px", fontWeight: 500, letterSpacing: "0.05em" }}>
                           {String(i + 1).padStart(2, "0")}
                         </span>
-                        <p className="text-black/80" style={{ fontSize: "clamp(18px, 1.3vw, 24px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
+                        <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.3vw, 25px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
                           {t}
                         </p>
                       </div>
@@ -326,7 +326,7 @@ function NeoStackCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 2
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Основные функции<br />продукта
                 </h2>
               </ScrollReveal>
@@ -339,7 +339,7 @@ function NeoStackCase() {
                       <span className="block text-black/30 tabular-nums mb-4" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.05em" }}>
                         {String(i + 1).padStart(2, "0")}
                       </span>
-                      <p className="text-black/80" style={{ fontSize: "clamp(18px, 1.3vw, 24px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
+                      <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.3vw, 25px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
                         {t}
                       </p>
                     </div>
@@ -358,7 +358,7 @@ function NeoStackCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 3
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Аналитика
                 </h2>
               </ScrollReveal>
@@ -374,7 +374,7 @@ function NeoStackCase() {
                       <span className="text-black/30 tabular-nums" style={{ fontSize: "18px", fontWeight: 500, letterSpacing: "0.05em" }}>
                         {String(i + 1).padStart(2, "0")}
                       </span>
-                      <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.4vw, 26px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
+                      <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.4vw, 27px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
                         {t}
                       </p>
                     </div>
@@ -399,14 +399,14 @@ function NeoStackCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 4
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Дизайн<br />и прототипирование
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px] space-y-16">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     Мы&nbsp;продумывали и&nbsp;проектировали каждую страницу, а&nbsp;затем обсуждали результат
                     с&nbsp;заказчиком. Обсуждали множество вариантов решений и&nbsp;вносили правки.
@@ -431,7 +431,7 @@ function NeoStackCase() {
         <section className="px-8 py-40 md:px-12 md:py-64 border-t border-black/10">
           <div className="w-full md:w-[80%] mx-auto space-y-24">
             <ScrollReveal direction="up">
-              <h2 style={{ fontWeight: 500, fontSize: "clamp(40px, 3.6vw, 68px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 style={{ fontWeight: 500, fontSize: "clamp(41px, 3.6vw, 69px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Стайлборд
               </h2>
             </ScrollReveal>
@@ -440,14 +440,14 @@ function NeoStackCase() {
               <div className="grid grid-cols-1 gap-12 md:grid-cols-2 md:gap-16">
                 <div className="space-y-8">
                   <img loading="lazy" decoding="async" src={concept1.url} alt="Концепция «Воздушная» — стайлборд для NeoStack" className="w-full" />
-                  <p className="text-black/70" style={{ fontSize: "clamp(18px, 1.3vw, 24px)", lineHeight: 1.4 }}>
+                  <p className="text-black/70" style={{ fontSize: "clamp(19px, 1.3vw, 25px)", lineHeight: 1.4 }}>
                     В&nbsp;данной концепции предлагали использовать большую типографику, сочные цвета
                     и&nbsp;разбавлять всё это микро-анимациями&nbsp;— интерактивными элементами.
                   </p>
                 </div>
                 <div className="space-y-8">
                   <img loading="lazy" decoding="async" src={concept2.url} alt="Концепция «Объёмная» — стайлборд для NeoStack" className="w-full" />
-                  <p className="text-black/70" style={{ fontSize: "clamp(18px, 1.3vw, 24px)", lineHeight: 1.4 }}>
+                  <p className="text-black/70" style={{ fontSize: "clamp(19px, 1.3vw, 25px)", lineHeight: 1.4 }}>
                     В&nbsp;этой концепции предлагали использовать тени, яркие цвета и&nbsp;их&nbsp;оттенки для создания
                     объёма и&nbsp;гармоничного сочетания. За&nbsp;счёт теней создаём эффект «многослойного» сайта.
                   </p>
@@ -466,7 +466,7 @@ function NeoStackCase() {
                       <span className="block text-black/30 tabular-nums mb-4" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.05em" }}>
                         {String(i + 1).padStart(2, "0")}
                       </span>
-                      <p className="text-black/80" style={{ fontSize: "clamp(18px, 1.3vw, 24px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
+                      <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.3vw, 25px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
                         {t}
                       </p>
                     </div>
@@ -492,14 +492,14 @@ function NeoStackCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 5
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Дизайн-концепция
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px] space-y-16">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     Стайлборд и&nbsp;прототипы согласованы, остаётся задать цветовые и&nbsp;стилевые решения сайта.
                     Разработку дизайна начинаем с&nbsp;главной страницы и&nbsp;согласовываем всю концепцию сайта.
@@ -557,7 +557,7 @@ function NeoStackCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 6
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Разработка
                 </h2>
                 <p className="mt-10 text-black/50" style={{ fontSize: "18px", lineHeight: 1.5 }}>
@@ -574,7 +574,7 @@ function NeoStackCase() {
                       <span className="block uppercase text-black/40 mb-4" style={{ fontSize: "13px", fontWeight: 500, letterSpacing: "0.2em" }}>
                         {String(i + 1).padStart(2, "0")}
                       </span>
-                      <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.4vw, 26px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
+                      <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.4vw, 27px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
                         {t}
                       </p>
                     </div>
@@ -599,14 +599,14 @@ function NeoStackCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 7
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Фронтенд-разработка
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px] space-y-16">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     В&nbsp;работе использовали стек, который соответствует проекту с&nbsp;базовым наполнением,
                     но&nbsp;нетривиальной анимацией: Vue.js, TWIG и&nbsp;Sass. Развернули проект, сделали все настройки
@@ -640,14 +640,14 @@ function NeoStackCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 8
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Бэкенд-разработка
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px] space-y-16">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     На&nbsp;бэкенде Студия переходила на&nbsp;новый фреймворк&nbsp;— Laravel&nbsp;8. До&nbsp;этого
                     использовался Yii2. Мы&nbsp;предложили заказчику написать проект на&nbsp;новейшем фреймворке,
@@ -675,7 +675,7 @@ function NeoStackCase() {
                   <span className="block uppercase text-black/40 mb-6" style={{ fontSize: "13px", fontWeight: 500, letterSpacing: "0.2em" }}>
                     Мультиязычность
                   </span>
-                  <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.4vw, 26px)", lineHeight: 1.4 }}>
+                  <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.4vw, 27px)", lineHeight: 1.4 }}>
                     После того как собрали весь сайт, протестировали и&nbsp;разработали мультиязычность. Сайт
                     предполагает две языковые версии&nbsp;— заказчики у&nbsp;компании могут быть из&nbsp;разных стран,
                     поэтому в&nbsp;заполняемых формах при смене языка на&nbsp;английский убрали маску для заполнения
@@ -695,14 +695,14 @@ function NeoStackCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 9
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Тестирование<br />и релиз
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px] space-y-16">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     Каждая страница вначале проходила несколько итераций функционального тестирования, затем
                     кроссбраузерного и&nbsp;кроссплатформенного. После демонстрации заказчикам финального результата
@@ -736,7 +736,7 @@ function NeoStackCase() {
         <section className="px-8 py-40 md:px-12 md:py-64 border-t border-black/10 bg-neutral-50">
           <div className="w-full md:w-[80%] mx-auto">
             <ScrollReveal direction="up">
-              <h2 className="mb-20" style={{ fontWeight: 500, fontSize: "clamp(40px, 3.6vw, 68px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 className="mb-20" style={{ fontWeight: 500, fontSize: "clamp(41px, 3.6vw, 69px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Стек проекта
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20">
@@ -745,7 +745,7 @@ function NeoStackCase() {
                     <span className="block uppercase text-black/40 mb-4" style={{ fontSize: "13px", fontWeight: 500, letterSpacing: "0.2em" }}>
                       {s.title}
                     </span>
-                    <div style={{ fontWeight: 500, fontSize: "clamp(22px, 2vw, 36px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
+                    <div style={{ fontWeight: 500, fontSize: "clamp(23px, 2vw, 37px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
                       {s.value}
                     </div>
                   </div>
@@ -763,7 +763,7 @@ function NeoStackCase() {
                 <span className="block uppercase text-white/40 mb-10" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   финал
                 </span>
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 88px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 89px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Результаты
                 </h2>
               </ScrollReveal>
@@ -788,7 +788,7 @@ function NeoStackCase() {
           <div className="w-full flex flex-col md:flex-row justify-between items-end gap-20">
             <div className="max-w-4xl">
               <ScrollReveal direction="up">
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
                   Готовы обсудить <br /> ваш проект?
                 </h2>
                 <p className="mt-12 text-black/50 text-2xl max-w-2xl leading-relaxed">

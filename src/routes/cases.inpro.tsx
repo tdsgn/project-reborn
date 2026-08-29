@@ -146,7 +146,7 @@ function InproCase() {
           <div className="w-full">
             <h1
               className="text-black"
-              style={{ fontWeight: 500, fontSize: "clamp(56px, 10vw, 200px)", lineHeight: 0.85, letterSpacing: "-0.06em" }}
+              style={{ fontWeight: 500, fontSize: "clamp(57px, 10vw, 201px)", lineHeight: 0.85, letterSpacing: "-0.06em" }}
             >
               Сложный продукт<br />простым языком
             </h1>
@@ -172,7 +172,7 @@ function InproCase() {
               <div className="md:col-span-8">
                 <p
                   className="text-black/80 font-normal"
-                  style={{ fontSize: "clamp(24px, 2.5vw, 42px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
+                  style={{ fontSize: "clamp(25px, 2.5vw, 43px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
                 >
                   Inpro Technologies&nbsp;— российский производитель высокотехнологичных решений для среднего
                   и&nbsp;крупного бизнеса. Один из&nbsp;enterprise-продуктов, на&nbsp;котором сейчас сконцентрирована
@@ -187,7 +187,7 @@ function InproCase() {
                     { v: "100%", l: "собственная графика и иллюстрации" },
                   ].map((s, i) => (
                     <div key={i} className="flex flex-col gap-3">
-                      <div style={{ fontWeight: 500, fontSize: "clamp(48px, 5.5vw, 110px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                      <div style={{ fontWeight: 500, fontSize: "clamp(49px, 5.5vw, 111px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                         {s.v}
                       </div>
                       <div className="text-black/50 text-sm md:text-base font-medium uppercase tracking-widest leading-tight">{s.l}</div>
@@ -221,14 +221,14 @@ function InproCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 1
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Клиент и задача
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px] space-y-16">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     Задача звучала так: показать, что компания существует и&nbsp;ведёт активную деятельность
                     на&nbsp;рынке, сделать акцент на&nbsp;производимом продукте и&nbsp;поддерживать связь
@@ -253,7 +253,7 @@ function InproCase() {
                         <span className="text-black/30 tabular-nums" style={{ fontSize: "18px", fontWeight: 500, letterSpacing: "0.05em" }}>
                           {String(i + 1).padStart(2, "0")}
                         </span>
-                        <p className="text-black/80" style={{ fontSize: "clamp(18px, 1.3vw, 24px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
+                        <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.3vw, 25px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
                           {t}
                         </p>
                       </div>
@@ -280,7 +280,7 @@ function InproCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 2
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Четыре функции<br />сайта
                 </h2>
               </ScrollReveal>
@@ -290,10 +290,10 @@ function InproCase() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12">
                   {FUNCTIONS.map((a, i) => (
                     <div key={i} className="border-t border-black/10 pt-8">
-                      <div style={{ fontWeight: 500, fontSize: "clamp(24px, 2vw, 36px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
+                      <div style={{ fontWeight: 500, fontSize: "clamp(25px, 2vw, 37px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
                         {a.t}
                       </div>
-                      <p className="mt-5 text-black/70" style={{ fontSize: "clamp(18px, 1.3vw, 22px)", lineHeight: 1.5 }}>
+                      <p className="mt-5 text-black/70" style={{ fontSize: "clamp(19px, 1.3vw, 23px)", lineHeight: 1.5 }}>
                         {a.d}
                       </p>
                     </div>
@@ -312,14 +312,14 @@ function InproCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 3
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Решение
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px] space-y-16">
               <ScrollReveal direction="up">
-                <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <p className="text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   Строгое тёмное оформление с&nbsp;обилием негативного пространства и&nbsp;акцентом на&nbsp;технически
                   продуманную визуализацию готовых инженерных решений. Свечение бирюзовой сетки, wireframe-графика
                   и&nbsp;моноширинная типографика читаются как язык инженерной документации&nbsp;— и&nbsp;сразу
@@ -343,10 +343,10 @@ function InproCase() {
               <span className="block uppercase text-white/40 mb-8" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                 дизайн
               </span>
-              <h2 className="text-white" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 className="text-white" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Десктопная версия
               </h2>
-              <p className="mt-10 max-w-[820px] text-white/60" style={{ fontSize: "clamp(18px, 1.4vw, 24px)", lineHeight: 1.5 }}>
+              <p className="mt-10 max-w-[820px] text-white/60" style={{ fontSize: "clamp(19px, 1.4vw, 25px)", lineHeight: 1.5 }}>
                 Первый экран&nbsp;— слайдер из&nbsp;трёх сообщений: компания, продукт Liquid Cube и&nbsp;отрасли применения.
                 Тёмная сцена с&nbsp;wireframe-ландшафтом, 3D-объектами и&nbsp;техническими шкалами задаёт инженерный тон
                 и&nbsp;работает как единый визуальный язык для всех разделов.
@@ -382,10 +382,10 @@ function InproCase() {
               <span className="block uppercase text-white/40 mb-8" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                 графика
               </span>
-              <h2 className="text-white" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 className="text-white" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Отрисовали свои иконки<br />и иллюстрации
               </h2>
-              <p className="mt-10 max-w-[820px] text-white/60" style={{ fontSize: "clamp(18px, 1.4vw, 24px)", lineHeight: 1.5 }}>
+              <p className="mt-10 max-w-[820px] text-white/60" style={{ fontSize: "clamp(19px, 1.4vw, 25px)", lineHeight: 1.5 }}>
                 Для каждого продукта, услуги и&nbsp;отрасли применения нарисовали собственную wireframe-иллюстрацию
                 в&nbsp;единой технике: проектирование, интеграция, НИОКР, сервис, телеком, энергетика, нефтегаз,
                 наука, промышленность, логистика.
@@ -404,7 +404,7 @@ function InproCase() {
               <div className="mt-24 grid grid-cols-1 md:grid-cols-4 gap-x-12 gap-y-10">
                 {SERVICES.map((s) => (
                   <div key={s.t} className="border-t border-white/15 pt-8">
-                    <div className="text-white" style={{ fontWeight: 500, fontSize: "clamp(20px, 1.6vw, 28px)", letterSpacing: "-0.02em" }}>
+                    <div className="text-white" style={{ fontWeight: 500, fontSize: "clamp(21px, 1.6vw, 29px)", letterSpacing: "-0.02em" }}>
                       {s.t}
                     </div>
                     <p className="mt-4 text-white/55" style={{ fontSize: "17px", lineHeight: 1.5 }}>
@@ -425,14 +425,14 @@ function InproCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 4
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Отрасли<br />применения
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px] space-y-16">
               <ScrollReveal direction="up">
-                <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <p className="text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   Каждая отрасль&nbsp;— отдельная страница со&nbsp;своей иллюстрацией и&nbsp;объяснением, какую задачу
                   решает Liquid Cube именно здесь. Посетитель заходит со&nbsp;своей отраслью и&nbsp;сразу видит
                   релевантный сценарий, а&nbsp;не&nbsp;общий рассказ о&nbsp;продукте.
@@ -445,7 +445,7 @@ function InproCase() {
                       <span className="text-black/30 tabular-nums" style={{ fontSize: "15px", fontWeight: 500, letterSpacing: "0.05em" }}>
                         {String(i + 1).padStart(2, "0")}
                       </span>
-                      <span style={{ fontSize: "clamp(19px, 1.4vw, 26px)", letterSpacing: "-0.02em" }}>{t}</span>
+                      <span style={{ fontSize: "clamp(20px, 1.4vw, 27px)", letterSpacing: "-0.02em" }}>{t}</span>
                     </div>
                   ))}
                 </div>
@@ -461,10 +461,10 @@ function InproCase() {
               <span className="block uppercase text-white/40 mb-8" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                 этап 5
               </span>
-              <h2 className="text-white" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 className="text-white" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Мобильная версия
               </h2>
-              <p className="mt-10 max-w-[820px] text-white/60" style={{ fontSize: "clamp(18px, 1.4vw, 24px)", lineHeight: 1.5 }}>
+              <p className="mt-10 max-w-[820px] text-white/60" style={{ fontSize: "clamp(19px, 1.4vw, 25px)", lineHeight: 1.5 }}>
                 Мобильная версия проектировалась как отдельный сценарий: на&nbsp;выставке сайт открывают с&nbsp;телефона,
                 поэтому услуги, партнёры и&nbsp;отрасли перестроены в&nbsp;вертикальные карусели, а&nbsp;телефон, почта
                 и&nbsp;форма обратной связи вынесены на&nbsp;первый экран.
@@ -502,14 +502,14 @@ function InproCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 6
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Разработка<br />и 3D
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px] space-y-16">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     Backend собрали на&nbsp;Yii&nbsp;2: мультиязычный контент, редактируемые страницы отраслей
                     и&nbsp;продуктов, формы обратной связи с&nbsp;отправкой заявок в&nbsp;CRM. Разворачивание&nbsp;—
@@ -536,7 +536,7 @@ function InproCase() {
         <section className="px-8 py-40 md:px-12 md:py-64 border-t border-black/10 bg-neutral-50">
           <div className="w-full md:w-[80%] mx-auto">
             <ScrollReveal direction="up">
-              <h2 className="mb-20" style={{ fontWeight: 500, fontSize: "clamp(40px, 3.6vw, 68px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 className="mb-20" style={{ fontWeight: 500, fontSize: "clamp(41px, 3.6vw, 69px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Стек проекта
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20">
@@ -545,7 +545,7 @@ function InproCase() {
                     <span className="block uppercase text-black/40 mb-4" style={{ fontSize: "13px", fontWeight: 500, letterSpacing: "0.2em" }}>
                       {s.title}
                     </span>
-                    <div style={{ fontWeight: 500, fontSize: "clamp(22px, 2vw, 36px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
+                    <div style={{ fontWeight: 500, fontSize: "clamp(23px, 2vw, 37px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
                       {s.value}
                     </div>
                   </div>
@@ -563,7 +563,7 @@ function InproCase() {
                 <span className="block uppercase text-white/40 mb-10" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   финал
                 </span>
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 88px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 89px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Результаты
                 </h2>
               </ScrollReveal>
@@ -588,7 +588,7 @@ function InproCase() {
           <div className="w-full flex flex-col md:flex-row justify-between items-end gap-20">
             <div className="max-w-4xl">
               <ScrollReveal direction="up">
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
                   Готовы обсудить <br /> ваш проект?
                 </h2>
                 <p className="mt-12 text-black/50 text-2xl max-w-2xl leading-relaxed">

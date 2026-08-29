@@ -38,7 +38,7 @@ export function Hero() {
             className="lv-m-hero-title text-foreground"
             style={{
               fontWeight: 450,
-              fontSize: "clamp(28px, 3.75vw, 54px)",
+              fontSize: "clamp(29px, 3.75vw, 55px)",
               lineHeight: 1.05,
               letterSpacing: "-0.04em",
             }}

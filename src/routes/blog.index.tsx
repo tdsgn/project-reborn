@@ -91,7 +91,7 @@ function MediaOutro() {
             className="text-foreground"
             style={{
               fontWeight: 450,
-              fontSize: "clamp(28px, 3.4vw, 56px)",
+              fontSize: "clamp(29px, 3.4vw, 57px)",
               lineHeight: 1.1,
               letterSpacing: "-0.035em",
             }}
@@ -158,7 +158,7 @@ function VoicesRow() {
           className="mb-12 text-foreground md:mb-16"
           style={{
             fontWeight: 500,
-            fontSize: "clamp(36px, 4vw, 68px)",
+            fontSize: "clamp(37px, 4vw, 69px)",
             lineHeight: 1.02,
             letterSpacing: "-0.04em",
           }}
@@ -192,7 +192,7 @@ function VoicesRow() {
                     className="text-[#0a0a0a]"
                     style={{
                       fontWeight: 500,
-                      fontSize: "clamp(18px, 1.35vw, 24px)",
+                      fontSize: "clamp(19px, 1.35vw, 25px)",
                       lineHeight: 1.25,
                       letterSpacing: "-0.02em",
                     }}
@@ -233,7 +233,7 @@ function AuthorsRow() {
             className="text-foreground"
             style={{
               fontWeight: 500,
-              fontSize: "clamp(40px, 4.6vw, 80px)",
+              fontSize: "clamp(41px, 4.6vw, 81px)",
               lineHeight: 0.98,
               letterSpacing: "-0.04em",
             }}
@@ -396,7 +396,7 @@ function PostsFeed() {
                     ? "bg-[#cfe6ff] text-[#0a0a0a]"
                     : "bg-[#f1f3f5] text-[#0a0a0a] hover:bg-[#e6e9ec]"
                 }`}
-                style={{ fontSize: "clamp(18px, 1.35vw, 22px)", fontWeight: 500, letterSpacing: "-0.015em", lineHeight: 1 }}
+                style={{ fontSize: "clamp(19px, 1.35vw, 23px)", fontWeight: 500, letterSpacing: "-0.015em", lineHeight: 1 }}
               >
                 {c}
               </button>
@@ -434,7 +434,7 @@ function PostsFeed() {
                       className="lv-cta-circle grid h-32 w-32 place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[180px] md:w-[180px]"
                       style={{
                         fontWeight: 400,
-                        fontSize: "clamp(15px, 1.2vw, 19px)",
+                        fontSize: "clamp(16px, 1.2vw, 20px)",
                         lineHeight: 1.2,
                         letterSpacing: "-0.02em",
                       }}
@@ -457,7 +457,7 @@ function PostsFeed() {
                   className="text-[#0a0a0a] transition-opacity duration-500 2xl:w-[80%]"
                   style={{
                     fontWeight: 500,
-                    fontSize: "clamp(30px, 2.4vw, 44px)",
+                    fontSize: "clamp(31px, 2.4vw, 45px)",
                     lineHeight: 1.08,
                     letterSpacing: "-0.028em",
                   }}
@@ -490,7 +490,7 @@ function PostsFeed() {
                 <span className="flex min-w-0 flex-1 flex-col leading-tight text-[#0a0a0a]">
                   <span
                     style={{
-                      fontSize: "clamp(17px, 1.2vw, 20px)",
+                      fontSize: "clamp(18px, 1.2vw, 21px)",
                       fontWeight: 500,
                       letterSpacing: "-0.01em",
                     }}
@@ -543,7 +543,7 @@ function PostsFeed() {
               className="relative block overflow-hidden"
               style={{
                 fontWeight: 500,
-                fontSize: "clamp(18px, 1.35vw, 22px)",
+                fontSize: "clamp(19px, 1.35vw, 23px)",
                 lineHeight: 1.1,
                 letterSpacing: "-0.01em",
               }}

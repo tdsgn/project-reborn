@@ -450,7 +450,7 @@ select {
 
 
 .parametr-dropdown-content {
-  padding: 90px 0 clamp(36px, 2.35vw, 60px);
+  padding: 90px 0 clamp(37px, 2.35vw, 61px);
 }
 
 .parametr-dropdown-column {
@@ -458,7 +458,7 @@ select {
   margin-left: auto;
 }
 .parametr-dropdown-list {
-  padding-top: clamp(3px, 3.52vw, 50px);
+  padding-top: clamp(4px, 3.52vw, 51px);
   padding-bottom: 40px;
 }
 
@@ -478,7 +478,7 @@ select {
 
 .parametr-dropdown-link .parametr-clone__content {
   padding: 10px 0;
-  font-size: clamp(26px, 1.40625vw, 36px);
+  font-size: clamp(27px, 1.40625vw, 37px);
   font-weight: 500;
   line-height: 1.11111;
   letter-spacing: -0.02em;
@@ -492,7 +492,7 @@ select {
 }
 
 .parametr-dropdown-all {
-  margin-top: clamp(39px, 3.125vw, 80px);
+  margin-top: clamp(40px, 3.125vw, 81px);
   min-height: 20px;
   border: 1px solid var(--color-foreground);
   border-radius: 999px;
@@ -653,7 +653,7 @@ html, body {
 }
 
 @media (max-width: 767.98px) {
-  .lv-m-hero-title { font-size: clamp(30px, 8.2vw, 38px) !important; line-height: 1.06 !important; }
+  .lv-m-hero-title { font-size: clamp(31px, 8.2vw, 39px) !important; line-height: 1.06 !important; }
   .lv-m-hero-lead { font-size: 15px !important; line-height: 1.4 !important; }
 }
 
@@ -672,7 +672,7 @@ html, body {
   .text-\[14px\],
   .text-\[15px\],
   .text-\[16px\] {
-    font-size: 17px !important;
+    font-size: 18px !important;
     line-height: 1.35;
   }
 
@@ -684,7 +684,7 @@ html, body {
   [style*="font-size: 14px"],
   [style*="font-size: 15px"],
   [style*="font-size: 16px"] {
-    font-size: 17px !important;
+    font-size: 18px !important;
   }
 }
 
@@ -694,7 +694,7 @@ html, body {
    the zoom factor to land on real on-screen sizes.
 ------------------------------------------------------------------- */
 @media (max-device-width: 1919.98px) {
-  .lv-story-cap { font-size: 18px !important; line-height: 1.3 !important; }
+  .lv-story-cap { font-size: 19px !important; line-height: 1.3 !important; }
   .lv-footer-baseline, .lv-footer-baseline p, .lv-footer-baseline a { font-size: 16px !important; line-height: 1.35 !important; }
   .lv-case-card { width: 95% !important; }
   .lv-br { display: none !important; }

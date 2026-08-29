@@ -126,7 +126,7 @@ function VodabroCase() {
           <div className="w-full">
             <h1
               className="text-black"
-              style={{ fontWeight: 500, fontSize: "clamp(64px, 11vw, 220px)", lineHeight: 0.8, letterSpacing: "-0.06em" }}
+              style={{ fontWeight: 500, fontSize: "clamp(65px, 11vw, 221px)", lineHeight: 0.8, letterSpacing: "-0.06em" }}
             >
               Вода<br />по клику
             </h1>
@@ -158,7 +158,7 @@ function VodabroCase() {
                       className="relative block overflow-hidden"
                       style={{
                         fontWeight: 500,
-                        fontSize: "clamp(17px, 1.2vw, 20px)",
+                        fontSize: "clamp(18px, 1.2vw, 21px)",
                         lineHeight: 1.1,
                         letterSpacing: "-0.01em",
                       }}
@@ -187,7 +187,7 @@ function VodabroCase() {
               <div className="md:col-span-8">
                 <p
                   className="text-black/80 font-normal"
-                  style={{ fontSize: "clamp(24px, 2.5vw, 42px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
+                  style={{ fontSize: "clamp(25px, 2.5vw, 43px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
                 >
                   Цифровая трансформация сервиса доставки воды: от&nbsp;лендинга с&nbsp;заказами по&nbsp;телефону
                   до&nbsp;интернет-магазина с&nbsp;онлайн-оплатой и&nbsp;личным кабинетом.
@@ -200,7 +200,7 @@ function VodabroCase() {
                     { v: "100%", l: "адаптив под все платформы" },
                   ].map((s, i) => (
                     <div key={i} className="flex flex-col gap-3">
-                      <div style={{ fontWeight: 500, fontSize: "clamp(56px, 6vw, 120px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                      <div style={{ fontWeight: 500, fontSize: "clamp(57px, 6vw, 121px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                         {s.v}
                       </div>
                       <div className="text-black/50 text-sm md:text-base font-medium uppercase tracking-widest leading-tight">{s.l}</div>
@@ -244,14 +244,14 @@ function VodabroCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 1
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Клиент и задача
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px]">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     На&nbsp;момент обращения у&nbsp;клиента был только небольшой лендинг, а&nbsp;все заказы принимались вручную
                     по&nbsp;телефону&nbsp;— автоматизация полностью отсутствовала.
@@ -274,7 +274,7 @@ function VodabroCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 2
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Цели и задачи
                 </h2>
               </ScrollReveal>
@@ -287,7 +287,7 @@ function VodabroCase() {
                       <span className="text-black/30 tabular-nums" style={{ fontSize: "18px", fontWeight: 500, letterSpacing: "0.05em" }}>
                         {String(i + 1).padStart(2, "0")}
                       </span>
-                      <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.4vw, 26px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
+                      <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.4vw, 27px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
                         {g}
                       </p>
                     </div>
@@ -306,14 +306,14 @@ function VodabroCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 3
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Предпроектная подготовка
                 </h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8 md:pt-[36px] space-y-16">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     В&nbsp;основе работы лежали дизайн-макеты, подготовленные в&nbsp;Figma и&nbsp;адаптированные под четыре типовых
                     разрешения&nbsp;— для комфортной работы на&nbsp;десктопах, смартфонах и&nbsp;планшетах.
@@ -361,7 +361,7 @@ function VodabroCase() {
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   этап 4
                 </span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Функционал и особенности
                 </h2>
               </ScrollReveal>
@@ -371,7 +371,7 @@ function VodabroCase() {
                 <div className="space-y-8">
                   {FEATURES.map((f, i) => (
                     <div key={i} className="border-t border-black/10 pt-8">
-                      <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.4vw, 26px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
+                      <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.4vw, 27px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>
                         {f}
                       </p>
                     </div>
@@ -404,7 +404,7 @@ function VodabroCase() {
               <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
                 этап 5
               </span>
-              <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Технологии
               </h2>
             </ScrollReveal>
@@ -415,7 +415,7 @@ function VodabroCase() {
                     <span className="block uppercase text-black/40 mb-4" style={{ fontSize: "13px", fontWeight: 500, letterSpacing: "0.2em" }}>
                       {s.title}
                     </span>
-                    <div style={{ fontWeight: 500, fontSize: "clamp(26px, 2.4vw, 44px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
+                    <div style={{ fontWeight: 500, fontSize: "clamp(27px, 2.4vw, 45px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
                       {s.value}
                     </div>
                   </div>
@@ -433,7 +433,7 @@ function VodabroCase() {
                 <span className="block uppercase text-white/40 mb-10" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   финал
                 </span>
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 88px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 89px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Результат
                 </h2>
               </ScrollReveal>
@@ -450,7 +450,7 @@ function VodabroCase() {
                 </div>
               </ScrollReveal>
               <ScrollReveal direction="up">
-                <p className="mt-20 text-white/60" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <p className="mt-20 text-white/60" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   Кейс ВодаБро&nbsp;— пример успешной цифровой трансформации традиционного бизнеса за&nbsp;счёт грамотной интеграции
                   дизайна, технологий и&nbsp;бизнес-процессов.
                 </p>
@@ -478,7 +478,7 @@ function VodabroCase() {
           <div className="w-full flex flex-col md:flex-row justify-between items-end gap-20">
             <div className="max-w-4xl">
               <ScrollReveal direction="up">
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
                   Готовы обсудить <br /> ваш проект?
                 </h2>
                 <p className="mt-12 text-black/50 text-2xl max-w-2xl leading-relaxed">
