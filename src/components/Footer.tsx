@@ -226,7 +226,7 @@ export function Footer() {
               </ul>
             </div>
 
-            <div className="md:text-right">
+            <div className="hidden md:block md:text-right">
               <p
                 className="mb-4 text-black/40"
                 style={{
