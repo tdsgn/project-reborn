@@ -13,6 +13,13 @@ import m14 from "@/assets/cases/inpro/14.png.asset.json";
 import m15 from "@/assets/cases/inpro/15.png.asset.json";
 import m16 from "@/assets/cases/inpro/16.png.asset.json";
 import m17 from "@/assets/cases/inpro/17.png.asset.json";
+import dHome1 from "@/assets/cases/inpro/home-1.jpg.asset.json";
+import dHome2 from "@/assets/cases/inpro/home-2.png.asset.json";
+import dServices from "@/assets/cases/inpro/services.png.asset.json";
+import dIndustries from "@/assets/cases/inpro/industries.jpg.asset.json";
+import dMenu from "@/assets/cases/inpro/menu-hover.jpg.asset.json";
+import dProducts from "@/assets/cases/inpro/products.png.asset.json";
+import dCircle from "@/assets/cases/inpro/circle.png.asset.json";
 
 export const Route = createFileRoute("/cases/inpro")({
   head: () => ({
@@ -327,7 +334,46 @@ function InproCase() {
           </div>
         </section>
 
+        {/* DESKTOP DESIGN */}
+        <section className="bg-[#050a12] px-8 py-40 md:px-12 md:py-64 border-t border-black/10">
+          <div className="w-full md:w-[80%] mx-auto">
+            <ScrollReveal direction="up">
+              <span className="block uppercase text-white/40 mb-8" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
+                дизайн
+              </span>
+              <h2 className="text-white" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                Десктопная версия
+              </h2>
+              <p className="mt-10 max-w-[820px] text-white/60" style={{ fontSize: "clamp(18px, 1.4vw, 24px)", lineHeight: 1.5 }}>
+                Первый экран&nbsp;— слайдер из&nbsp;трёх сообщений: компания, продукт Liquid Cube и&nbsp;отрасли применения.
+                Тёмная сцена с&nbsp;wireframe-ландшафтом, 3D-объектами и&nbsp;техническими шкалами задаёт инженерный тон
+                и&nbsp;работает как единый визуальный язык для всех разделов.
+              </p>
+            </ScrollReveal>
+            <ScrollReveal direction="up">
+              <div className="mt-20 space-y-10">
+                {[
+                  { src: dHome1.url, alt: "Первый экран сайта Inpro Technologies с 3D-логотипом и слайдером разделов" },
+                  { src: dHome2.url, alt: "Слайд Liquid Cube: 3D-модель вычислительного комплекса с жидкостным охлаждением" },
+                  { src: dServices.url, alt: "Экран услуг: проектирование, интеграция, НИОКР, сервис" },
+                  { src: dIndustries.url, alt: "Экран отраслей применения с wireframe-иконками" },
+                  { src: dMenu.url, alt: "Ховер-состояние меню «О компании» с подразделами" },
+                ].map((s, i) => (
+                  <img key={i} src={s.src} alt={s.alt} className="w-full" />
+                ))}
+              </div>
+            </ScrollReveal>
+            <ScrollReveal direction="up">
+              <div className="mt-24 grid grid-cols-1 md:grid-cols-2 gap-10">
+                <img src={dProducts.url} alt="Раздел «Наши продукты»: исполнения Liquid Cube OS, DS, CS, SE" className="w-full" />
+                <img src={dCircle.url} alt="Круговая навигация по услугам: проектирование, интеграция, НИОКР, сервис" className="w-full" />
+              </div>
+            </ScrollReveal>
+          </div>
+        </section>
+
         {/* ILLUSTRATIONS */}
+
         <section className="bg-[#050a12] px-8 py-40 md:px-12 md:py-64 border-t border-black/10">
           <div className="w-full md:w-[80%] mx-auto">
             <ScrollReveal direction="up">
