@@ -412,7 +412,7 @@ export function Media() {
 
               <div className="mt-5 flex w-full items-center gap-4">
                 <span className="block h-20 w-20 shrink-0 overflow-hidden rounded-full ring-1 ring-black/10 md:h-24 md:w-24">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={a.avatar}
                     alt={a.author}
                     draggable={false}

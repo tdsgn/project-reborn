@@ -32,7 +32,7 @@ function ClientsHorizontalMarquee() {
             key={`${logo.name}-${i}`}
             className="mx-9 flex h-[67px] shrink-0 items-center md:h-[77px]"
           >
-            <img
+            <img loading="lazy" decoding="async"
               src={logo.url}
               alt=""
               draggable={false}
@@ -462,7 +462,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
             <span className="flex items-center gap-3 py-1">
               <span className="relative block h-[72px] w-[72px] shrink-0 rounded-full border-2 border-black/40 p-[4px] md:h-20 md:w-20">
                 <span className="block h-full w-full overflow-hidden rounded-full">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={c.designer.avatar}
                     alt=""
                     className="h-full w-full object-cover transition-transform duration-500 group-hover/talk:scale-105"

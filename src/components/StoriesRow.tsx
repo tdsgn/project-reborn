@@ -738,7 +738,7 @@ export function StoriesRow() {
                                 {slide.video.webm && <source src={slide.video.webm} type="video/webm" />}
                               </video>
                             ) : (
-                              <img
+                              <img loading="lazy" decoding="async"
                                 src={slide.img ?? g.img}
                                 alt={g.title}
                                 className={`absolute inset-0 h-full w-full object-cover ${

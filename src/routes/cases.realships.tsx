@@ -133,7 +133,7 @@ function RealShipsCase() {
                   className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white"
                   style={{ zIndex: 10 - idx }}
                 >
-                  <img src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                  <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
                 </div>
               ))}
             </div>
@@ -255,7 +255,7 @@ function RealShipsCase() {
             </p>
           </div>
           <NumberedList label="Требования к новому сайту" items={REQUIREMENTS} />
-          <img src={kaliningrad.url} alt="Калининград — локация производства Real Ships" className="w-full" />
+          <img loading="lazy" decoding="async" src={kaliningrad.url} alt="Калининград — локация производства Real Ships" className="w-full" />
         </Stage>
 
         {/* AUDIENCE */}
@@ -267,8 +267,8 @@ function RealShipsCase() {
             о&nbsp;приобретении своей первой яхты.
           </p>
           <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
-            <img src={statsGender.url} alt="Статистика посетителей сайта по полу" className="w-full" />
-            <img src={statsAge.url} alt="Демографическая статистика сайта по возрасту" className="w-full" />
+            <img loading="lazy" decoding="async" src={statsGender.url} alt="Статистика посетителей сайта по полу" className="w-full" />
+            <img loading="lazy" decoding="async" src={statsAge.url} alt="Демографическая статистика сайта по возрасту" className="w-full" />
           </div>
         </Stage>
 
@@ -296,7 +296,7 @@ function RealShipsCase() {
             <ScrollReveal direction="up">
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 {[ref1, ref2, ref3, ref4, ref5, ref6].map((r, i) => (
-                  <img key={i} src={r.url} alt={`Референс стайлборда ${i + 1} для сайта Real Ships`} className="w-full" />
+                  <img loading="lazy" decoding="async" key={i} src={r.url} alt={`Референс стайлборда ${i + 1} для сайта Real Ships`} className="w-full" />
                 ))}
               </div>
             </ScrollReveal>
@@ -344,11 +344,11 @@ function RealShipsCase() {
             name="Валерий"
             text="Всю концепцию идеально дополняют плавные анимации переходов, которые, помимо того что выглядят современно и эстетично, позволяют удерживать внимание пользователя"
           />
-          <img src={home.url} alt="Главная страница сайта Real Ships" className="w-full" />
+          <img loading="lazy" decoding="async" src={home.url} alt="Главная страница сайта Real Ships" className="w-full" />
           <div className="grid grid-cols-1 gap-12">
-            <img src={about.url} alt="Страница «Современное яхтенное производство»" className="w-full" />
-            <img src={model.url} alt="Посадочная страница модели яхты Respect Fly" className="w-full" />
-            <img src={lineup.url} alt="Модельный ряд яхт Real Ships" className="w-full" />
+            <img loading="lazy" decoding="async" src={about.url} alt="Страница «Современное яхтенное производство»" className="w-full" />
+            <img loading="lazy" decoding="async" src={model.url} alt="Посадочная страница модели яхты Respect Fly" className="w-full" />
+            <img loading="lazy" decoding="async" src={lineup.url} alt="Модельный ряд яхт Real Ships" className="w-full" />
           </div>
         </Stage>
 
@@ -364,16 +364,16 @@ function RealShipsCase() {
               </p>
             </ScrollReveal>
             <ScrollReveal direction="up">
-              <img src={uikit.url} alt="UI-kit сайта Real Ships" className="w-full" />
+              <img loading="lazy" decoding="async" src={uikit.url} alt="UI-kit сайта Real Ships" className="w-full" />
             </ScrollReveal>
             <ScrollReveal direction="up">
               <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
-                <img src={interior.url} alt="Страница с описанием интерьера яхты" className="w-full" />
-                <img src={production.url} alt="Страница «О нашем производстве»" className="w-full" />
-                <img src={news.url} alt="Страница новостей Real Ships" className="w-full" />
-                <img src={media.url} alt="Раздел «Медиа» на сайте Real Ships" className="w-full" />
-                <img src={teamPage.url} alt="Блок о команде производства" className="w-full" />
-                <img src={contacts.url} alt="Страница контактов с формой обратной связи" className="w-full" />
+                <img loading="lazy" decoding="async" src={interior.url} alt="Страница с описанием интерьера яхты" className="w-full" />
+                <img loading="lazy" decoding="async" src={production.url} alt="Страница «О нашем производстве»" className="w-full" />
+                <img loading="lazy" decoding="async" src={news.url} alt="Страница новостей Real Ships" className="w-full" />
+                <img loading="lazy" decoding="async" src={media.url} alt="Раздел «Медиа» на сайте Real Ships" className="w-full" />
+                <img loading="lazy" decoding="async" src={teamPage.url} alt="Блок о команде производства" className="w-full" />
+                <img loading="lazy" decoding="async" src={contacts.url} alt="Страница контактов с формой обратной связи" className="w-full" />
               </div>
             </ScrollReveal>
           </div>
@@ -392,7 +392,7 @@ function RealShipsCase() {
               из-за уже готового модуля конструктора для страницы новостей.
             </p>
           </div>
-          <img src={shipyard.url} alt="Спуск судна на воду на «Ушаковских верфях»" className="w-full" />
+          <img loading="lazy" decoding="async" src={shipyard.url} alt="Спуск судна на воду на «Ушаковских верфях»" className="w-full" />
         </Stage>
 
         {/* STACK */}
@@ -525,7 +525,7 @@ function Quote({ name, text }: { name: string; role?: string; text: string }) {
   return (
     <div className="flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
       <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-        <img src={byName(name).photo} alt={name} className="h-full w-full object-cover object-top scale-110" />
+        <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} className="h-full w-full object-cover object-top scale-110" />
       </div>
       <div className="flex flex-col gap-6">
         <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">«{text}»</p>

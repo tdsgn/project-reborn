@@ -78,7 +78,7 @@ function YandexCase() {
         {/* TOP PROJECT NAV BAR */}
         <div className="relative flex w-full items-center justify-between px-8 py-12 md:px-12 md:py-20">
           <div className="flex items-center gap-6">
-            <img src={logo.url} alt="Яндекс.Касса" className="h-8 w-auto md:h-11" />
+            <img loading="lazy" decoding="async" src={logo.url} alt="Яндекс.Касса" className="h-8 w-auto md:h-11" />
             <div className="h-12 w-px bg-black/10 hidden md:block" />
             <span className="hidden md:block text-black/40 uppercase" style={{ fontSize: "13px", letterSpacing: "0.2em" }}>
               Дизайн-поддержка / Креатив
@@ -93,7 +93,7 @@ function YandexCase() {
                   className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white"
                   style={{ zIndex: 10 - idx }}
                 >
-                  <img src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                  <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
                 </div>
               ))}
             </div>
@@ -233,7 +233,7 @@ function YandexCase() {
           </div>
           <ScrollReveal direction="up">
             <div className="mt-20 md:mt-28">
-              <img src={img3.url} alt="Голографическая графика фирменного стиля Яндекс.Кассы" className="w-full" />
+              <img loading="lazy" decoding="async" src={img3.url} alt="Голографическая графика фирменного стиля Яндекс.Кассы" className="w-full" />
             </div>
           </ScrollReveal>
         </section>
@@ -243,7 +243,7 @@ function YandexCase() {
           <ScrollReveal direction="up">
             <div className="mx-auto flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
               <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                <img src={byName("Дмитрий").photo} alt="Дмитрий" className="h-full w-full object-cover object-top scale-110" />
+                <img loading="lazy" decoding="async" src={byName("Дмитрий").photo} alt="Дмитрий" className="h-full w-full object-cover object-top scale-110" />
               </div>
               <div className="flex flex-col gap-6">
                 <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">
@@ -279,8 +279,8 @@ function YandexCase() {
 
             <ScrollReveal direction="up">
               <div className="mt-20 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
-                <img src={img7.url} alt="Иллюстрация: персонаж с кофе" className="w-full" />
-                <img src={img10.url} alt="Сезонная иллюстрация к Хэллоуину" className="w-full" />
+                <img loading="lazy" decoding="async" src={img7.url} alt="Иллюстрация: персонаж с кофе" className="w-full" />
+                <img loading="lazy" decoding="async" src={img10.url} alt="Сезонная иллюстрация к Хэллоуину" className="w-full" />
               </div>
             </ScrollReveal>
           </div>
@@ -307,9 +307,9 @@ function YandexCase() {
 
             <ScrollReveal direction="up">
               <div className="mt-20 grid grid-cols-1 gap-8 md:gap-12">
-                <img src={img9.url} alt="Рекламный пост: настройте приём платежей под свой бизнес" className="w-full" />
-                <img src={img6.url} alt="Рекламный пост: настройте рекламу за несколько минут" className="w-full" />
-                <img src={img23.url} alt="Пост-подборка: три сервиса для тех, кто работает без бухгалтера" className="w-full" />
+                <img loading="lazy" decoding="async" src={img9.url} alt="Рекламный пост: настройте приём платежей под свой бизнес" className="w-full" />
+                <img loading="lazy" decoding="async" src={img6.url} alt="Рекламный пост: настройте рекламу за несколько минут" className="w-full" />
+                <img loading="lazy" decoding="async" src={img23.url} alt="Пост-подборка: три сервиса для тех, кто работает без бухгалтера" className="w-full" />
 
               </div>
             </ScrollReveal>
@@ -332,9 +332,9 @@ function YandexCase() {
             </ScrollReveal>
             <ScrollReveal direction="up">
               <div className="mt-20 grid grid-cols-1 gap-8 md:gap-12">
-                <img src={img1.url} alt="Креатив: 37,6% сайтов рунета принимают платежи через Яндекс.Кассу" className="w-full" />
-                <img src={img8.url} alt="Креатив: 55% продавцов отметили рост доли продаж в социальных каналах" className="w-full" />
-                <img src={img4.url} alt="Инфографика: с каких устройств чаще всего делают покупки в интернете" className="w-full" />
+                <img loading="lazy" decoding="async" src={img1.url} alt="Креатив: 37,6% сайтов рунета принимают платежи через Яндекс.Кассу" className="w-full" />
+                <img loading="lazy" decoding="async" src={img8.url} alt="Креатив: 55% продавцов отметили рост доли продаж в социальных каналах" className="w-full" />
+                <img loading="lazy" decoding="async" src={img4.url} alt="Инфографика: с каких устройств чаще всего делают покупки в интернете" className="w-full" />
               </div>
             </ScrollReveal>
           </div>
@@ -361,10 +361,10 @@ function YandexCase() {
 
             <ScrollReveal direction="up">
               <div className="mt-20 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
-                <img src={c1.url} alt="Обложка карусели: три причины, по которым клиент уходит без покупки" className="w-full" />
-                <img src={c2.url} alt="Слайд карусели: пришёл за одним товаром, но не вписался в бюджет" className="w-full" />
-                <img src={c3.url} alt="Слайд карусели: нашёл, что искал, но оказалось дороже" className="w-full" />
-                <img src={c4.url} alt="Слайд карусели: пришёл прицениться, а покупку отложил до зарплаты" className="w-full" />
+                <img loading="lazy" decoding="async" src={c1.url} alt="Обложка карусели: три причины, по которым клиент уходит без покупки" className="w-full" />
+                <img loading="lazy" decoding="async" src={c2.url} alt="Слайд карусели: пришёл за одним товаром, но не вписался в бюджет" className="w-full" />
+                <img loading="lazy" decoding="async" src={c3.url} alt="Слайд карусели: нашёл, что искал, но оказалось дороже" className="w-full" />
+                <img loading="lazy" decoding="async" src={c4.url} alt="Слайд карусели: пришёл прицениться, а покупку отложил до зарплаты" className="w-full" />
               </div>
             </ScrollReveal>
 
@@ -373,10 +373,10 @@ function YandexCase() {
                 Вертикальные адаптации для сторис
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
-                <img src={v1.url} alt="Вертикальная адаптация слайда с репликой клиента" className="w-full" />
-                <img src={v2.url} alt="Вертикальная адаптация слайда с банковскими картами" className="w-full" />
-                <img src={v3.url} alt="Вертикальная адаптация слайда с монетой и смартфоном" className="w-full" />
-                <img src={v4.url} alt="Вертикальная адаптация слайда с копилкой" className="w-full" />
+                <img loading="lazy" decoding="async" src={v1.url} alt="Вертикальная адаптация слайда с репликой клиента" className="w-full" />
+                <img loading="lazy" decoding="async" src={v2.url} alt="Вертикальная адаптация слайда с банковскими картами" className="w-full" />
+                <img loading="lazy" decoding="async" src={v3.url} alt="Вертикальная адаптация слайда с монетой и смартфоном" className="w-full" />
+                <img loading="lazy" decoding="async" src={v4.url} alt="Вертикальная адаптация слайда с копилкой" className="w-full" />
               </div>
             </ScrollReveal>
           </div>

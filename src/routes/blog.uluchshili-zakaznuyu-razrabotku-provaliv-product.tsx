@@ -220,7 +220,7 @@ function ArticlePage() {
 
             <div className="mt-12 flex flex-wrap items-center gap-6">
               <span className="block h-20 w-20 shrink-0 overflow-hidden rounded-full ring-1 ring-black/10 md:h-24 md:w-24">
-                <img
+                <img loading="lazy" decoding="async"
                   src={AUTHOR.photo}
                   alt={AUTHOR.name}
                   className="h-full w-full object-cover object-[center_18%]"
@@ -242,7 +242,7 @@ function ArticlePage() {
             </div>
 
             <div className="mt-14 overflow-hidden rounded-[26px] bg-neutral-200 md:mt-20 md:rounded-[36px]">
-              <img
+              <img loading="lazy" decoding="async"
                 src={cover.url}
                 alt="Провалили продукт, но улучшили заказную разработку"
                 className="h-full w-full object-cover"

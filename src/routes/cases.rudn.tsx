@@ -58,7 +58,7 @@ function RudnCase() {
         {/* TOP PROJECT NAV BAR (logo + team) */}
         <div className="relative flex w-full items-center justify-between px-8 py-12 md:px-12 md:py-20">
           <div className="flex items-center gap-6">
-            <img src="/assets/cases/rudn/rudn-logo.png" alt="РУДН" className="h-12 md:h-16 w-auto" />
+            <img loading="lazy" decoding="async" src="/assets/cases/rudn/rudn-logo.png" alt="РУДН" className="h-12 md:h-16 w-auto" />
             <div className="h-12 w-px bg-black/10 hidden md:block" />
             <span className="text-2xl md:text-3xl font-medium tracking-tight hidden md:block">УНИБЦ РУДН</span>
           </div>
@@ -67,7 +67,7 @@ function RudnCase() {
               <div className="flex items-start -space-x-8 md:-space-x-12">
                 {["Дмитрий", "Анастасия", "Илья", "Карина"].map((name, idx) => (
                   <div key={name} className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white" style={{ zIndex: 10 - idx }}>
-                    <img src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                    <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
                   </div>
                 ))}
                 <div className="relative h-24 w-24 md:h-[156px] md:w-[156px] flex items-center justify-center rounded-full border-[8px] border-white bg-neutral-100 ring-1 ring-black/5 text-black/40 font-medium md:text-4xl" style={{ zIndex: 5 }}>
@@ -249,7 +249,7 @@ function RudnCase() {
                     </p>
                     <ScrollReveal direction="up">
                       <div className="mt-20 overflow-hidden shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.01] duration-700 w-full rounded-[20px]">
-                         <img src="/assets/cases/rudn/analytics.png" alt="Проектирование" className="w-full object-cover" />
+                         <img loading="lazy" decoding="async" src="/assets/cases/rudn/analytics.png" alt="Проектирование" className="w-full object-cover" />
                       </div>
                     </ScrollReveal>
 
@@ -286,16 +286,16 @@ function RudnCase() {
                   </div>
                   <div className="md:col-span-8 flex flex-col gap-20">
                     <ScrollReveal direction="up">
-                      <img src={rudnDesign1.url} alt="Дизайн-система 1" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
+                      <img loading="lazy" decoding="async" src={rudnDesign1.url} alt="Дизайн-система 1" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
                     </ScrollReveal>
                     <ScrollReveal direction="up">
-                      <img src={rudnDesign2.url} alt="Дизайн-система 2" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
+                      <img loading="lazy" decoding="async" src={rudnDesign2.url} alt="Дизайн-система 2" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
                     </ScrollReveal>
                     <ScrollReveal direction="up">
-                      <img src={rudnDesign3.url} alt="Дизайн-система 3" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
+                      <img loading="lazy" decoding="async" src={rudnDesign3.url} alt="Дизайн-система 3" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
                     </ScrollReveal>
                     <ScrollReveal direction="up">
-                      <img src={rudnDesign4.url} alt="Дизайн-система 4" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
+                      <img loading="lazy" decoding="async" src={rudnDesign4.url} alt="Дизайн-система 4" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
                     </ScrollReveal>
                 </div>
               </div>
@@ -315,7 +315,7 @@ function RudnCase() {
             <div className="w-full md:w-[70%] ml-auto space-y-24">
               <ScrollReveal direction="up">
                 <div className="w-full shadow-[0_40px_100px_rgba(0,0,0,0.6)] rounded-[20px] overflow-hidden">
-                   <img src="/assets/cases/rudn/cabinet.png" alt="Личный кабинет" className="w-full" />
+                   <img loading="lazy" decoding="async" src="/assets/cases/rudn/cabinet.png" alt="Личный кабинет" className="w-full" />
                 </div>
               </ScrollReveal>
 
@@ -390,12 +390,12 @@ function RudnCase() {
                   <div className="md:col-span-8 flex flex-col gap-12 relative z-0">
                      <ScrollReveal direction="up" delay={0.2}>
                         <div className="overflow-hidden shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 w-full rounded-[20px]">
-                           <img src="/assets/cases/rudn/admin1.png" alt="Admin Dashboard" className="w-full object-cover" />
+                           <img loading="lazy" decoding="async" src="/assets/cases/rudn/admin1.png" alt="Admin Dashboard" className="w-full object-cover" />
                         </div>
                      </ScrollReveal>
                      <ScrollReveal direction="up" delay={0.3}>
                         <div className="overflow-hidden shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 w-full rounded-[20px]">
-                           <img src="/assets/cases/rudn/admin2.png" alt="Content Editor" className="w-full object-cover" />
+                           <img loading="lazy" decoding="async" src="/assets/cases/rudn/admin2.png" alt="Content Editor" className="w-full object-cover" />
                         </div>
                      </ScrollReveal>
                   </div>
@@ -492,7 +492,7 @@ function RudnCase() {
                       </p>
                       <div className="mt-16 flex items-center gap-8">
                          <div className="h-32 w-32 md:h-40 md:w-40 overflow-hidden rounded-full border-4 border-white shadow-xl flex items-center justify-center bg-neutral-200">
-                            <img src={byName("Анастасия").photo} alt="Анастасия Дикович" className="h-full w-full object-cover" style={{ objectPosition: "50% 20%" }} />
+                            <img loading="lazy" decoding="async" src={byName("Анастасия").photo} alt="Анастасия Дикович" className="h-full w-full object-cover" style={{ objectPosition: "50% 20%" }} />
                          </div>
                          <div>
                             <div className="text-3xl font-medium">Анастасия Дикович</div>
@@ -513,16 +513,16 @@ function RudnCase() {
                <ScrollReveal direction="up">
                   <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-12 items-center justify-items-center">
                      <div className="w-full translate-y-12 md:translate-y-20">
-                        <img src={mobile1Asset.url} alt="Mobile View 1" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px]" />
+                        <img loading="lazy" decoding="async" src={mobile1Asset.url} alt="Mobile View 1" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px]" />
                      </div>
                      <div className="w-full -translate-y-12 md:-translate-y-20">
-                        <img src={mobile2Asset.url} alt="Mobile View 2" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px]" />
+                        <img loading="lazy" decoding="async" src={mobile2Asset.url} alt="Mobile View 2" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px]" />
                      </div>
                      <div className="w-full translate-y-12 md:translate-y-20">
-                        <img src={mobile3Asset.url} alt="Mobile View 3" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px]" />
+                        <img loading="lazy" decoding="async" src={mobile3Asset.url} alt="Mobile View 3" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px]" />
                      </div>
                      <div className="w-full -translate-y-12 md:-translate-y-20">
-                        <img src={mobile4Asset.url} alt="Mobile View 4" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px]" />
+                        <img loading="lazy" decoding="async" src={mobile4Asset.url} alt="Mobile View 4" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px]" />
                      </div>
                   </div>
                </ScrollReveal>
@@ -536,19 +536,19 @@ function RudnCase() {
             <div className="flex flex-col gap-[100px] items-start">
               <ScrollReveal direction="up" className="w-full">
                 <div className="w-full md:w-[70%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] relative z-10 transition-transform hover:scale-[1.02] duration-700 rounded-[20px] overflow-hidden">
-                  <img src={rudnExtra1.url} alt="Extra Site View 1" className="w-full h-auto" />
+                  <img loading="lazy" decoding="async" src={rudnExtra1.url} alt="Extra Site View 1" className="w-full h-auto" />
                 </div>
               </ScrollReveal>
               
               <ScrollReveal direction="up" delay={0.1} className="w-full flex justify-end">
                 <div className="w-full md:w-[70%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] relative z-20 transition-transform hover:scale-[1.02] duration-700 rounded-[20px] overflow-hidden">
-                  <img src={rudnExtra2.url} alt="Extra Site View 2" className="w-full h-auto" />
+                  <img loading="lazy" decoding="async" src={rudnExtra2.url} alt="Extra Site View 2" className="w-full h-auto" />
                 </div>
               </ScrollReveal>
               
               <ScrollReveal direction="up" delay={0.2} className="w-full">
                 <div className="w-full md:w-[70%] md:ml-[10%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] relative z-30 transition-transform hover:scale-[1.02] duration-700 rounded-[20px] overflow-hidden">
-                  <img src={rudnExtra3.url} alt="Extra Site View 3" className="w-full h-auto" />
+                  <img loading="lazy" decoding="async" src={rudnExtra3.url} alt="Extra Site View 3" className="w-full h-auto" />
                 </div>
               </ScrollReveal>
             </div>

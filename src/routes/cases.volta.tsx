@@ -110,7 +110,7 @@ function VoltaCase() {
                   className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white"
                   style={{ zIndex: 10 - idx }}
                 >
-                  <img src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                  <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
                 </div>
               ))}
             </div>
@@ -251,7 +251,7 @@ function VoltaCase() {
             прототипы, вносили изменения, опирались на&nbsp;аналитику и&nbsp;user experience. В&nbsp;итоге пришли
             к&nbsp;единому видению всех страниц.
           </p>
-          <img src={shot4.url} alt="Мобильные прототипы сайта Volta" className="w-full" />
+          <img loading="lazy" decoding="async" src={shot4.url} alt="Мобильные прототипы сайта Volta" className="w-full" />
           <ClientQuote
             name="Анатолий Балашов"
             role="Заказчик"
@@ -269,7 +269,7 @@ function VoltaCase() {
             name="Ольга"
             text="Основа концепции — свет, лёгкость и красочные фото. Предполагается использовать сдержанную цветовую палитру, нестандартное расположение тематических блоков, стильные декоративные элементы — графику, навигацию, контрастные шрифтовые сочетания"
           />
-          <img src={shot10.url} alt="Стайлборд и дизайн-концепция сайта Volta" className="w-full" />
+          <img loading="lazy" decoding="async" src={shot10.url} alt="Стайлборд и дизайн-концепция сайта Volta" className="w-full" />
           <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
             <p>
               <strong className="font-medium">Mobile first.</strong> Так как работали по&nbsp;mobile first, вначале
@@ -283,32 +283,32 @@ function VoltaCase() {
               в&nbsp;рамках одной карточки.
             </p>
           </div>
-          <img src={shot7.url} alt="Мобильные макеты сайта Volta" className="w-full" />
+          <img loading="lazy" decoding="async" src={shot7.url} alt="Мобильные макеты сайта Volta" className="w-full" />
           <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
             Собираем последний фидбэк, выбираем итоговый вариант и&nbsp;доделываем мелочи. Транслируем идею
             на&nbsp;фирменный стиль, собираем всё в&nbsp;гайдлайн.
           </p>
-          <img src={shot8.url} alt="Каталог лодок в десктопной версии сайта Volta" className="w-full" />
+          <img loading="lazy" decoding="async" src={shot8.url} alt="Каталог лодок в десктопной версии сайта Volta" className="w-full" />
           <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
             Простые слайдеры мобильной версии превратились в&nbsp;слайдеры с&nbsp;двумя фото, описанием,
             переключением по&nbsp;табам и&nbsp;плавным переключением. Десктопная версия стала воздушной, просторной
             и&nbsp;лёгкой&nbsp;— старались передать морской вайб: свобода, лёгкость, приятный ветерок.
           </p>
-          <img src={shot9.url} alt="Слайдеры интерьеров в десктопной версии сайта Volta" className="w-full" />
+          <img loading="lazy" decoding="async" src={shot9.url} alt="Слайдеры интерьеров в десктопной версии сайта Volta" className="w-full" />
         </Stage>
 
         {/* STAGE 4 */}
         <Stage num="4" title={"Разработка\nминимальной версии"}>
           <NumberedList label="Frontend" items={FRONTEND} />
-          <img src={shot30.url} alt="Мобильные экраны сайта Volta" className="w-full" />
+          <img loading="lazy" decoding="async" src={shot30.url} alt="Мобильные экраны сайта Volta" className="w-full" />
           <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
             <strong className="font-medium">Backend.</strong> Сделали админ-систему на&nbsp;Metronic. Пришлось
             перевести все компоненты и&nbsp;всю систему на&nbsp;другие языки, чтобы все администраторы могли
             управлять сайтом. При начале интеграции с&nbsp;фронтом запутались в&nbsp;данных, пришлось корректировать
             этап фронтенда. Спустя 100500 правок получили красивую dev-версию.
           </p>
-          <img src={shot12.url} alt="Формы обратной связи и карточки лодок Volta" className="w-full" />
-          <img src={shot13.url} alt="Стек проекта Volta: PHP 7, PostgreSQL, Yii framework" className="w-full" />
+          <img loading="lazy" decoding="async" src={shot12.url} alt="Формы обратной связи и карточки лодок Volta" className="w-full" />
+          <img loading="lazy" decoding="async" src={shot13.url} alt="Стек проекта Volta: PHP 7, PostgreSQL, Yii framework" className="w-full" />
         </Stage>
 
         {/* STAGE 5 */}
@@ -336,13 +336,13 @@ function VoltaCase() {
               версиях. Перед релизом сайта вышло обновление iOS, с&nbsp;которым тоже пришлось поработать.
             </p>
           </div>
-          <img src={shot1.url} alt="Главная страница сайта Volta" className="w-full" />
-          <img src={shot2.url} alt="Каталог моделей Greenline на сайте Volta" className="w-full" />
+          <img loading="lazy" decoding="async" src={shot1.url} alt="Главная страница сайта Volta" className="w-full" />
+          <img loading="lazy" decoding="async" src={shot2.url} alt="Каталог моделей Greenline на сайте Volta" className="w-full" />
           <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
-            <img src={shot3.url} alt="Фотография яхты Volta с высоты" className="w-full" />
-            <img src={shot15.url} alt="Яхта Volta в открытом море" className="w-full" />
+            <img loading="lazy" decoding="async" src={shot3.url} alt="Фотография яхты Volta с высоты" className="w-full" />
+            <img loading="lazy" decoding="async" src={shot15.url} alt="Яхта Volta в открытом море" className="w-full" />
           </div>
-          <img src={shot14.url} alt="Страница «Why Volta» с ключевыми цифрами компании" className="w-full" />
+          <img loading="lazy" decoding="async" src={shot14.url} alt="Страница «Why Volta» с ключевыми цифрами компании" className="w-full" />
         </Stage>
 
         {/* MULTILANG */}
@@ -467,7 +467,7 @@ function Quote({ name, text }: { name: string; role?: string; text: string }) {
   return (
     <div className="flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
       <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-        <img src={byName(name).photo} alt={name} className="h-full w-full object-cover object-top scale-110" />
+        <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} className="h-full w-full object-cover object-top scale-110" />
       </div>
       <div className="flex flex-col gap-6">
         <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">«{text}»</p>

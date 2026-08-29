@@ -84,7 +84,7 @@ function AlfaCapitalCase() {
                   className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white"
                   style={{ zIndex: 10 - idx }}
                 >
-                  <img src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                  <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
                 </div>
               ))}
             </div>
@@ -241,13 +241,13 @@ function AlfaCapitalCase() {
                 <h3 className="mb-10 text-black/40 uppercase" style={{ fontSize: "14px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   Основные компоненты форм
                 </h3>
-                <img src={comp8.url} alt="Основные компоненты форм" className="w-full" />
+                <img loading="lazy" decoding="async" src={comp8.url} alt="Основные компоненты форм" className="w-full" />
               </ScrollReveal>
               <ScrollReveal direction="up">
                 <h3 className="mb-10 text-black/40 uppercase" style={{ fontSize: "14px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   Для мобильной версии
                 </h3>
-                <img src={comp9.url} alt="Компоненты форм для мобильной версии" className="w-full" />
+                <img loading="lazy" decoding="async" src={comp9.url} alt="Компоненты форм для мобильной версии" className="w-full" />
               </ScrollReveal>
             </div>
           </div>
@@ -267,7 +267,7 @@ function AlfaCapitalCase() {
 
             <ScrollReveal direction="up">
               <div className="mt-20 md:w-[60%]">
-                <img src={alfa1.url} alt="Формы авторизации Альфа-Капитал" className="w-full h-auto" />
+                <img loading="lazy" decoding="async" src={alfa1.url} alt="Формы авторизации Альфа-Капитал" className="w-full h-auto" />
               </div>
             </ScrollReveal>
 
@@ -275,7 +275,7 @@ function AlfaCapitalCase() {
             <ScrollReveal direction="up">
               <div className="mt-24 flex flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%] lg:w-[84%]">
                 <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                  <img src={byName("Анастасия").photo} alt="Анастасия" className="h-full w-full object-cover object-top scale-110" />
+                  <img loading="lazy" decoding="async" src={byName("Анастасия").photo} alt="Анастасия" className="h-full w-full object-cover object-top scale-110" />
                 </div>
                 <div className="flex flex-col gap-6">
                   <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">
@@ -299,10 +299,10 @@ function AlfaCapitalCase() {
 
             <ScrollReveal direction="up">
               <div className="mt-20 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
-                <img src={alfa3.url} alt="Личный кабинет — экраны" className="w-full" />
-                <img src={alfa2.url} alt="Мобильные формы" className="w-full" />
-                <img src={alfa4.url} alt="Формы регистрации" className="w-full" />
-                <img src={alfa7.url} alt="Интеграция с Госуслугами" className="w-full" />
+                <img loading="lazy" decoding="async" src={alfa3.url} alt="Личный кабинет — экраны" className="w-full" />
+                <img loading="lazy" decoding="async" src={alfa2.url} alt="Мобильные формы" className="w-full" />
+                <img loading="lazy" decoding="async" src={alfa4.url} alt="Формы регистрации" className="w-full" />
+                <img loading="lazy" decoding="async" src={alfa7.url} alt="Интеграция с Госуслугами" className="w-full" />
               </div>
             </ScrollReveal>
           </div>
@@ -341,8 +341,8 @@ function AlfaCapitalCase() {
           <div className="w-full md:w-[80%] mx-auto">
             <ScrollReveal direction="up">
               <div className="grid grid-cols-1 gap-12">
-                <img src={alfa5.url} alt="Итоговые экраны личного кабинета" className="w-full" />
-                <img src={alfa6.url} alt="Итоговые экраны форм" className="w-full" />
+                <img loading="lazy" decoding="async" src={alfa5.url} alt="Итоговые экраны личного кабинета" className="w-full" />
+                <img loading="lazy" decoding="async" src={alfa6.url} alt="Итоговые экраны форм" className="w-full" />
               </div>
             </ScrollReveal>
           </div>

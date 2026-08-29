@@ -172,7 +172,7 @@ function AxoftCase() {
                   className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white"
                   style={{ zIndex: 10 - idx }}
                 >
-                  <img src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                  <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
                 </div>
               ))}
             </div>
@@ -390,10 +390,10 @@ function AxoftCase() {
               </ScrollReveal>
               <ScrollReveal direction="up">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-                  <img src={protoMain.url} alt="Прототип главной страницы Axoft" className="w-full" />
-                  <img src={protoCases.url} alt="Прототип раздела кейсов с фильтрами" className="w-full" />
-                  <img src={protoMedia.url} alt="Прототип раздела СМИ о нас" className="w-full" />
-                  <img src={protoContacts.url} alt="Прототип страницы контактов" className="w-full" />
+                  <img loading="lazy" decoding="async" src={protoMain.url} alt="Прототип главной страницы Axoft" className="w-full" />
+                  <img loading="lazy" decoding="async" src={protoCases.url} alt="Прототип раздела кейсов с фильтрами" className="w-full" />
+                  <img loading="lazy" decoding="async" src={protoMedia.url} alt="Прототип раздела СМИ о нас" className="w-full" />
+                  <img loading="lazy" decoding="async" src={protoContacts.url} alt="Прототип страницы контактов" className="w-full" />
                 </div>
               </ScrollReveal>
               <ScrollReveal direction="up">
@@ -429,15 +429,15 @@ function AxoftCase() {
                 </p>
               </ScrollReveal>
               <ScrollReveal direction="up">
-                <img src={homeOld.url} alt="Главная страница Axoft — первая версия дизайна" className="w-full" />
+                <img loading="lazy" decoding="async" src={homeOld.url} alt="Главная страница Axoft — первая версия дизайна" className="w-full" />
               </ScrollReveal>
               <ScrollReveal direction="up">
-                <img src={home.url} alt="Главная страница Axoft — итоговый дизайн" className="w-full" />
+                <img loading="lazy" decoding="async" src={home.url} alt="Главная страница Axoft — итоговый дизайн" className="w-full" />
               </ScrollReveal>
               <ScrollReveal direction="up">
                 <div className="grid grid-cols-1 gap-12 md:grid-cols-[1fr_2fr] items-start">
-                  <img src={mobile.url} alt="Адаптивная версия сайта Axoft" className="w-full" />
-                  <img src={vendor.url} alt="Страница вендора SolarWinds на сайте Axoft" className="w-full" />
+                  <img loading="lazy" decoding="async" src={mobile.url} alt="Адаптивная версия сайта Axoft" className="w-full" />
+                  <img loading="lazy" decoding="async" src={vendor.url} alt="Страница вендора SolarWinds на сайте Axoft" className="w-full" />
                 </div>
               </ScrollReveal>
               <ScrollReveal direction="up">
@@ -482,10 +482,10 @@ function AxoftCase() {
                 </div>
               </ScrollReveal>
               <ScrollReveal direction="up">
-                <img src={press.url} alt="Пресс-центр Axoft: пресс-релизы и маркетинговые материалы" className="w-full" />
+                <img loading="lazy" decoding="async" src={press.url} alt="Пресс-центр Axoft: пресс-релизы и маркетинговые материалы" className="w-full" />
               </ScrollReveal>
               <ScrollReveal direction="up">
-                <img src={about.url} alt="Страница о компании Axoft: команда, география и корпоративная жизнь" className="w-full" />
+                <img loading="lazy" decoding="async" src={about.url} alt="Страница о компании Axoft: команда, география и корпоративная жизнь" className="w-full" />
               </ScrollReveal>
             </div>
           </div>
@@ -663,7 +663,7 @@ function Quote({ name, text }: { name: string; role?: string; text: string }) {
   return (
     <div className="flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-white p-12 rounded-[40px] border border-black/5">
       <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-        <img src={byName(name).photo} alt={name} className="h-full w-full object-cover object-top scale-110" />
+        <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} className="h-full w-full object-cover object-top scale-110" />
       </div>
       <div className="flex flex-col gap-6">
         <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">«{text}»</p>
