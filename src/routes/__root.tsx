@@ -90,13 +90,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:image", content: "https://tdsgn.ru/media/site/og-cover.png" },
       { name: "twitter:image", content: "https://tdsgn.ru/media/site/og-cover.png" },
     ],
-    links: [
-      {
-        rel: "stylesheet",
-        href: appCss,
-      },
-      { rel: "icon", href: "/favicon.png", type: "image/png" },
-    ],
+    links: [{ rel: "icon", href: "/favicon.png", type: "image/png" }],
     scripts: [
       {
         type: "application/ld+json",
