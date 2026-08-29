@@ -193,6 +193,7 @@ const CASE_ROUTES: Record<string, string> = {
   dalreftrans: "/cases/dalreftrans",
   alfacapital: "/cases/alfacapital",
   yandex: "/cases/yandex",
+  inpro: "/cases/inpro",
   vtb: "/cases/vtb",
   vodabro: "/cases/vodabro",
   urban: "/cases/urban",
