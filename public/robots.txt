@@ -17,4 +17,5 @@ User-agent: *
 Allow: /
 Disallow: /preloader
 
-Sitemap: /sitemap.xml
+Host: tdsgn.ru
+Sitemap: https://tdsgn.ru/sitemap.xml

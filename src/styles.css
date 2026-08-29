@@ -9,23 +9,23 @@
   font-weight: 300;
   font-style: normal;
   font-display: swap;
-  src: url("/__l5e/assets-v1/5937441b-75ba-4c07-a105-7ea7fbfa6227/AktivGroteskCorp-Light.woff2") format("woff2"),
-       url("/__l5e/assets-v1/9131877d-5c21-42b9-9949-880bde49053c/AktivGroteskCorp-Light.woff") format("woff");
+  src: url("/media/5937441b-75ba-4c07-a105-7ea7fbfa6227/AktivGroteskCorp-Light.woff2") format("woff2"),
+       url("/media/9131877d-5c21-42b9-9949-880bde49053c/AktivGroteskCorp-Light.woff") format("woff");
 }
 @font-face {
   font-family: "Aktiv Grotesk";
   font-weight: 400;
   font-style: normal;
   font-display: swap;
-  src: url("/__l5e/assets-v1/0a946166-7348-4b7a-9f91-434a50abda55/AktivGroteskCorp-Regular.woff2") format("woff2"),
-       url("/__l5e/assets-v1/e7c72058-d3d1-460b-ae66-b9da167b3ec8/AktivGroteskCorp-Regular.woff") format("woff");
+  src: url("/media/0a946166-7348-4b7a-9f91-434a50abda55/AktivGroteskCorp-Regular.woff2") format("woff2"),
+       url("/media/e7c72058-d3d1-460b-ae66-b9da167b3ec8/AktivGroteskCorp-Regular.woff") format("woff");
 }
 @font-face {
   font-family: "Aktiv Grotesk VF";
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
-  src: url("/__l5e/assets-v1/b41b8507-569b-490f-892f-56777e388c6e/AktivGroteskVF_Wght.woff2") format("woff2-variations");
+  src: url("/media/b41b8507-569b-490f-892f-56777e388c6e/AktivGroteskVF_Wght.woff2") format("woff2-variations");
 }
 @font-face {
   font-family: "TT Firs Neue";
@@ -46,8 +46,8 @@
   font-weight: 700;
   font-style: normal;
   font-display: swap;
-  src: url("/__l5e/assets-v1/139abb1f-0ba0-4c83-a665-029deb2efba5/Panton-Bold.woff2") format("woff2"),
-       url("/__l5e/assets-v1/b89f472c-785b-48f8-8ef4-6d5bf46b4748/Panton-Bold.woff") format("woff");
+  src: url("/media/139abb1f-0ba0-4c83-a665-029deb2efba5/Panton-Bold.woff2") format("woff2"),
+       url("/media/b89f472c-785b-48f8-8ef4-6d5bf46b4748/Panton-Bold.woff") format("woff");
 }
 
 @theme inline {

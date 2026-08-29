@@ -5,11 +5,9 @@ import {
   createRootRouteWithContext,
   useRouter,
   HeadContent,
-  Scripts,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import { useEffect } from "react";
 
-import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { PageTransition } from "../components/PageTransition";
 import { SitePreloader } from "../components/SitePreloader";
@@ -89,16 +87,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:title", content: "Студия Т — создание сайтов, сервисов и мобильных приложений, реклама и соцсети" },
       { property: "og:description", content: "Digital-агентство Студия Т: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
       { name: "twitter:description", content: "Digital-агентство Студия Т: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d4716464-f695-472f-af72-dfacba8d4149/id-preview-1b82b53b--8959cf1c-fc4d-4d60-83fd-8f3e5905a8b6.lovable.app-1783760252518.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d4716464-f695-472f-af72-dfacba8d4149/id-preview-1b82b53b--8959cf1c-fc4d-4d60-83fd-8f3e5905a8b6.lovable.app-1783760252518.png" },
+      { property: "og:image", content: "https://tdsgn.ru/media/site/og-cover.png" },
+      { name: "twitter:image", content: "https://tdsgn.ru/media/site/og-cover.png" },
     ],
-    links: [
-      {
-        rel: "stylesheet",
-        href: appCss,
-      },
-      { rel: "icon", href: "/favicon.png", type: "image/png" },
-    ],
+    links: [{ rel: "icon", href: "/favicon.png", type: "image/png" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -127,53 +119,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
     ],
   }),
-  shellComponent: RootShell,
   component: RootComponent,
   notFoundComponent: NotFoundComponent,
   errorComponent: ErrorComponent,
 });
-
-function RootShell({ children }: { children: ReactNode }) {
-  return (
-    <html lang="ru">
-      <head>
-        <HeadContent />
-        <style
-          dangerouslySetInnerHTML={{
-            __html: `#__preloader_shell{position:fixed;inset:0;background:#fff;z-index:2147483647;pointer-events:auto}`,
-          }}
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `try{if(sessionStorage.getItem('tm_preloader_shown_v1')){document.documentElement.setAttribute('data-preloaded','1');}}catch(e){}`,
-          }}
-        />
-        <style
-          dangerouslySetInnerHTML={{
-            __html: `html[data-preloaded="1"] #__preloader_shell{display:none!important}`,
-          }}
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `try{var r=localStorage.getItem('lv-stories-viewed')||sessionStorage.getItem('lv-stories-viewed')||'{}';var v=JSON.parse(r);var c='';for(var k in v){for(var i=0;i<v[k];i++){c+='circle[data-story="'+k+'"][data-seg="'+i+'"]{stroke:#E0E0E0!important}';}}if(c){var s=document.createElement('style');s.id='__stories_viewed';s.textContent=c;document.head.appendChild(s);}}catch(e){}`,
-          }}
-        />
-
-      </head>
-      <body>
-        <div id="__preloader_shell" aria-hidden="true" />
-        {children}
-        <Scripts />
-      </body>
-    </html>
-  );
-}
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
   return (
     <QueryClientProvider client={queryClient}>
+      <HeadContent />
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <div id="page-root">
         <Outlet />
@@ -181,8 +137,6 @@ function RootComponent() {
       <PageTransition />
       <SitePreloader />
       <ScrollAnimations />
-
-
     </QueryClientProvider>
   );
 }

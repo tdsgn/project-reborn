@@ -526,12 +526,12 @@ function AwardsPage() {
 
           {(() => {
             const photos = [
-              { src: "https://tdsgn.ru/images/about/about_21.jpg", span: "md:col-span-8", ratio: "16 / 9", offset: "", caption: "Main Ceremony Stage" },
-              { src: "https://tdsgn.ru/images/about/about_2.jpg", span: "md:col-span-4", ratio: "3 / 4", offset: "md:pt-32", caption: "Trophy Detail" },
-              { src: "https://tdsgn.ru/images/about/about_20.jpg", span: "md:col-span-4", ratio: "1 / 1", offset: "md:-mt-12", caption: "Team Portrait" },
-              { src: "https://tdsgn.ru/images/about/about_22.jpg", span: "md:col-span-8", ratio: "4 / 3", offset: "", caption: "Award Presentation" },
-              { src: "https://tdsgn.ru/images/about/about_4.jpg", span: "md:col-span-6", ratio: "3 / 2", offset: "", caption: "Backstage" },
-              { src: "https://tdsgn.ru/images/about/about_1.jpg", span: "md:col-span-6", ratio: "3 / 2", offset: "md:mt-20", caption: "Audience" },
+              { src: "/media/site/about_21.jpg", span: "md:col-span-8", ratio: "16 / 9", offset: "", caption: "Main Ceremony Stage" },
+              { src: "/media/site/about_2.jpg", span: "md:col-span-4", ratio: "3 / 4", offset: "md:pt-32", caption: "Trophy Detail" },
+              { src: "/media/site/about_20.jpg", span: "md:col-span-4", ratio: "1 / 1", offset: "md:-mt-12", caption: "Team Portrait" },
+              { src: "/media/site/about_22.jpg", span: "md:col-span-8", ratio: "4 / 3", offset: "", caption: "Award Presentation" },
+              { src: "/media/site/about_4.jpg", span: "md:col-span-6", ratio: "3 / 2", offset: "", caption: "Backstage" },
+              { src: "/media/site/about_1.jpg", span: "md:col-span-6", ratio: "3 / 2", offset: "md:mt-20", caption: "Audience" },
             ];
             return (
               <div className="mt-16 grid grid-cols-1 gap-y-16 gap-x-6 px-6 pb-20 md:mt-24 md:grid-cols-12 md:gap-y-20 md:gap-x-12 md:px-10 md:pb-28">

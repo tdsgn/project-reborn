@@ -18,7 +18,7 @@ import asapWebm from "@/assets/products/asap-cover.webm.asset.json";
 
 
 const AVATAR_URL =
-  "https://cdn.prod.website-files.com/63197e85e0dfff428e7d62cb/6346c1790e36c70c5bdfd66a_slide6.jpg";
+  "/media/site/slide6.jpg";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -122,17 +122,17 @@ const TEAM_ALL = TEAM;
 
 // Life — separate section with photos of the office / team life
 const LIFE_PHOTOS = [
-  "https://tdsgn.ru/images/about/about_1.jpg",
-  "https://tdsgn.ru/images/about/about_2.jpg",
-  "https://tdsgn.ru/images/about/about_3.jpg",
-  "https://tdsgn.ru/images/about/about_4.jpg",
-  "https://tdsgn.ru/images/about/about_5.jpg",
-  "https://tdsgn.ru/images/about/about_6.jpg",
-  "https://tdsgn.ru/images/about/about_8.jpg",
-  "https://tdsgn.ru/images/about/about_9.jpg",
-  "https://tdsgn.ru/images/about/about_10.jpg",
+  "/media/site/about_1.jpg",
+  "/media/site/about_2.jpg",
+  "/media/site/about_3.jpg",
+  "/media/site/about_4.jpg",
+  "/media/site/about_5.jpg",
+  "/media/site/about_6.jpg",
+  "/media/site/about_8.jpg",
+  "/media/site/about_9.jpg",
+  "/media/site/about_10.jpg",
   
-  "https://tdsgn.ru/images/about/about_12.jpg",
+  "/media/site/about_12.jpg",
 ];
 
 // ————————————————————————————————————————————————————————————

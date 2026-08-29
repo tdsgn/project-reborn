@@ -131,7 +131,7 @@ export function FounderStory() {
           </button>
           <video
             className="aspect-[9/16] h-[85vh] w-auto rounded-2xl bg-neutral-900 object-cover shadow-2xl"
-            src="https://tdsgn.ru/video/odnoy.mp4"
+            src="/media/698685c8-1f62-4457-90b2-80be64faff65/odnoy.mp4"
             autoPlay
             controls
             playsInline
