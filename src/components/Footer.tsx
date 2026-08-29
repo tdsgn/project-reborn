@@ -94,7 +94,7 @@ export function Footer() {
               <button
                 type="button"
                 onClick={copy}
-                className="mt-4 inline-flex items-center gap-2 text-black/50 transition-colors hover:text-[#0a0a0a]"
+                className="mt-4 hidden items-center gap-2 text-black/50 transition-colors hover:text-[#0a0a0a] md:inline-flex"
                 style={{
                   fontSize: "12px",
                   fontWeight: 500,

@@ -327,7 +327,7 @@ export function Services() {
             </div>
 
             {/* Body */}
-            <div className="svc-fadeable px-8 pb-16 md:px-12 md:pb-24">
+            <div className="svc-fadeable lv-svc-body px-8 pb-16 md:px-12 md:pb-24">
               <div className="md:grid md:grid-cols-[80px_minmax(0,1.05fr)_minmax(0,1.35fr)] md:gap-12">
                 <div className="hidden md:block" />
                 <div className="hidden md:block" />
