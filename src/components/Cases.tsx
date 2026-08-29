@@ -40,7 +40,7 @@ function AwardCoins({ awards }: { awards: AwardMark[] }) {
   return (
     <div
       ref={ref}
-      className="absolute right-5 top-5 flex items-center justify-end"
+      className="lv-award-coins absolute right-5 top-5 flex items-center justify-end"
     >
       {awards.map((a, i) => {
         const Icon = a.icon;
