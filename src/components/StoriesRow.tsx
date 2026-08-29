@@ -626,7 +626,7 @@ export function StoriesRow() {
               </span>
 
               <span
-                className="lv-story-cap max-w-[96px] truncate text-center text-foreground"
+                className="lv-story-cap max-w-[132px] truncate text-center text-foreground"
                 style={{ fontSize: "15px", fontWeight: 400, letterSpacing: "-0.025em" }}
               >
                 {s.title}
@@ -747,7 +747,7 @@ export function StoriesRow() {
                                     }
                                   }
                                 }}
-                                preload="auto"
+                                preload={isCurrent && active ? "auto" : "none"}
                                 playsInline
                                 onLoadedMetadata={(e) => {
                                   // Принудительно триггерим обновление эффекта автопрокрутки 
@@ -762,7 +762,10 @@ export function StoriesRow() {
                                 {slide.video.webm && <source src={slide.video.webm} type="video/webm" />}
                               </video>
                             ) : (
-                              <img loading="lazy" decoding="async"
+                              <img
+                                loading={isCurrent && active ? "eager" : "lazy"}
+                                fetchPriority={isCurrent && active ? "high" : "low"}
+                                decoding="async"
                                 src={slide.img ?? g.img}
                                 alt={g.title}
                                 className={`absolute inset-0 h-full w-full object-cover ${
