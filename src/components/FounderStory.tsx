@@ -21,7 +21,9 @@ export function FounderStory() {
       const reel = document.querySelector<HTMLElement>("[data-showreel]");
       if (!reel) return;
       const rect = reel.getBoundingClientRect();
-      setVisible(rect.top > window.innerHeight * 0.5);
+      // На мобильных прячем карточку, как только шоурил показался снизу.
+      const isMobile = window.innerWidth < 768;
+      setVisible(rect.top > window.innerHeight * (isMobile ? 0.97 : 0.5));
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
