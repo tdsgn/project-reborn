@@ -290,7 +290,7 @@ export function Services() {
               style={{ height: "var(--svc-row-h)" }}
             >
               <span
-                className="text-black/35"
+                className="hidden text-black/35 md:block"
                 style={{
                   fontSize: "clamp(21px, 1.5vw, 27px)",
                   fontWeight: 400,
@@ -302,7 +302,7 @@ export function Services() {
               </span>
 
               <h3
-                className="min-w-0"
+                className="lv-svc-title min-w-0"
                 style={{
                   fontWeight: 500,
                   fontSize: "clamp(31px, 2.4vw, 45px)",
