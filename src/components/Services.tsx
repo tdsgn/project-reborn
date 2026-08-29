@@ -263,7 +263,7 @@ export function Services() {
 
       `}</style>
 
-      <div className="px-8 pb-10 pt-[100px] md:px-12 md:pb-14 md:pt-[140px]">
+      <div className="px-8 pb-5 pt-[50px] md:px-12 md:pb-14 md:pt-[140px]">
         <h2
           className="block text-[#0a0a0a]"
           style={{
