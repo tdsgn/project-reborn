@@ -570,11 +570,11 @@ export function Header() {
               Почта
             </p>
             <a
-              href="mailto:hello@tdsgn.ru"
+              href="mailto:mail@tdsgn.ru"
               className="mt-1 block text-foreground"
               style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "-0.01em" }}
             >
-              hello@tdsgn.ru
+              mail@tdsgn.ru
             </a>
           </div>
 

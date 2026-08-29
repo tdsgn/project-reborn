@@ -14,7 +14,6 @@ const articles = POSTS.slice(0, 4).map((p) => ({
   avatar: p.author.avatar,
   cover: p.image,
   title: p.title,
-  date: p.date,
   tag: p.tags[0] ?? "",
   href: p.slug ? `/blog/${p.slug}` : p.href,
   internal: Boolean(p.slug),
