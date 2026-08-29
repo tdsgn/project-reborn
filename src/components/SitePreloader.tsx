@@ -78,6 +78,9 @@ export function SitePreloader() {
     } else {
       window.addEventListener("load", markLoaded, { once: true });
     }
+    // Safety net: медленная сеть или «зависшее» видео не должны держать
+    // прелоадер вечно — максимум 6 секунд.
+    const loadFailsafe = setTimeout(markLoaded, 6000);
 
     let cancelled = false;
     let raf = 0;
