@@ -45,9 +45,6 @@ export const Route = createFileRoute("/sitemap.xml")({
           (p) => p.slug && ARTICLE_CONTENT[p.slug],
         ).map((p) => `/blog/${p.slug}`);
         const paths = [...STATIC_PATHS, ...CASE_PATHS, ...blogPaths];
-        const body = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemap.org/schemas/sitemap/0.9".replace}`;
-        void body;
         const xml =
           `<?xml version="1.0" encoding="UTF-8"?>\n` +
           `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
