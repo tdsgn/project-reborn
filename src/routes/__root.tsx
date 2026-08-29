@@ -99,6 +99,33 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { rel: "icon", href: "/favicon.png", type: "image/png" },
     ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          name: "Студия Т",
+          alternateName: ["Studio T", "tdsgn"],
+          description:
+            "Digital-агентство полного цикла: сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети и видеопродакшн.",
+          email: "mail@tdsgn.ru",
+          sameAs: [
+            "https://t.me/tdsgn",
+            "https://www.instagram.com/tdsgn/",
+            "https://www.facebook.com/tdsgnstudio/",
+          ],
+          contactPoint: [
+            {
+              "@type": "ContactPoint",
+              contactType: "sales",
+              email: "mail@tdsgn.ru",
+              availableLanguage: ["Russian", "English"],
+            },
+          ],
+        }),
+      },
+    ],
   }),
   shellComponent: RootShell,
   component: RootComponent,
