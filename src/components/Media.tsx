@@ -376,7 +376,7 @@ export function Media() {
 
                 <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/55 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
                   <span
-                    className="grid h-32 w-32 place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[180px] md:w-[180px]"
+                    className="lv-cta-circle grid h-32 w-32 place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[180px] md:w-[180px]"
                     style={{
                       fontWeight: 400,
                       fontSize: "clamp(14px, 1.12vw, 18px)",
