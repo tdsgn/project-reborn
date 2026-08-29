@@ -392,17 +392,17 @@ export function Media() {
               </div>
 
               <div className="mt-6 flex w-full items-start gap-4">
-                <h4
-                  className="flex-1 text-[#0a0a0a]"
-                  style={{
-                    fontSize: "clamp(21px, 1.5vw, 27px)",
-                    fontWeight: 500,
-                    lineHeight: 1.2,
-                    letterSpacing: "-0.02em",
-                  }}
-                >
-                  {a.title}
-                </h4>
+              <h4
+                className="lv-media-title flex-1 text-[#0a0a0a]"
+                style={{
+                  fontSize: "clamp(21px, 1.5vw, 27px)",
+                  fontWeight: 500,
+                  lineHeight: 1.2,
+                  letterSpacing: "-0.02em",
+                }}
+              >
+                {a.title}
+              </h4>
                 <ArrowUpRight
                   className="mt-1 h-6 w-6 shrink-0 text-black/50 transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-black md:h-7 md:w-7"
                   strokeWidth={1.5}

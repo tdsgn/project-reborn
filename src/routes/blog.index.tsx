@@ -454,7 +454,7 @@ function PostsFeed() {
 
               <div className="mt-6 flex w-full items-start justify-between gap-4">
                 <h3
-                  className="text-[#0a0a0a] transition-opacity duration-500 2xl:w-[80%]"
+                  className="lv-media-title text-[#0a0a0a] transition-opacity duration-500 2xl:w-[80%]"
                   style={{
                     fontWeight: 500,
                     fontSize: "clamp(31px, 2.4vw, 45px)",
@@ -512,14 +512,14 @@ function PostsFeed() {
         return (
           <>
             <ul
-              className="grid grid-cols-1 gap-x-10 gap-y-36 md:grid-cols-2 md:gap-x-16 md:gap-y-52"
+              className="grid grid-cols-1 gap-x-10 gap-y-16 md:grid-cols-2 md:gap-x-16 md:gap-y-52"
               data-reveal-stagger="0.08"
             >
               {withCover.map((p, i) => renderCard(p, i))}
             </ul>
             {noCover.length > 0 && (
               <ul
-                className="mt-36 grid grid-cols-1 gap-x-10 gap-y-24 md:mt-52 md:grid-cols-3 md:gap-x-12 md:gap-y-32"
+                className="mt-16 grid grid-cols-1 gap-x-10 gap-y-12 md:mt-52 md:grid-cols-3 md:gap-x-12 md:gap-y-32"
                 data-reveal-stagger="0.08"
               >
                 {noCover.map((p, i) => renderCard(p, withCover.length + i))}
