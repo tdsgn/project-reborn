@@ -42,7 +42,7 @@ function AwardChip({
     <div className="lv-award-chip flex flex-col gap-6 p-8 md:p-10">
       <div className="flex items-center gap-5">
         <div
-          className="relative shrink-0"
+          className="lv-award-coinstack relative shrink-0"
           style={{ height: `${ringSize}px`, width: `${stackWidth}px` }}
         >
           {rings.map((_, idx) => {
@@ -200,7 +200,7 @@ export function Numbers() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 min-[480px]:grid-cols-2 sm:grid-cols-3 lg:grid-cols-4" data-reveal-stagger="0.1" data-reveal-wrap="4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4" data-reveal-stagger="0.1" data-reveal-wrap="4">
             {awards.map((a) => (
               <div key={a.label}>
                 <AwardChip {...a} />
