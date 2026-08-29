@@ -138,7 +138,7 @@ export function Numbers() {
             {stats.map((s, i) => (
               <li
                 key={i}
-                className={`relative flex min-h-[320px] items-start justify-between gap-6 px-8 pb-20 pt-20 md:min-h-[380px] md:px-14 md:pb-24 md:pt-24 ${
+                className={`lv-stat-row relative flex min-h-[320px] items-start justify-between gap-6 px-8 pb-20 pt-20 md:min-h-[380px] md:px-14 md:pb-24 md:pt-24 ${
                   i > 0 ? "border-t border-foreground/15" : ""
                 }`}
                 data-reveal-stagger="0.1"
