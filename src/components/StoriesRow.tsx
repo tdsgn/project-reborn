@@ -71,7 +71,7 @@ const STORIES: StoryGroup[] = [
       { img: rudn1.url },
       {
         img: rudn2.url,
-        link: { href: "/cases", label: "Смотреть кейс целиком" },
+        link: { href: "/cases/rudn", label: "Смотреть кейс целиком" },
       },
     ],
   },
@@ -120,7 +120,7 @@ const STORIES: StoryGroup[] = [
       { img: s7img3.url },
       {
         img: s7img4.url,
-        link: { href: "/cases", label: "Смотреть кейс целиком" },
+        link: { href: "/cases/s7", label: "Смотреть кейс целиком" },
       },
     ],
   },
@@ -131,7 +131,7 @@ const STORIES: StoryGroup[] = [
     slides: [
       {
         img: alfa1.url,
-        link: { href: "/cases", label: "Смотреть кейс целиком" },
+        link: { href: "/cases/alfacapital", label: "Смотреть кейс целиком" },
       },
     ],
   },
@@ -156,7 +156,7 @@ const STORIES: StoryGroup[] = [
       { img: vtb2.url },
       {
         img: vtb3.url,
-        link: { href: "/cases", label: "Смотреть кейс целиком" },
+        link: { href: "/cases/vtb", label: "Смотреть кейс целиком" },
       },
     ],
   },
