@@ -1,6 +1,7 @@
 import { CLIENT_LOGOS_SHORT } from "@/data/clientLogos";
 import { useEffect, useRef } from "react";
 import { Play, ArrowUpRight, ArrowLeft, ArrowRight } from "lucide-react";
+import { LazyVideo } from "@/components/LazyVideo";
 import podcastVideo from "@/assets/odnoy.mp4.asset.json";
 import { POSTS } from "@/data/blogPosts";
 import { Link } from "@tanstack/react-router";
@@ -248,13 +249,11 @@ export function Media() {
               rel="noreferrer"
               className="group relative block aspect-video w-full overflow-hidden rounded-[22px] bg-neutral-900 transition-shadow duration-500 hover:shadow-[0_0_40px_rgba(0,0,0,0.15)] md:rounded-[28px]"
             >
-              <video
+              <LazyVideo
                 className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
                 src={podcastVideo.url}
                 autoPlay
                 loop
-                muted
-                playsInline
               />
               <div className="absolute inset-0 bg-black/25 transition-colors duration-500 group-hover:bg-black/45" />
 
