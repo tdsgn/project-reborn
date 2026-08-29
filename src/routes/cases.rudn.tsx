@@ -395,7 +395,7 @@ function RudnCase() {
                      </ScrollReveal>
                      <ScrollReveal direction="up" delay={0.3}>
                         <div className="overflow-hidden shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 w-full rounded-[20px]">
-                           <img loading="lazy" decoding="async" src="/assets/cases/rudn/admin2.png" alt="Content Editor" className="w-full object-cover" />
+                           <img loading="lazy" decoding="async" src="/assets/cases/rudn/admin2.jpg" alt="Content Editor" className="w-full object-cover" />
                         </div>
                      </ScrollReveal>
                   </div>
