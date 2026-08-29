@@ -31,7 +31,9 @@ export const Route = createFileRoute("/cases/tishina")({
       { property: "og:title", content: "Тишина — платформа закрытого инвест-клуба" },
       { property: "og:description", content: "Кейс digital-студии ТМ: закрытая платформа для инвестиционного сообщества «Тишина»." },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/tishina" },
     ],
+    links: [{ rel: "canonical", href: "/cases/tishina" }],
   }),
   component: TishinaCase,
 });

@@ -33,7 +33,9 @@ export const Route = createFileRoute("/cases/s7")({
       { property: "og:title", content: "S7 Airlines Social Media" },
       { property: "og:description", content: "Кейс digital-студии ТМ: визуальная экосистема S7 Airlines." },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/s7" },
     ],
+    links: [{ rel: "canonical", href: "/cases/s7" }],
   }),
   component: S7Case,
 });

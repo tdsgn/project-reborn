@@ -35,7 +35,9 @@ export const Route = createFileRoute("/about")({
         content:
           "17 лет создаём цифровые продукты для крупного и среднего бизнеса. Смыслы, упаковка, человечность.",
       },
+      { property: "og:url", content: "/about" },
     ],
+    links: [{ rel: "canonical", href: "/about" }],
   }),
   component: AboutPage,
 });

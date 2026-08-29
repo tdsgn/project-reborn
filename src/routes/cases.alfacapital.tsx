@@ -32,7 +32,9 @@ export const Route = createFileRoute("/cases/alfacapital")({
           "Кейс Студии Т: формы регистрации и заявок на инвестиционные продукты, React, интеграция с Госуслугами и API.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/alfacapital" },
     ],
+    links: [{ rel: "canonical", href: "/cases/alfacapital" }],
   }),
   component: AlfaCapitalCase,
 });

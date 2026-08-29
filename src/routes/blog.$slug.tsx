@@ -22,7 +22,9 @@ export const Route = createFileRoute("/blog/$slug")({
         { property: "og:title", content: title },
         { property: "og:description", content: description.slice(0, 158) },
         { property: "og:type", content: "article" },
+        { property: "og:url", content: `/blog/${params.slug}` },
       ],
+      links: [{ rel: "canonical", href: `/blog/${params.slug}` }],
     };
   },
   loader: ({ params }) => {

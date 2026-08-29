@@ -35,7 +35,9 @@ export const Route = createFileRoute("/cases/dalreftrans")({
       { property: "og:title", content: "Дальрефтранс — корпоративный портал логистики" },
       { property: "og:description", content: "Кейс digital-студии ТМ: масштабная реновация портала для Дальрефтранс (FESCO)." },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/dalreftrans" },
     ],
+    links: [{ rel: "canonical", href: "/cases/dalreftrans" }],
   }),
   component: DalreftransCase,
 });

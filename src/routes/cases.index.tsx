@@ -64,7 +64,9 @@ export const Route = createFileRoute("/cases/")({
         property: "og:description",
         content: "Избранные проекты студии ТМ для сильных брендов.",
       },
+      { property: "og:url", content: "/cases" },
     ],
+    links: [{ rel: "canonical", href: "/cases" }],
   }),
   component: CasesPage,
 });

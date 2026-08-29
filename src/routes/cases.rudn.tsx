@@ -30,7 +30,9 @@ export const Route = createFileRoute("/cases/rudn")({
       { property: "og:title", content: "РУДН — цифровая экосистема университета" },
       { property: "og:description", content: "Кейс digital-студии ТМ: масштабная цифровая трансформация для РУДН." },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/rudn" },
     ],
+    links: [{ rel: "canonical", href: "/cases/rudn" }],
   }),
   component: RudnCase,
 });

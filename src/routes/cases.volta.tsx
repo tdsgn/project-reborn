@@ -36,7 +36,9 @@ export const Route = createFileRoute("/cases/volta")({
           "Кейс Студии Т для первой в Европе морской компании, специализирующейся на гибридных, электрических и солнечных лодках.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/volta" },
     ],
+    links: [{ rel: "canonical", href: "/cases/volta" }],
   }),
   component: VoltaCase,
 });

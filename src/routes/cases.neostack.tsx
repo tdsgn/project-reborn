@@ -36,7 +36,9 @@ export const Route = createFileRoute("/cases/neostack")({
           "Кейс Студии Т: сайт для компании, которая разрабатывает геоинформационное ПО. Две языковые версии, крупная типографика, кастомные лэйауты и анимация.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/neostack" },
     ],
+    links: [{ rel: "canonical", href: "/cases/neostack" }],
   }),
   component: NeoStackCase,
 });

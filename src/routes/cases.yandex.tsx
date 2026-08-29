@@ -42,7 +42,9 @@ export const Route = createFileRoute("/cases/yandex")({
           "Кейс Студии Т: креатив и дизайн-поддержка платёжного сервиса Яндекс.Касса — концепция, гайдлайн, иллюстрации, соцсети.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/yandex" },
     ],
+    links: [{ rel: "canonical", href: "/cases/yandex" }],
   }),
   component: YandexCase,
 });

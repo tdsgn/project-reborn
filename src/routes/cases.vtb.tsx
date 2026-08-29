@@ -46,7 +46,9 @@ export const Route = createFileRoute("/cases/vtb")({
           "Визуальное оформление соцсетей «ВТБ Капитал»: эстетика минимализма. Рубрики, инфографика, адаптации под сторис.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/vtb" },
     ],
+    links: [{ rel: "canonical", href: "/cases/vtb" }],
   }),
   component: VtbCase,
 });

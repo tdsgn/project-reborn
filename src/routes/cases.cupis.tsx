@@ -31,7 +31,9 @@ export const Route = createFileRoute("/cases/cupis")({
           "Как Студия Т ведёт пять цифровых продуктов финтех-группы ЦУПИС: от переезда основного сайта на 1С-Битрикс до HR-платформы и продуктовых лендингов.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/cupis" },
     ],
+    links: [{ rel: "canonical", href: "/cases/cupis" }],
   }),
   component: CupisCase,
 });

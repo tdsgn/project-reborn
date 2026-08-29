@@ -30,7 +30,9 @@ export const Route = createFileRoute("/awards")({
         content:
           "127 наград в международных и федеральных конкурсах: Awwwards, CSSDA, Tagline, Рейтинг Рунета и другие.",
       },
+      { property: "og:url", content: "/awards" },
     ],
+    links: [{ rel: "canonical", href: "/awards" }],
   }),
   component: AwardsPage,
 });

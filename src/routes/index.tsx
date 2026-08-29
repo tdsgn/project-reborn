@@ -27,7 +27,9 @@ export const Route = createFileRoute("/")({
         content:
           "ТМ — digital-студия полного цикла. Разрабатываем сайты, сервисы, мобильные приложения, ведём соцсети и делаем креатив с использованием AI.",
       },
+      { property: "og:url", content: "/" },
     ],
+    links: [{ rel: "canonical", href: "/" }],
   }),
   component: Index,
 });

@@ -22,7 +22,9 @@ export const Route = createFileRoute("/contacts")({
         property: "og:description",
         content: "Свяжитесь со студией ТМ. Оставьте заявку — обсудим ваш проект.",
       },
+      { property: "og:url", content: "/contacts" },
     ],
+    links: [{ rel: "canonical", href: "/contacts" }],
   }),
   component: ContactsPage,
 });

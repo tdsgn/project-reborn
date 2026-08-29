@@ -33,7 +33,9 @@ export const Route = createFileRoute("/cases/axoft")({
           "Кейс Студии Т: сайт и личный кабинет IT-дистрибутора с автоматизацией работы четырёх аудиторий, SSO, календарём мероприятий и интеграциями с CRM и 1С.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/axoft" },
     ],
+    links: [{ rel: "canonical", href: "/cases/axoft" }],
   }),
   component: AxoftCase,
 });

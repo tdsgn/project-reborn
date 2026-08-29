@@ -37,7 +37,9 @@ export const Route = createFileRoute("/cases/inpro")({
           "Кейс Студии Т: как объяснить сложный enterprise-продукт с жидкостным охлаждением через сайт — 3D, собственные иллюстрации, мультиязычность и быстрый доступ к обратной связи.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/inpro" },
     ],
+    links: [{ rel: "canonical", href: "/cases/inpro" }],
   }),
   component: InproCase,
 });

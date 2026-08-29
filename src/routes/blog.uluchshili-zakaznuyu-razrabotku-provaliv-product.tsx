@@ -27,7 +27,9 @@ export const Route = createFileRoute(
           "История Крафтборда, акселератора ФРИИ и того, как продуктовое мышление сделало клиентские проекты рентабельнее.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product" },
     ],
+    links: [{ rel: "canonical", href: "/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product" }],
   }),
   component: ArticlePage,
 });

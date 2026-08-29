@@ -44,7 +44,9 @@ export const Route = createFileRoute("/cases/realships")({
           "Кейс Студии Т: премиальный сайт производителя стальных водоизмещающих яхт. Крупная типографика, широкоформатные фото и видео, плавные анимации переходов.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/realships" },
     ],
+    links: [{ rel: "canonical", href: "/cases/realships" }],
   }),
   component: RealShipsCase,
 });

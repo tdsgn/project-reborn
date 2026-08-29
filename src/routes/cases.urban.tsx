@@ -32,7 +32,9 @@ export const Route = createFileRoute("/cases/urban")({
           "Кейс Студии Т: сайт как основной канал привлечения инвесторов и клиентов, чат-бот с автоконсультациями, финмоделями и кейсами.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/urban" },
     ],
+    links: [{ rel: "canonical", href: "/cases/urban" }],
   }),
   component: UrbanCase,
 });

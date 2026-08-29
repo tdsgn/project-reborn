@@ -35,7 +35,9 @@ export const Route = createFileRoute("/cases/vodabro")({
           "Кейс Студии Т: от лендинга с телефонными заказами до магазина с корзиной-конструктором, эквайрингом, ЛК и автодеплоем.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/vodabro" },
     ],
+    links: [{ rel: "canonical", href: "/cases/vodabro" }],
   }),
   component: VodabroCase,
 });

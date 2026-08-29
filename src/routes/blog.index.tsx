@@ -49,7 +49,9 @@ export const Route = createFileRoute("/blog/")({
         content:
           "Люди Студии, их статьи, интервью и заметки о digital: разработка, дизайн, SMM, реклама, жизнь команды.",
       },
+      { property: "og:url", content: "/blog" },
     ],
+    links: [{ rel: "canonical", href: "/blog" }],
   }),
   component: MediaPage,
 });
