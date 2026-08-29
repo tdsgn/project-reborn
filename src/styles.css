@@ -1013,6 +1013,15 @@ html, body {
     gap: 14px !important;
   }
 
+  /* Мобильные CTA с круглой стрелкой: защищаем внутренние отступы от
+     глобального обнуления padding у вложенных контейнеров выше. */
+  :is(a, button, span)[class*="inline-flex"][class*="rounded-full"][class*="pl-"] {
+    padding-top: 13px !important;
+    padding-right: 12px !important;
+    padding-bottom: 13px !important;
+    padding-left: 20px !important;
+  }
+
   /* — слово основателя: подпись меньше, обычный межбуквенный */
   .founder-sign-sub {
     font-size: 8px !important;
