@@ -81,15 +81,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "ТМ — digital-студия: сайты, сервисы, приложения и креатив" },
-      { name: "description", content: "ТМ — digital-студия полного цикла. Разрабатываем сайты, сервисы, мобильные приложения, ведём соцсети и делаем креатив с использованием AI." },
+      { title: "Студия Т — создание сайтов, сервисов и мобильных приложений, реклама и соцсети" },
+      { name: "description", content: "Digital-агентство Студия Т: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
-      { property: "og:title", content: "ТМ — digital-студия: сайты, сервисы, приложения и креатив" },
-      { name: "twitter:title", content: "ТМ — digital-студия: сайты, сервисы, приложения и креатив" },
-      { property: "og:description", content: "ТМ — digital-студия полного цикла. Разрабатываем сайты, сервисы, мобильные приложения, ведём соцсети и делаем креатив с использованием AI." },
-      { name: "twitter:description", content: "ТМ — digital-студия полного цикла. Разрабатываем сайты, сервисы, мобильные приложения, ведём соцсети и делаем креатив с использованием AI." },
+      { property: "og:title", content: "Студия Т — создание сайтов, сервисов и мобильных приложений, реклама и соцсети" },
+      { name: "twitter:title", content: "Студия Т — создание сайтов, сервисов и мобильных приложений, реклама и соцсети" },
+      { property: "og:description", content: "Digital-агентство Студия Т: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
+      { name: "twitter:description", content: "Digital-агентство Студия Т: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
       { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d4716464-f695-472f-af72-dfacba8d4149/id-preview-1b82b53b--8959cf1c-fc4d-4d60-83fd-8f3e5905a8b6.lovable.app-1783760252518.png" },
       { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d4716464-f695-472f-af72-dfacba8d4149/id-preview-1b82b53b--8959cf1c-fc4d-4d60-83fd-8f3e5905a8b6.lovable.app-1783760252518.png" },
     ],
@@ -109,7 +108,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="ru">
       <head>
         <HeadContent />
         <style

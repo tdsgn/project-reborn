@@ -14,10 +14,10 @@ export const Route = createFileRoute("/blog/$slug")({
     const content = ARTICLE_CONTENT[params.slug];
     const title = post?.title ?? content?.title ?? "Статья";
     const description =
-      content?.lede || post?.excerpt || "Блог digital-агентства ТМ.";
+      content?.lede || post?.excerpt || "Медиа digital-агентства Студия Т.";
     return {
       meta: [
-        { title: `${title} — Блог ТМ` },
+        { title: `${title} — Медиа Студии Т` },
         { name: "description", content: description.slice(0, 158) },
         { property: "og:title", content: title },
         { property: "og:description", content: description.slice(0, 158) },
