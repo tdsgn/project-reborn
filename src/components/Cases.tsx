@@ -113,7 +113,7 @@ const cases: Case[] = [
     webm: CASE_MEDIA.rudn.webm,
     poster: CASE_MEDIA.rudn.poster,
     video: "/media/698685c8-1f62-4457-90b2-80be64faff65/odnoy.mp4",
-    designer: { name: byName("Дмитрий").name, role: captionRole(byName("Дмитрий").role), avatar: byName("Дмитрий").photo },
+    designer: { name: byName("Анастасия").name, role: captionRole(byName("Анастасия").role), avatar: byName("Анастасия").photo },
   },
   {
     id: "s7",
@@ -168,7 +168,7 @@ const cases: Case[] = [
     webm: CASE_MEDIA.alfacapital.webm,
     poster: CASE_MEDIA.alfacapital.poster,
     video: "/media/698685c8-1f62-4457-90b2-80be64faff65/odnoy.mp4",
-    designer: { name: byName("Карина").name, role: captionRole(byName("Карина").role), avatar: byName("Карина").photo },
+    designer: { name: byName("Валерий").name, role: captionRole(byName("Валерий").role), avatar: byName("Валерий").photo },
   },
   {
     id: "dalreftrans",

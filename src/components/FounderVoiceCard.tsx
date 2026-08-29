@@ -1,5 +1,7 @@
-import ceoPhoto from "@/assets/ceo-penkov.jpg.asset.json";
+import { byName } from "@/data/team";
 import { useState } from "react";
+
+const speaker = byName("Анастасия");
 import { Play, X, Video } from "lucide-react";
 
 /**
@@ -15,7 +17,7 @@ export function FounderVoiceCard() {
     <>
       <button
         onClick={() => setOpen(true)}
-        aria-label="Слово основателя — видео о студии"
+        aria-label="Анастасия — видео о студии"
         className="group inline-flex items-stretch gap-6"
       >
         {/* Left parenthesis */}
@@ -36,7 +38,7 @@ export function FounderVoiceCard() {
           <div className="relative h-32 w-32 shrink-0 rounded-full border-2 border-foreground/42 p-[7px] md:h-40 md:w-40">
             <div className="h-full w-full overflow-hidden rounded-full">
               <img loading="lazy" decoding="async"
-                src={ceoPhoto.url}
+                src={speaker.photo}
                 alt=""
                 className="h-full w-full object-cover object-[center_18%] transition-transform duration-500 group-hover:scale-105"
               />
@@ -78,7 +80,7 @@ export function FounderVoiceCard() {
                   letterSpacing: "-0.015em",
                 }}
               >
-                Валерий, основатель<br />— о студии
+                Анастасия, директор студии<br />— о студии
               </span>
             </div>
           </div>
@@ -114,7 +116,7 @@ export function FounderVoiceCard() {
           <video
             className="aspect-[9/16] h-[85vh] w-auto rounded-2xl bg-neutral-900 object-cover shadow-2xl"
             src="/media/698685c8-1f62-4457-90b2-80be64faff65/odnoy.mp4"
-            poster={ceoPhoto.url}
+            poster={speaker.photo}
             autoPlay
             controls
             playsInline
