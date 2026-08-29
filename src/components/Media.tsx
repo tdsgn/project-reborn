@@ -374,12 +374,6 @@ export function Media() {
                 >
                   {a.tag}
                 </span>
-                <span
-                  className="absolute right-4 top-4 rounded-full bg-white px-3.5 py-1.5 uppercase text-[#0a0a0a]"
-                  style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.06em" }}
-                >
-                  {a.date}
-                </span>
 
                 <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/55 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
                   <span
