@@ -2,10 +2,10 @@
   "version": 1,
   "asset_id": "e35f07bf-7225-463c-a6de-5752c11fe706",
   "project_id": "e4bfedb7-fd1a-4b4e-a5ec-bcf6779eecc8",
-  "url": "/media/e35f07bf-7225-463c-a6de-5752c11fe706/s7-tinkoff.jpg",
+  "url": "/media/e35f07bf-7225-463c-a6de-5752c11fe706/s7-tinkoff.webp",
   "r2_key": "a/v1/e4bfedb7-fd1a-4b4e-a5ec-bcf6779eecc8/e35f07bf-7225-463c-a6de-5752c11fe706/s7-tinkoff.jpg",
-  "original_filename": "s7-tinkoff.jpg",
-  "size": 1125262,
-  "content_type": "image/png",
+  "original_filename": "s7-tinkoff.webp",
+  "size": 139022,
+  "content_type": "image/webp",
   "created_at": "2026-08-27T16:28:08Z"
 }

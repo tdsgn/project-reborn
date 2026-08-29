@@ -18,7 +18,7 @@ import asapWebm from "@/assets/products/asap-cover.webm.asset.json";
 
 
 const AVATAR_URL =
-  "/media/site/slide6.jpg";
+  "/media/site/slide6.webp";
 
 export const Route = createFileRoute("/about")({
   head: () => ({

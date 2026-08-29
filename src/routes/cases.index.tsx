@@ -90,7 +90,7 @@ const VIDEO_A = "/media/site/cases-a.mp4";
 const VIDEO_B = "/media/site/cases-b.mp4";
 const TALK_VIDEO = "/media/698685c8-1f62-4457-90b2-80be64faff65/odnoy.mp4";
 const AVATAR =
-  "/media/site/slide6.jpg";
+  "/media/site/slide6.webp";
 
 
 const RAW: Array<Omit<Case, "cover" | "poster" | "video" | "designer">> = [

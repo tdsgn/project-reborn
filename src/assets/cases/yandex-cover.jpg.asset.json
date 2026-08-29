@@ -2,10 +2,10 @@
   "version": 1,
   "asset_id": "726f1b48-8b71-43e9-bac0-8098c0bbb962",
   "project_id": "e4bfedb7-fd1a-4b4e-a5ec-bcf6779eecc8",
-  "url": "/media/726f1b48-8b71-43e9-bac0-8098c0bbb962/yandex-cover.jpg",
+  "url": "/media/726f1b48-8b71-43e9-bac0-8098c0bbb962/yandex-cover.webp",
   "r2_key": "a/v1/e4bfedb7-fd1a-4b4e-a5ec-bcf6779eecc8/726f1b48-8b71-43e9-bac0-8098c0bbb962/yandex-cover.jpg",
-  "original_filename": "yandex-cover.jpg",
-  "size": 42207,
-  "content_type": "image/jpeg",
+  "original_filename": "yandex-cover.webp",
+  "size": 29046,
+  "content_type": "image/webp",
   "created_at": "2026-08-27T16:35:14Z"
 }

@@ -526,10 +526,10 @@ function AwardsPage() {
 
           {(() => {
             const photos = [
-              { src: "/media/site/about_21.jpg", span: "md:col-span-8", ratio: "16 / 9", offset: "", caption: "Main Ceremony Stage" },
+              { src: "/media/site/about_21.webp", span: "md:col-span-8", ratio: "16 / 9", offset: "", caption: "Main Ceremony Stage" },
               { src: "/media/site/about_2.jpg", span: "md:col-span-4", ratio: "3 / 4", offset: "md:pt-32", caption: "Trophy Detail" },
-              { src: "/media/site/about_20.jpg", span: "md:col-span-4", ratio: "1 / 1", offset: "md:-mt-12", caption: "Team Portrait" },
-              { src: "/media/site/about_22.jpg", span: "md:col-span-8", ratio: "4 / 3", offset: "", caption: "Award Presentation" },
+              { src: "/media/site/about_20.webp", span: "md:col-span-4", ratio: "1 / 1", offset: "md:-mt-12", caption: "Team Portrait" },
+              { src: "/media/site/about_22.webp", span: "md:col-span-8", ratio: "4 / 3", offset: "", caption: "Award Presentation" },
               { src: "/media/site/about_4.jpg", span: "md:col-span-6", ratio: "3 / 2", offset: "", caption: "Backstage" },
               { src: "/media/site/about_1.jpg", span: "md:col-span-6", ratio: "3 / 2", offset: "md:mt-20", caption: "Audience" },
             ];
