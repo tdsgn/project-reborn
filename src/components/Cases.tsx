@@ -243,7 +243,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
             className="lv-cta-circle grid h-[180px] w-[180px] place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[230px] md:w-[230px]"
             style={{
               fontWeight: 400,
-              fontSize: "clamp(17px, 1.35vw, 20px)",
+              fontSize: "clamp(18px, 1.35vw, 21px)",
               lineHeight: 1.2,
               letterSpacing: "-0.02em",
             }}
@@ -268,7 +268,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
             className="text-white"
             style={{
               fontWeight: 500,
-              fontSize: "clamp(30px, 2.4vw, 44px)",
+              fontSize: "clamp(31px, 2.4vw, 45px)",
               lineHeight: 1.08,
               letterSpacing: "-0.028em",
             }}
@@ -278,7 +278,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
           <p
             className="mt-4 max-w-[980px] text-white/65"
             style={{
-              fontSize: "clamp(18px, 1.3vw, 22px)",
+              fontSize: "clamp(19px, 1.3vw, 23px)",
               lineHeight: 1.5,
               letterSpacing: "-0.005em",
             }}
@@ -331,7 +331,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
                 <span
                   className="text-white"
                   style={{
-                    fontSize: "clamp(16px, 1.06vw, 18px)",
+                    fontSize: "clamp(17px, 1.06vw, 19px)",
                     fontWeight: 600,
                     lineHeight: 1.25,
                     letterSpacing: "-0.015em",
@@ -386,7 +386,7 @@ export function Cases() {
               className="text-white"
               style={{
                 fontWeight: 500,
-                fontSize: "clamp(56px, 6.5vw, 112px)",
+                fontSize: "clamp(57px, 6.5vw, 113px)",
                 lineHeight: 0.95,
                 letterSpacing: "-0.04em",
               }}
@@ -423,7 +423,7 @@ export function Cases() {
               className="relative block overflow-hidden"
               style={{
                 fontWeight: 500,
-                fontSize: "clamp(17px, 1.2vw, 20px)",
+                fontSize: "clamp(18px, 1.2vw, 21px)",
                 lineHeight: 1.1,
                 letterSpacing: "-0.01em",
               }}

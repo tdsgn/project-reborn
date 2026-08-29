@@ -268,7 +268,7 @@ export function Services() {
           className="block text-[#0a0a0a]"
           style={{
             fontWeight: 500,
-            fontSize: "clamp(56px, 6.5vw, 112px)",
+            fontSize: "clamp(57px, 6.5vw, 113px)",
             lineHeight: 0.95,
             letterSpacing: "-0.04em",
           }}
@@ -292,7 +292,7 @@ export function Services() {
               <span
                 className="text-black/35"
                 style={{
-                  fontSize: "clamp(20px, 1.5vw, 26px)",
+                  fontSize: "clamp(21px, 1.5vw, 27px)",
                   fontWeight: 400,
                   letterSpacing: "-0.02em",
                   lineHeight: 1,
@@ -305,7 +305,7 @@ export function Services() {
                 className="min-w-0"
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(30px, 2.4vw, 44px)",
+                  fontSize: "clamp(31px, 2.4vw, 45px)",
                   lineHeight: 1.02,
                   letterSpacing: "-0.035em",
                 }}
@@ -317,7 +317,7 @@ export function Services() {
                 className="svc-fadeable hidden text-black/50 md:block"
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(14px, 1vw, 18px)",
+                  fontSize: "clamp(15px, 1vw, 19px)",
                   lineHeight: 1.3,
                   letterSpacing: "-0.01em",
                 }}
@@ -337,7 +337,7 @@ export function Services() {
                     className="text-[#0a0a0a]"
                     style={{
                       fontWeight: 500,
-                      fontSize: "clamp(18px, 1.35vw, 24px)",
+                      fontSize: "clamp(19px, 1.35vw, 25px)",
                       lineHeight: 1.3,
                       letterSpacing: "-0.02em",
                     }}

@@ -124,7 +124,7 @@ export function Media() {
               <h2
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(40px, 4.2vw, 72px)",
+                  fontSize: "clamp(41px, 4.2vw, 73px)",
                   lineHeight: 0.98,
                   letterSpacing: "-0.04em",
                 }}
@@ -137,7 +137,7 @@ export function Media() {
               <p
                 className="text-[#0a0a0a]"
                 style={{
-                  fontSize: "clamp(26px, 2.2vw, 40px)",
+                  fontSize: "clamp(27px, 2.2vw, 41px)",
                   fontWeight: 500,
                   lineHeight: 1.15,
                   letterSpacing: "-0.025em",
@@ -153,7 +153,7 @@ export function Media() {
                 target="_blank"
                 rel="noreferrer"
                 className="group/allep relative mt-[200px] inline-flex w-fit items-center gap-4 overflow-hidden rounded-full border border-black/25 py-4 pl-7 pr-3 text-[#0a0a0a] transition-colors hover:border-[#0a0a0a] hover:bg-[#0a0a0a] hover:text-white"
-                style={{ fontSize: "clamp(17px, 1.2vw, 20px)", fontWeight: 500, letterSpacing: "-0.01em" }}
+                style={{ fontSize: "clamp(18px, 1.2vw, 21px)", fontWeight: 500, letterSpacing: "-0.01em" }}
               >
                 <span className="relative block overflow-hidden">
                   <span className="block transition-transform duration-500 group-hover/allep:-translate-y-full">
@@ -207,7 +207,7 @@ export function Media() {
                 <div key={s.l}>
                   <div
                     style={{
-                      fontSize: "clamp(52px, 4.6vw, 88px)",
+                      fontSize: "clamp(53px, 4.6vw, 89px)",
                       fontWeight: 500,
                       letterSpacing: "-0.045em",
                       lineHeight: 0.9,
@@ -233,7 +233,7 @@ export function Media() {
               <h2
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(40px, 4.2vw, 72px)",
+                  fontSize: "clamp(41px, 4.2vw, 73px)",
                   lineHeight: 0.98,
                   letterSpacing: "-0.04em",
                 }}
@@ -267,7 +267,7 @@ export function Media() {
 
               <span
                 className="pointer-events-none absolute left-1/2 top-1/2 grid -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white/12 backdrop-blur-md ring-1 ring-white/40 transition-transform duration-500 group-hover:scale-105"
-                style={{ height: "clamp(144px, 16vw, 230px)", width: "clamp(144px, 16vw, 230px)" }}
+                style={{ height: "clamp(145px, 16vw, 231px)", width: "clamp(145px, 16vw, 231px)" }}
               >
                 <Play
                   className="ml-2 fill-white stroke-white"
@@ -290,7 +290,7 @@ export function Media() {
               <h3
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(56px, 6.5vw, 112px)",
+                  fontSize: "clamp(57px, 6.5vw, 113px)",
                   lineHeight: 0.95,
                   letterSpacing: "-0.04em",
                 }}
@@ -303,7 +303,7 @@ export function Media() {
                 className="text-[#0a0a0a]"
                 style={{
                   fontWeight: 450,
-                  fontSize: "clamp(28px, 3.75vw, 54px)",
+                  fontSize: "clamp(29px, 3.75vw, 55px)",
                   lineHeight: 1.05,
                   letterSpacing: "-0.04em",
                 }}
@@ -379,7 +379,7 @@ export function Media() {
                     className="lv-cta-circle grid h-32 w-32 place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[180px] md:w-[180px]"
                     style={{
                       fontWeight: 400,
-                      fontSize: "clamp(15px, 1.2vw, 19px)",
+                      fontSize: "clamp(16px, 1.2vw, 20px)",
                       lineHeight: 1.2,
                       letterSpacing: "-0.02em",
                     }}
@@ -396,7 +396,7 @@ export function Media() {
                 <h4
                   className="flex-1 text-[#0a0a0a]"
                   style={{
-                    fontSize: "clamp(20px, 1.5vw, 26px)",
+                    fontSize: "clamp(21px, 1.5vw, 27px)",
                     fontWeight: 500,
                     lineHeight: 1.2,
                     letterSpacing: "-0.02em",
@@ -423,7 +423,7 @@ export function Media() {
                 <span className="flex min-w-0 flex-1 flex-col leading-tight text-[#0a0a0a]">
                   <span
                     style={{
-                      fontSize: "clamp(17px, 1.2vw, 20px)",
+                      fontSize: "clamp(18px, 1.2vw, 21px)",
                       fontWeight: 500,
                       letterSpacing: "-0.01em",
                     }}

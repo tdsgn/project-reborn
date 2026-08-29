@@ -38,7 +38,7 @@ export const Route = createFileRoute("/blog/$slug")({
         <div>
           <h1
             className="text-[#0a0a0a]"
-            style={{ fontWeight: 500, fontSize: "clamp(32px, 4vw, 64px)", letterSpacing: "-0.04em" }}
+            style={{ fontWeight: 500, fontSize: "clamp(33px, 4vw, 65px)", letterSpacing: "-0.04em" }}
           >
             Статья не найдена
           </h1>
@@ -120,7 +120,7 @@ function Heading({ children }: { children: React.ReactNode }) {
         className="text-[#0a0a0a] md:sticky md:top-[120px]"
         style={{
           fontWeight: 500,
-          fontSize: "clamp(28px, 2.6vw, 44px)",
+          fontSize: "clamp(29px, 2.6vw, 45px)",
           lineHeight: 1.04,
           letterSpacing: "-0.035em",
         }}
@@ -150,7 +150,7 @@ function BodyCol({
         className="flex flex-col gap-6 text-[#1a1a1a]"
         style={{
           fontWeight: 400,
-          fontSize: "clamp(17px, 1.25vw, 22px)",
+          fontSize: "clamp(18px, 1.25vw, 23px)",
           lineHeight: 1.5,
           letterSpacing: "-0.015em",
         }}
@@ -175,7 +175,7 @@ function BlockView({ block }: { block: Block }) {
           className="mt-4 text-[#0a0a0a]"
           style={{
             fontWeight: 500,
-            fontSize: "clamp(21px, 1.6vw, 30px)",
+            fontSize: "clamp(22px, 1.6vw, 31px)",
             lineHeight: 1.15,
             letterSpacing: "-0.025em",
           }}
@@ -203,7 +203,7 @@ function BlockView({ block }: { block: Block }) {
             className="text-[#0a0a0a]"
             style={{
               fontWeight: 450,
-              fontSize: "clamp(20px, 1.8vw, 32px)",
+              fontSize: "clamp(21px, 1.8vw, 33px)",
               lineHeight: 1.25,
               letterSpacing: "-0.03em",
             }}
@@ -247,7 +247,7 @@ function BackLink() {
       className="group inline-flex items-center gap-5 rounded-full border border-black/25 py-4 pl-8 pr-4 text-[#0a0a0a] transition-colors hover:border-[#0a0a0a] hover:bg-[#0a0a0a] hover:text-white md:py-5 md:pl-10 md:pr-5"
     >
       <span
-        style={{ fontWeight: 500, fontSize: "clamp(18px, 1.35vw, 22px)", letterSpacing: "-0.01em" }}
+        style={{ fontWeight: 500, fontSize: "clamp(19px, 1.35vw, 23px)", letterSpacing: "-0.01em" }}
       >
         Все статьи
       </span>
@@ -330,7 +330,7 @@ function WatchEpisode({ url }: { url: string }) {
       </span>
       <span
         className="relative block overflow-hidden"
-        style={{ fontWeight: 500, fontSize: "clamp(18px, 1.35vw, 22px)", letterSpacing: "-0.01em" }}
+        style={{ fontWeight: 500, fontSize: "clamp(19px, 1.35vw, 23px)", letterSpacing: "-0.01em" }}
       >
         <span className="block transition-transform duration-500 ease-out group-hover/watch:-translate-y-full">
           Смотреть выпуск
@@ -413,7 +413,7 @@ function ArticlePage() {
               className="max-w-[22ch] text-[#0a0a0a]"
               style={{
                 fontWeight: 500,
-                fontSize: "clamp(38px, 5.4vw, 96px)",
+                fontSize: "clamp(39px, 5.4vw, 97px)",
                 lineHeight: 0.98,
                 letterSpacing: "-0.045em",
               }}
@@ -426,7 +426,7 @@ function ArticlePage() {
                 className="mt-10 max-w-[52ch] text-[#1a1a1a]"
                 style={{
                   fontWeight: 400,
-                  fontSize: "clamp(18px, 1.5vw, 26px)",
+                  fontSize: "clamp(19px, 1.5vw, 27px)",
                   lineHeight: 1.35,
                   letterSpacing: "-0.02em",
                 }}
@@ -447,7 +447,7 @@ function ArticlePage() {
                 <span className="flex flex-col leading-tight text-[#0a0a0a]">
                   <span
                     style={{
-                      fontSize: "clamp(17px, 1.2vw, 20px)",
+                      fontSize: "clamp(18px, 1.2vw, 21px)",
                       fontWeight: 500,
                       letterSpacing: "-0.01em",
                     }}

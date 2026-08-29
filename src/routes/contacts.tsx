@@ -37,7 +37,7 @@ const LABEL_STYLE: React.CSSProperties = {
 
 const HUGE_STYLE: React.CSSProperties = {
   fontWeight: 500,
-  fontSize: "clamp(40px, 5.2vw, 84px)",
+  fontSize: "clamp(41px, 5.2vw, 85px)",
   lineHeight: 1,
   letterSpacing: "-0.03em",
 };
@@ -111,7 +111,7 @@ function ContactsPage() {
               <p
                 className="mt-6 text-foreground"
                 style={{
-                  fontSize: "clamp(28px, 3.75vw, 54px)",
+                  fontSize: "clamp(29px, 3.75vw, 55px)",
                   fontWeight: 400,
                   letterSpacing: "-0.02em",
                   lineHeight: 1.1,
@@ -301,7 +301,7 @@ function ContactsPage() {
                 className="text-foreground"
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(56px, 6.5vw, 112px)",
+                  fontSize: "clamp(57px, 6.5vw, 113px)",
                   lineHeight: 0.95,
                   letterSpacing: "-0.04em",
                 }}
@@ -319,7 +319,7 @@ function ContactsPage() {
                   className="uppercase text-foreground"
                   style={{
                     fontWeight: 500,
-                    fontSize: "clamp(28px, 3vw, 44px)",
+                    fontSize: "clamp(29px, 3vw, 45px)",
                     lineHeight: 1.15,
                     letterSpacing: "-0.02em",
                   }}
@@ -413,7 +413,7 @@ function ContactsPage() {
                         className="relative block overflow-hidden"
                         style={{
                           fontWeight: 500,
-                          fontSize: "clamp(18px, 1.35vw, 22px)",
+                          fontSize: "clamp(19px, 1.35vw, 23px)",
                           lineHeight: 1.1,
                           letterSpacing: "-0.01em",
                         }}
@@ -463,7 +463,7 @@ function ContactsPage() {
                 className="text-foreground"
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(56px, 6.5vw, 112px)",
+                  fontSize: "clamp(57px, 6.5vw, 113px)",
                   lineHeight: 0.95,
                   letterSpacing: "-0.04em",
                 }}
@@ -498,7 +498,7 @@ function ContactsPage() {
                       placeholder="ВАШ EMAIL"
                       className="h-[52px] w-full bg-transparent uppercase text-foreground placeholder:text-foreground focus:placeholder:text-transparent focus:outline-none"
                       style={{
-                        fontSize: "clamp(22px, 2vw, 32px)",
+                        fontSize: "clamp(23px, 2vw, 33px)",
                         fontWeight: 600,
                         letterSpacing: "-0.01em",
                       }}
@@ -658,7 +658,7 @@ function DirectorQuoteSection() {
             className="text-white"
             style={{
               fontWeight: 500,
-              fontSize: "clamp(56px, 6.5vw, 112px)",
+              fontSize: "clamp(57px, 6.5vw, 113px)",
               lineHeight: 0.95,
               letterSpacing: "-0.04em",
             }}
@@ -670,7 +670,7 @@ function DirectorQuoteSection() {
             aria-hidden
             className="pointer-events-none absolute -left-2 -top-14 select-none text-white/[0.06] md:-left-6 md:-top-24"
             style={{
-              fontSize: "clamp(180px, 20vw, 320px)",
+              fontSize: "clamp(181px, 20vw, 321px)",
               fontWeight: 500,
               lineHeight: 0.8,
               letterSpacing: "-0.05em",
@@ -683,7 +683,7 @@ function DirectorQuoteSection() {
           <blockquote
             className="relative mt-16 text-white md:mt-24"
             style={{
-              fontSize: "clamp(28px, 2.6vw, 48px)",
+              fontSize: "clamp(29px, 2.6vw, 49px)",
               fontWeight: 400,
               lineHeight: 1.15,
               letterSpacing: "-0.02em",
@@ -716,7 +716,7 @@ function DirectorQuoteSection() {
                 </div>
                 <div
                   className="text-white"
-                  style={{ fontSize: "clamp(24px, 2vw, 34px)", fontWeight: 500, letterSpacing: "-0.02em", lineHeight: 1.05 }}
+                  style={{ fontSize: "clamp(25px, 2vw, 35px)", fontWeight: 500, letterSpacing: "-0.02em", lineHeight: 1.05 }}
                 >
                   {it.t}
                 </div>
@@ -745,7 +745,7 @@ function DirectorQuoteSection() {
                 className="relative block overflow-hidden"
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(18px, 1.35vw, 22px)",
+                  fontSize: "clamp(19px, 1.35vw, 23px)",
                   lineHeight: 1.1,
                   letterSpacing: "-0.01em",
                 }}

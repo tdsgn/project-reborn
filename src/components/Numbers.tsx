@@ -79,7 +79,7 @@ function AwardChip({
         className="text-foreground"
         style={{
           fontWeight: 500,
-          fontSize: "clamp(20px, 1.6vw, 26px)",
+          fontSize: "clamp(21px, 1.6vw, 27px)",
           lineHeight: 1.25,
           letterSpacing: "-0.015em",
         }}
@@ -105,7 +105,7 @@ export function Numbers() {
               className="mb-20 block text-foreground md:mb-32"
               style={{
                 fontWeight: 500,
-                fontSize: "clamp(56px, 6.5vw, 112px)",
+                fontSize: "clamp(57px, 6.5vw, 113px)",
                 lineHeight: 0.95,
                 letterSpacing: "-0.04em",
               }}
@@ -117,7 +117,7 @@ export function Numbers() {
               className="max-w-[1040px] text-foreground"
               style={{
                 fontWeight: 400,
-                fontSize: "clamp(22px, 1.9vw, 32px)",
+                fontSize: "clamp(23px, 1.9vw, 33px)",
                 lineHeight: 1.35,
                 letterSpacing: "-0.015em",
               }}
@@ -148,7 +148,7 @@ export function Numbers() {
                     className="text-foreground"
                     style={{
                       fontWeight: 500,
-                      fontSize: "clamp(120px, 14vw, 240px)",
+                      fontSize: "clamp(121px, 14vw, 241px)",
                       lineHeight: 0.85,
                       letterSpacing: "-0.055em",
                     }}
@@ -159,7 +159,7 @@ export function Numbers() {
                     className="mt-2 ml-2 uppercase text-foreground md:mt-3 md:ml-3"
                     style={{
                       fontWeight: 500,
-                      fontSize: "clamp(13px, 0.95vw, 17px)",
+                      fontSize: "clamp(14px, 0.95vw, 18px)",
                       letterSpacing: "0.04em",
                       lineHeight: 1,
                     }}
@@ -172,7 +172,7 @@ export function Numbers() {
                   className="max-w-[300px] self-end text-right text-foreground/75"
                   style={{
                     fontWeight: 400,
-                    fontSize: "clamp(17px, 1.25vw, 22px)",
+                    fontSize: "clamp(18px, 1.25vw, 23px)",
                     lineHeight: 1.4,
                     letterSpacing: "-0.01em",
                   }}
@@ -191,7 +191,7 @@ export function Numbers() {
               className="block text-foreground"
               style={{
                 fontWeight: 500,
-                fontSize: "clamp(56px, 6.5vw, 112px)",
+                fontSize: "clamp(57px, 6.5vw, 113px)",
                 lineHeight: 0.95,
                 letterSpacing: "-0.04em",
               }}

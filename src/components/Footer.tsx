@@ -84,7 +84,7 @@ export function Footer() {
                 className="underline decoration-[1.5px] underline-offset-[8px] transition-opacity hover:opacity-70"
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(36px, 4.4vw, 72px)",
+                  fontSize: "clamp(37px, 4.4vw, 73px)",
                   lineHeight: 1.02,
                   letterSpacing: "-0.04em",
                 }}
@@ -121,7 +121,7 @@ export function Footer() {
                       className="relative block overflow-hidden"
                       style={{
                         fontWeight: 500,
-                        fontSize: "clamp(16px, 1.1vw, 18px)",
+                        fontSize: "clamp(17px, 1.1vw, 19px)",
                         lineHeight: 1.1,
                         letterSpacing: "-0.01em",
                       }}
@@ -146,7 +146,7 @@ export function Footer() {
               className="text-black/40 md:text-right"
               style={{
                 fontWeight: 500,
-                fontSize: "clamp(32px, 3.4vw, 60px)",
+                fontSize: "clamp(33px, 3.4vw, 61px)",
                 lineHeight: 1.02,
                 letterSpacing: "-0.035em",
               }}
@@ -209,7 +209,7 @@ export function Footer() {
                       href={l.href}
                       className="nav-flip"
                       style={{
-                        fontSize: "clamp(20px, 1.5vw, 24px)",
+                        fontSize: "clamp(21px, 1.5vw, 25px)",
                         fontWeight: 500,
                         letterSpacing: "-0.015em",
                       }}
@@ -243,7 +243,7 @@ export function Footer() {
                     key={l.label}
                     className="cursor-default"
                     style={{
-                      fontSize: "clamp(20px, 1.5vw, 24px)",
+                      fontSize: "clamp(21px, 1.5vw, 25px)",
                       fontWeight: 500,
                       letterSpacing: "-0.015em",
                     }}

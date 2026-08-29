@@ -236,14 +236,14 @@ const CATEGORIES: Category[] = [
 
 const HERO_H1: React.CSSProperties = {
   fontWeight: 500,
-  fontSize: "clamp(72px, 12vw, 220px)",
+  fontSize: "clamp(73px, 12vw, 221px)",
   lineHeight: 0.9,
   letterSpacing: "-0.05em",
 };
 
 const SECTION_H2: React.CSSProperties = {
   fontWeight: 500,
-  fontSize: "clamp(56px, 6.5vw, 112px)",
+  fontSize: "clamp(57px, 6.5vw, 113px)",
   lineHeight: 0.95,
   letterSpacing: "-0.04em",
 };
@@ -311,7 +311,7 @@ function AwardChip({
         className="text-foreground"
         style={{
           fontWeight: 500,
-          fontSize: "clamp(20px, 1.6vw, 26px)",
+          fontSize: "clamp(21px, 1.6vw, 27px)",
           lineHeight: 1.25,
           letterSpacing: "-0.015em",
         }}
@@ -433,7 +433,7 @@ function AwardsPage() {
                 className="text-foreground"
                 style={{
                   fontWeight: 400,
-                  fontSize: "clamp(20px, 1.5vw, 26px)",
+                  fontSize: "clamp(21px, 1.5vw, 27px)",
                   lineHeight: 1.35,
                   letterSpacing: "-0.015em",
                 }}
@@ -458,7 +458,7 @@ function AwardsPage() {
                 className="mt-8 max-w-[420px] text-foreground/70"
                 style={{
                   fontWeight: 400,
-                  fontSize: "clamp(17px, 1.2vw, 20px)",
+                  fontSize: "clamp(18px, 1.2vw, 21px)",
                   lineHeight: 1.5,
                   letterSpacing: "-0.01em",
                 }}
@@ -484,7 +484,7 @@ function AwardsPage() {
                       className="text-foreground"
                       style={{
                         fontWeight: 500,
-                        fontSize: "clamp(26px, 2.2vw, 38px)",
+                        fontSize: "clamp(27px, 2.2vw, 39px)",
                         lineHeight: 1.05,
                         letterSpacing: "-0.02em",
                       }}
@@ -495,7 +495,7 @@ function AwardsPage() {
                       className="mt-4 text-foreground/70"
                       style={{
                         fontWeight: 400,
-                        fontSize: "clamp(17px, 1.2vw, 20px)",
+                        fontSize: "clamp(18px, 1.2vw, 21px)",
                         lineHeight: 1.5,
                         letterSpacing: "-0.01em",
                       }}
@@ -591,7 +591,7 @@ function AwardsPage() {
                     className="text-foreground"
                     style={{
                       fontWeight: 500,
-                      fontSize: "clamp(52px, 5vw, 88px)",
+                      fontSize: "clamp(53px, 5vw, 89px)",
                       lineHeight: 0.95,
                       letterSpacing: "-0.04em",
                     }}
@@ -604,7 +604,7 @@ function AwardsPage() {
                     className="text-foreground"
                     style={{
                       fontWeight: 400,
-                      fontSize: "clamp(20px, 1.5vw, 28px)",
+                      fontSize: "clamp(21px, 1.5vw, 29px)",
                       lineHeight: 1.3,
                       letterSpacing: "-0.015em",
                     }}
@@ -628,7 +628,7 @@ function AwardsPage() {
                   >
                     <ArrowUpRight
                       className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                      style={{ width: "clamp(52px, 5vw, 88px)", height: "clamp(52px, 5vw, 88px)" }}
+                      style={{ width: "clamp(53px, 5vw, 89px)", height: "clamp(53px, 5vw, 89px)" }}
                       strokeWidth={0.8}
                     />
 
@@ -672,7 +672,7 @@ function AwardsPage() {
                       className="text-foreground"
                       style={{
                         fontWeight: 500,
-                        fontSize: "clamp(48px, 4.5vw, 72px)",
+                        fontSize: "clamp(49px, 4.5vw, 73px)",
                         lineHeight: 1,
                         letterSpacing: "-0.03em",
                       }}
@@ -684,7 +684,7 @@ function AwardsPage() {
                     className="mt-8 text-foreground"
                     style={{
                       fontWeight: 500,
-                      fontSize: "clamp(32px, 3vw, 52px)",
+                      fontSize: "clamp(33px, 3vw, 53px)",
                       lineHeight: 1,
                       letterSpacing: "-0.025em",
                     }}
@@ -705,7 +705,7 @@ function AwardsPage() {
                         className="col-span-5 text-foreground"
                         style={{
                           fontWeight: 500,
-                          fontSize: "clamp(17px, 1.2vw, 22px)",
+                          fontSize: "clamp(18px, 1.2vw, 23px)",
                           lineHeight: 1.2,
                           letterSpacing: "-0.015em",
                         }}

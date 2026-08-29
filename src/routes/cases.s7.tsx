@@ -85,7 +85,7 @@ function S7Case() {
 
         {/* INTRO */}
         <section className="px-8 pt-12 pb-24 md:px-12 md:pt-20 md:pb-40">
-          <h1 className="text-black mb-20" style={{ fontWeight: 500, fontSize: "clamp(64px, 11vw, 220px)", lineHeight: 0.8, letterSpacing: "-0.06em" }}>
+          <h1 className="text-black mb-20" style={{ fontWeight: 500, fontSize: "clamp(65px, 11vw, 221px)", lineHeight: 0.8, letterSpacing: "-0.06em" }}>
             S7 Airlines<br />Social Media
           </h1>
           <div className="grid grid-cols-1 md:grid-cols-12 gap-20 border-t border-black/10 pt-20">
@@ -100,7 +100,7 @@ function S7Case() {
               </div>
             </div>
             <div className="md:col-span-8">
-                <p className="text-black/80 font-normal" style={{ fontSize: "clamp(24px, 2.5vw, 42px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}>
+                <p className="text-black/80 font-normal" style={{ fontSize: "clamp(25px, 2.5vw, 43px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}>
                   S7 Airlines — больше, чем просто авиакомпания. Путешествие для них — больше, чем просто перелет из одного города в другой. Это настоящее чудо, и с него начинаются поиски еще большего чуда, которое S7 Airlines называет счастьем.
                 </p>
             </div>
@@ -127,12 +127,12 @@ function S7Case() {
             <div className="md:col-span-4 sticky top-[120px] self-start z-[20]">
               <ScrollReveal direction="up">
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>входящие данные</span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>Аналитика</h2>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>Аналитика</h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8">
               <ScrollReveal direction="up">
-                <p className="mb-20 text-black/90" style={{ fontSize: "clamp(20px, 1.8vw, 32px)", lineHeight: 1.35, letterSpacing: "-0.02em" }}>
+                <p className="mb-20 text-black/90" style={{ fontSize: "clamp(21px, 1.8vw, 33px)", lineHeight: 1.35, letterSpacing: "-0.02em" }}>
                   Нашей задачей было предложить обновленный визуальный концепт, отвечающий современным Digital и Travel-трендам. Мы выявили, что в текущем контенте отсутствовала единая визуальная связь.
                 </p>
                 <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
@@ -169,7 +169,7 @@ function S7Case() {
               <div>
                 <ScrollReveal direction="up">
                   <span className="block uppercase text-black/40" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>визуальный язык</span>
-                  <h2 className="mt-8 md:w-[80%]" style={{ fontSize: "clamp(64px, 6vw, 120px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Концепция</h2>
+                  <h2 className="mt-8 md:w-[80%]" style={{ fontSize: "clamp(65px, 6vw, 121px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Концепция</h2>
                   
                   <div className="mt-32 space-y-80 md:space-y-0">
                     {/* Concept 1 */}
@@ -246,7 +246,7 @@ function S7Case() {
           <div className="flex flex-col gap-40">
             <div className="max-w-4xl">
               <span className="block uppercase text-black/40 mb-8" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>итоги</span>
-              <h2 style={{ fontSize: "clamp(56px, 5vw, 96px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Реализация</h2>
+              <h2 style={{ fontSize: "clamp(57px, 5vw, 97px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Реализация</h2>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
@@ -270,14 +270,14 @@ function S7Case() {
         {/* CTA SECTION - Inverted */}
         <section className="bg-black text-white px-8 py-40 md:px-12 md:py-64 text-center">
             <ScrollReveal direction="up">
-              <h2 className="mb-20" style={{ fontWeight: 500, fontSize: "clamp(48px, 5vw, 96px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 className="mb-20" style={{ fontWeight: 500, fontSize: "clamp(49px, 5vw, 97px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Хотите такой же<br />результат?
               </h2>
               <Link
                 to="/contacts"
                 className="group relative inline-flex items-center gap-6 overflow-hidden rounded-full border border-white/25 py-8 pl-12 pr-6 text-black bg-white transition-colors hover:bg-black hover:text-white hover:border-white"
               >
-                <span style={{ fontSize: "clamp(20px, 1.5vw, 24px)", fontWeight: 500 }}>Обсудить проект</span>
+                <span style={{ fontSize: "clamp(21px, 1.5vw, 25px)", fontWeight: 500 }}>Обсудить проект</span>
                 <span className="relative grid h-14 w-14 shrink-0 overflow-hidden place-items-center rounded-full bg-black text-white transition-colors group-hover:bg-white group-hover:text-black">
                   <ArrowUpRight className="h-8 w-8 transition-transform duration-500 group-hover:translate-x-[200%] group-hover:-translate-y-[200%]" />
                   <ArrowUpRight className="absolute h-8 w-8 -translate-x-[200%] translate-y-[200%] transition-transform duration-500 group-hover:translate-x-0 group-hover:translate-y-0" />

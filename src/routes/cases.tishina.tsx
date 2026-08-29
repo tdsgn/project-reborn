@@ -79,7 +79,7 @@ function TishinaCase() {
         {/* INTRO SECTION */}
         <section className="px-8 pt-12 pb-24 md:px-12 md:pt-20 md:pb-40">
           <div className="w-full">
-            <h1 className="text-black" style={{ fontWeight: 500, fontSize: "clamp(64px, 11vw, 220px)", lineHeight: 0.8, letterSpacing: "-0.06em" }}>
+            <h1 className="text-black" style={{ fontWeight: 500, fontSize: "clamp(65px, 11vw, 221px)", lineHeight: 0.8, letterSpacing: "-0.06em" }}>
               Тишина<br />инвест-клуб
             </h1>
 
@@ -95,7 +95,7 @@ function TishinaCase() {
                     </div>
                   </div>
                   <a href="https://tishina.club" target="_blank" rel="noreferrer" className="group relative inline-flex items-center gap-6 overflow-hidden rounded-full border border-black/25 py-5 pl-10 pr-4 text-white bg-black transition-colors hover:border-black hover:bg-white hover:text-black">
-                    <span className="relative block overflow-hidden font-medium text-[clamp(16px,1.1vw,19px)] leading-none tracking-tight">
+                    <span className="relative block overflow-hidden font-medium text-[clamp(17px,1.1vw,20px)] leading-none tracking-tight">
                       <span className="block transition-transform duration-500 group-hover:-translate-y-full">Открыть сайт</span>
                       <span className="absolute inset-0 block translate-y-full transition-transform duration-500 group-hover:translate-y-0">Открыть сайт</span>
                     </span>
@@ -108,7 +108,7 @@ function TishinaCase() {
               </div>
 
               <div className="md:col-span-8">
-                <p className="text-black/80 font-normal" style={{ fontSize: "clamp(24px, 2.5vw, 42px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}>
+                <p className="text-black/80 font-normal" style={{ fontSize: "clamp(25px, 2.5vw, 43px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}>
                   Создали единую цифровую площадку для закрытого инвестиционного сообщества «Тишина» — без рекламы, без шума, только сделки и доверие.
                 </p>
                 <div className="mt-24 grid grid-cols-2 gap-16 md:gap-24 border-t border-black/10 pt-20">
@@ -119,7 +119,7 @@ function TishinaCase() {
                     { v: "7", l: "дополнительных лендингов" },
                   ].map((s, i) => (
                       <div key={i} className="flex flex-col gap-3">
-                        <div style={{ fontWeight: 500, fontSize: "clamp(64px, 7vw, 140px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                        <div style={{ fontWeight: 500, fontSize: "clamp(65px, 7vw, 141px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                           {isNaN(parseInt(s.v)) ? s.v : <Counter end={parseInt(s.v)} />}
                           {s.suffix}
                         </div>
@@ -152,12 +152,12 @@ function TishinaCase() {
             <div className="md:col-span-4 sticky top-[120px] self-start z-[20]">
               <ScrollReveal direction="up">
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>что стояло на кону</span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>Проблематика</h2>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>Проблематика</h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8">
               <ScrollReveal direction="up">
-                <p className="mb-20 text-black/90" style={{ fontSize: "clamp(20px, 1.8vw, 32px)", lineHeight: 1.35, letterSpacing: "-0.02em" }}>
+                <p className="mb-20 text-black/90" style={{ fontSize: "clamp(21px, 1.8vw, 33px)", lineHeight: 1.35, letterSpacing: "-0.02em" }}>
                   Сообществу нужен был не просто сайт, а инструмент отбора «своих» — понятная точка входа, которая передаёт приватность и разгружает менеджмент клуба.
                 </p>
                 <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
@@ -185,7 +185,7 @@ function TishinaCase() {
              <div className="w-full md:w-[60%] ml-auto">
                <ScrollReveal direction="up">
                   <span className="block uppercase text-black/50" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.18em" }}>задача</span>
-                  <h2 className="mt-10 text-left" style={{ fontWeight: 500, fontSize: "clamp(32px, 3.5vw, 64px)", lineHeight: 1.1, letterSpacing: "-0.02em" }}>
+                  <h2 className="mt-10 text-left" style={{ fontWeight: 500, fontSize: "clamp(33px, 3.5vw, 65px)", lineHeight: 1.1, letterSpacing: "-0.02em" }}>
                     Создать закрытую цифровую площадку, интегрированную с CRM и Telegram-экосистемой, сохранив атмосферу эксклюзивности и чистоту дизайна
                   </h2>
                </ScrollReveal>
@@ -200,7 +200,7 @@ function TishinaCase() {
               <div>
                 <ScrollReveal direction="up">
                   <span className="block uppercase text-black/40" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>процесс</span>
-                  <h2 className="mt-8 md:w-[80%]" style={{ fontSize: "clamp(56px, 5vw, 96px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Проектирование</h2>
+                  <h2 className="mt-8 md:w-[80%]" style={{ fontSize: "clamp(57px, 5vw, 97px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Проектирование</h2>
                   <div className="w-full md:w-[80%]">
                     <p className="mt-12 text-black/70 text-2xl leading-relaxed max-w-4xl">
                       Тон «Тишины» построен на паузах. Мы спроектировали логику взаимодействия, где каждый элемент работает на удержание атмосферы спокойствия.
@@ -220,10 +220,10 @@ function TishinaCase() {
                       </div>
                   </div>
                   <div className="md:col-span-8 flex flex-col gap-20">
-                     <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={tishina1.url} alt="Design System Architecture" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
-                     <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={tishina2.url} alt="Design System" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
-                     <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={tishina3.url} alt="Design System" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
-                     <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={tishina4.url} alt="Design System" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
+                     <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={tishina1.url} alt="Design System Architecture" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(13px,1.56vw,41px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
+                     <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={tishina2.url} alt="Design System" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(13px,1.56vw,41px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
+                     <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={tishina3.url} alt="Design System" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(13px,1.56vw,41px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
+                     <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={tishina4.url} alt="Design System" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(13px,1.56vw,41px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
                   </div>
               </div>
             </div>
@@ -237,7 +237,7 @@ function TishinaCase() {
               <div className="w-full md:w-[64%] mx-auto">
                 <ScrollReveal direction="up">
                   <span className="block uppercase text-black/40" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>экосистема</span>
-                  <h2 className="mt-8 mb-16" style={{ fontSize: "clamp(56px, 5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Интеграции</h2>
+                  <h2 className="mt-8 mb-16" style={{ fontSize: "clamp(57px, 5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Интеграции</h2>
                   <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
                     {[
                       { t: "Telegram Bot", d: "Мгновенные уведомления о новых сделках и управление доступом." },
@@ -277,8 +277,8 @@ function TishinaCase() {
                 
                 <div className="md:col-span-8 flex flex-col gap-12 relative z-0">
                    <ScrollReveal direction="up" delay={0.2}>
-                      <div className="overflow-hidden shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 w-full rounded-[clamp(40px,5.46vw,140px)]">
-                         <img loading="lazy" decoding="async" src={tishina5.url} alt="Mobile Adaptation" className="w-full h-full object-cover rounded-[clamp(40px,5.46vw,140px)]" />
+                      <div className="overflow-hidden shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 w-full rounded-[clamp(41px,5.46vw,141px)]">
+                         <img loading="lazy" decoding="async" src={tishina5.url} alt="Mobile Adaptation" className="w-full h-full object-cover rounded-[clamp(41px,5.46vw,141px)]" />
                       </div>
                    </ScrollReveal>
                 </div>
@@ -292,7 +292,7 @@ function TishinaCase() {
           <div className="w-full">
             <ScrollReveal direction="up">
               <span className="block uppercase text-black/40" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>технологии</span>
-              <h2 className="mt-8 mb-20" style={{ fontSize: "clamp(56px, 5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Стек проекта</h2>
+              <h2 className="mt-8 mb-20" style={{ fontSize: "clamp(57px, 5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Стек проекта</h2>
               <div className="flex flex-wrap gap-6">
                 {[
                   { icon: Zap, label: "PHP 8.3 & Laravel 11", color: "bg-indigo-50 text-indigo-700" },
@@ -317,7 +317,7 @@ function TishinaCase() {
           <div className="flex flex-col gap-40">
             <div className="max-w-4xl">
               <span className="block uppercase text-black/40 mb-8" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>итоги</span>
-              <h2 style={{ fontSize: "clamp(56px, 5vw, 96px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Реализация</h2>
+              <h2 style={{ fontSize: "clamp(57px, 5vw, 97px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Реализация</h2>
               <p className="mt-12 text-black/70 text-2xl leading-relaxed">
                 В результате мы получили не просто сайт, а полноценную экосистему, которая живет и развивается вместе с клубом.
               </p>
@@ -327,16 +327,16 @@ function TishinaCase() {
                <ScrollReveal direction="up">
                   <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-12 items-center justify-items-center">
                      <div className="w-full translate-y-12 md:translate-y-20">
-                        <img loading="lazy" decoding="async" src={tishina7.url} alt="Mobile View 1" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)]" />
+                        <img loading="lazy" decoding="async" src={tishina7.url} alt="Mobile View 1" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(13px,1.56vw,41px)]" />
                      </div>
                      <div className="w-full -translate-y-12 md:-translate-y-20">
-                        <img loading="lazy" decoding="async" src={tishina8.url} alt="Mobile View 2" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)]" />
+                        <img loading="lazy" decoding="async" src={tishina8.url} alt="Mobile View 2" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(13px,1.56vw,41px)]" />
                      </div>
                      <div className="w-full translate-y-12 md:translate-y-20">
-                        <img loading="lazy" decoding="async" src={tishina7.url} alt="Mobile View 3" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)]" />
+                        <img loading="lazy" decoding="async" src={tishina7.url} alt="Mobile View 3" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(13px,1.56vw,41px)]" />
                      </div>
                      <div className="w-full -translate-y-12 md:-translate-y-20">
-                        <img loading="lazy" decoding="async" src={tishina8.url} alt="Mobile View 4" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)]" />
+                        <img loading="lazy" decoding="async" src={tishina8.url} alt="Mobile View 4" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(13px,1.56vw,41px)]" />
                      </div>
                   </div>
                </ScrollReveal>
@@ -353,7 +353,7 @@ function TishinaCase() {
           <ScrollReveal direction="up">
             <h2 
               className="max-w-5xl mx-auto leading-[1.1] mb-20 text-black"
-              style={{ fontWeight: 500, fontSize: "clamp(32px, 4.5vw, 72px)", letterSpacing: "-0.04em" }}
+              style={{ fontWeight: 500, fontSize: "clamp(33px, 4.5vw, 73px)", letterSpacing: "-0.04em" }}
             >
               Проведём аналитику вашего проекта и предложим лучшие решения
             </h2>
@@ -365,7 +365,7 @@ function TishinaCase() {
                 className="relative block overflow-hidden"
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(17px, 1.2vw, 20px)",
+                  fontSize: "clamp(18px, 1.2vw, 21px)",
                   lineHeight: 1.1,
                   letterSpacing: "-0.01em",
                 }}

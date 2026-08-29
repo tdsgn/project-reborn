@@ -60,7 +60,7 @@ export function Loader() {
         <span
           style={{
             fontWeight: 400,
-            fontSize: "clamp(72px, 10vw, 154px)",
+            fontSize: "clamp(73px, 10vw, 155px)",
             letterSpacing: "-0.02em",
             lineHeight: 0.85,
           }}

@@ -97,12 +97,12 @@ function LoaderPreview() {
       <div
         className="absolute right-0 overflow-hidden text-[#181818]"
         style={{
-          bottom: "calc(50% + clamp(6px, 0.8vw, 16px))",
-          paddingRight: "clamp(24px, 3vw, 56px)",
+          bottom: "calc(50% + clamp(7px, 0.8vw, 17px))",
+          paddingRight: "clamp(25px, 3vw, 57px)",
           height: "1em",
           fontFamily: '"TT Firs Neue", Helvetica, Arial, sans-serif',
           fontWeight: 500,
-          fontSize: "clamp(96px, 13vw, 220px)",
+          fontSize: "clamp(97px, 13vw, 221px)",
           lineHeight: 1,
           letterSpacing: "-0.03em",
         }}
@@ -126,8 +126,8 @@ function LoaderPreview() {
       <div
         className="absolute left-0 flex items-end gap-[2px]"
         style={{
-          bottom: "calc(50% + clamp(18px, 2vw, 36px) + 1.5vh)",
-          paddingLeft: "clamp(24px, 3vw, 56px)",
+          bottom: "calc(50% + clamp(19px, 2vw, 37px) + 1.5vh)",
+          paddingLeft: "clamp(25px, 3vw, 57px)",
           color: "#181818",
           fontFamily: '"Panton", "TT Firs Neue", Helvetica, Arial, sans-serif',
         }}
@@ -137,7 +137,7 @@ function LoaderPreview() {
           xmlns="http://www.w3.org/2000/svg"
           aria-label="Логотип"
           style={{
-            height: "clamp(32px, 4vw, 64px)",
+            height: "clamp(33px, 4vw, 65px)",
             width: "auto",
             display: "block",
             overflow: "visible",
@@ -167,7 +167,7 @@ function LoaderPreview() {
           className="overflow-hidden"
           style={{
             height: "1.2em",
-            fontSize: "calc(clamp(32px, 4vw, 64px) * 1.4)",
+            fontSize: "calc(clamp(33px, 4vw, 65px) * 1.4)",
             fontWeight: 700,
             lineHeight: 1.2,
             letterSpacing: "-0.02em",

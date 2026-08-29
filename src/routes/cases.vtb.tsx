@@ -68,13 +68,13 @@ function Stage({ num, title, text }: { num: string; title: string; text?: string
       <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
         {num}
       </span>
-      <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+      <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
         {title}
       </h2>
       {text ? (
         <p
           className="mt-12 max-w-3xl text-black/70"
-          style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
+          style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
         >
           {text}
         </p>
@@ -140,7 +140,7 @@ function VtbCase() {
           <div className="w-full">
             <h1
               className="text-black"
-              style={{ fontWeight: 500, fontSize: "clamp(64px, 11vw, 220px)", lineHeight: 0.8, letterSpacing: "-0.06em" }}
+              style={{ fontWeight: 500, fontSize: "clamp(65px, 11vw, 221px)", lineHeight: 0.8, letterSpacing: "-0.06em" }}
             >
               Инвестиции<br />на языке ленты
             </h1>
@@ -170,7 +170,7 @@ function VtbCase() {
               <div className="md:col-span-8">
                 <p
                   className="text-black/80 font-normal"
-                  style={{ fontSize: "clamp(24px, 2.5vw, 42px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
+                  style={{ fontSize: "clamp(25px, 2.5vw, 43px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
                 >
                   Разработали концепции дизайна публикаций для&nbsp;соцсетей «ВТБ Капитал. Управление инвестициями»&nbsp;— систему рубрик,
                   которая одинаково точно работает в&nbsp;ленте ВКонтакте и&nbsp;в&nbsp;вертикальных сторис.
@@ -183,7 +183,7 @@ function VtbCase() {
                     { v: "1:1 / 9:16", l: "форматы ленты и сторис" },
                   ].map((s, i) => (
                     <div key={i} className="flex flex-col gap-3">
-                      <div style={{ fontWeight: 500, fontSize: "clamp(48px, 5vw, 104px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                      <div style={{ fontWeight: 500, fontSize: "clamp(49px, 5vw, 105px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                         {s.v}
                       </div>
                       <div className="text-black/50 text-sm md:text-base font-medium uppercase tracking-widest leading-tight">{s.l}</div>
@@ -219,7 +219,7 @@ function VtbCase() {
               <ScrollReveal direction="up">
                 <div
                   className="space-y-12 text-black/80"
-                  style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
+                  style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}
                 >
                   <p>
                     «ВТБ Капитал. Управление инвестициями»&nbsp;— инвестиционное подразделение группы ВТБ. Аудитория соцсетей&nbsp;—
@@ -422,7 +422,7 @@ function VtbCase() {
                 <span className="block uppercase text-white/40 mb-10" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>
                   финал
                 </span>
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 88px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 89px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>
                   Выполненные задачи
                 </h2>
               </ScrollReveal>
@@ -447,7 +447,7 @@ function VtbCase() {
           <div className="w-full flex flex-col md:flex-row justify-between items-end gap-20">
             <div className="max-w-4xl">
               <ScrollReveal direction="up">
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
                   Готовы обсудить <br /> ваш проект?
                 </h2>
                 <p className="mt-12 text-black/50 text-2xl max-w-2xl leading-relaxed">

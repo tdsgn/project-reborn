@@ -87,7 +87,7 @@ function DalreftransCase() {
               className="text-black"
               style={{
                 fontWeight: 500,
-                fontSize: "clamp(64px, 11vw, 220px)",
+                fontSize: "clamp(65px, 11vw, 221px)",
                 lineHeight: 0.8,
                 letterSpacing: "-0.06em",
               }}
@@ -122,7 +122,7 @@ function DalreftransCase() {
                       className="relative block overflow-hidden"
                       style={{
                         fontWeight: 500,
-                        fontSize: "clamp(17px, 1.2vw, 20px)",
+                        fontSize: "clamp(18px, 1.2vw, 21px)",
                         lineHeight: 1.1,
                         letterSpacing: "-0.01em",
                       }}
@@ -151,7 +151,7 @@ function DalreftransCase() {
               <div className="md:col-span-8">
                 <p
                   className="text-black/80 font-normal"
-                  style={{ fontSize: "clamp(24px, 2.5vw, 42px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
+                  style={{ fontSize: "clamp(25px, 2.5vw, 43px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}
                 >
                   ООО «Дальрефтранс» входит в транспортную группу FESCO. Крупнейший оператор рефрижераторных контейнерных перевозок в Российской Федерации. Сайт предназначается для привлечения клиентов из России с целью заинтересовать их различными услугами компании. Основная цель нового сайта – улучшить показатели конверсии, а также повысить качество лидов.
                 </p>
@@ -163,7 +163,7 @@ function DalreftransCase() {
                     { v: "FESCO", l: "часть группы" },
                   ].map((s, i) => (
                     <div key={i} className="flex flex-col gap-3">
-                      <div style={{ fontWeight: 500, fontSize: "clamp(64px, 7vw, 140px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+                      <div style={{ fontWeight: 500, fontSize: "clamp(65px, 7vw, 141px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                         {s.v}
                       </div>
                       <div className="text-black/50 text-sm md:text-base font-medium uppercase tracking-widest leading-tight">{s.l}</div>
@@ -195,12 +195,12 @@ function DalreftransCase() {
             <div className="md:col-span-4 sticky top-[120px] self-start z-[20]">
               <ScrollReveal direction="up">
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>этап 1</span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>Аналитика</h2>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>Аналитика</h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8">
               <ScrollReveal direction="up">
-                <p className="mb-20 text-black/90" style={{ fontSize: "clamp(20px, 1.8vw, 32px)", lineHeight: 1.35, letterSpacing: "-0.02em" }}>
+                <p className="mb-20 text-black/90" style={{ fontSize: "clamp(21px, 1.8vw, 33px)", lineHeight: 1.35, letterSpacing: "-0.02em" }}>
                   Мы начали работу с разбора исходного ТЗ, фиксирования требований, а далее пересмотрели структуру сайта. Убрали несколько страниц, и несколько добавили и согласовали. Особое внимание уделили китайской версии сайта и странице контактов.
                 </p>
                 
@@ -265,7 +265,7 @@ function DalreftransCase() {
               <div>
                 <ScrollReveal direction="up">
                   <span className="block uppercase text-black/40" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>этап 2</span>
-                  <h2 className="mt-8 md:w-[80%]" style={{ fontSize: "clamp(56px, 5vw, 96px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Дизайн</h2>
+                  <h2 className="mt-8 md:w-[80%]" style={{ fontSize: "clamp(57px, 5vw, 97px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Дизайн</h2>
                   <div className="w-full md:w-[80%]">
                     <p className="mt-12 text-black/70 text-2xl leading-relaxed max-w-4xl">
                       Для «Дальрефтранса» мы предложили концепцию в светлых тонах с фирменным синим акцентом. Использовали строгие формы для презентабельности, швейцарскую верстку и качественные профильные фотографии.
@@ -360,7 +360,7 @@ function DalreftransCase() {
               <div className="w-full md:w-[64%] mx-auto text-center">
                 <ScrollReveal direction="up">
                   <span className="block uppercase text-black/40" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>этап 3</span>
-                  <h2 className="mt-8 mb-16" style={{ fontSize: "clamp(56px, 5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Разработка</h2>
+                  <h2 className="mt-8 mb-16" style={{ fontSize: "clamp(57px, 5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.03em" }}>Разработка</h2>
                   <p className="text-black/70 text-2xl leading-relaxed mx-auto max-w-3xl">
                     Для разработки мы выбрали 1С-Битрикс, обеспечив интеграцию с FESCO по API и CRM заказчика. Реализовали интерактивные карты, мультиязычность и трекинг контейнеров в реальном времени.
                   </p>
@@ -425,10 +425,10 @@ function DalreftransCase() {
 
               <div className="mt-32 w-full md:w-[80%] mx-auto">
                  <ScrollReveal direction="up">
-                    <h3 className="font-medium tracking-tight" style={{ fontSize: "clamp(32px, 3vw, 56px)", lineHeight: 1.05, letterSpacing: "-0.03em" }}>
+                    <h3 className="font-medium tracking-tight" style={{ fontSize: "clamp(33px, 3vw, 57px)", lineHeight: 1.05, letterSpacing: "-0.03em" }}>
                       Мультиязычность сайта
                     </h3>
-                    <p className="mt-8 max-w-4xl text-black/70" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                    <p className="mt-8 max-w-4xl text-black/70" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                       У&nbsp;компании контент для разных стран отличался, поэтому нужна была возможность редактировать каждую версию независимо от&nbsp;других. В&nbsp;итоге каждая языковая версия сайта в&nbsp;админ. системе редактируется отдельно.
                     </p>
                     <div className="mt-20 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
@@ -450,12 +450,12 @@ function DalreftransCase() {
             <div className="md:col-span-4 sticky top-[120px] self-start z-[20]">
               <ScrollReveal direction="up">
                 <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>этап 4</span>
-                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>Итоги тестирования</h2>
+                <h2 className="mt-8" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>Итоги тестирования</h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-8">
               <ScrollReveal direction="up">
-                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
+                <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45, letterSpacing: "-0.01em" }}>
                   <p>
                     На&nbsp;этом проекте применяли обновленный процесс тестирования и&nbsp;подключили&nbsp;QA уже на&nbsp;этапе аналитики и&nbsp;прототипирования.
                   </p>
@@ -492,7 +492,7 @@ function DalreftransCase() {
             <div className="md:col-span-6">
               <ScrollReveal direction="left">
                 <span className="block uppercase text-white/40 mb-10" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>финал</span>
-                <h2 style={{ fontSize: "clamp(56px, 5vw, 96px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Результат</h2>
+                <h2 style={{ fontSize: "clamp(57px, 5vw, 97px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Результат</h2>
                 <div className="mt-16 space-y-12">
                    {[
                      { t: "Стабильность", d: "Отказоустойчивость системы 99.9% при высоких нагрузках." },
@@ -554,7 +554,7 @@ function DalreftransCase() {
           <div className="w-full flex flex-col md:flex-row justify-between items-end gap-20">
              <div className="max-w-4xl">
                 <ScrollReveal direction="up">
-                  <h2 style={{ fontSize: "clamp(48px, 4.5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
+                  <h2 style={{ fontSize: "clamp(49px, 4.5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
                     Готовы обсудить <br /> ваш проект?
                   </h2>
                   <p className="mt-12 text-black/50 text-2xl max-w-2xl leading-relaxed">

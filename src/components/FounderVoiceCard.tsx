@@ -72,7 +72,7 @@ export function FounderVoiceCard() {
               <span
                 className="text-left text-foreground"
                 style={{
-                  fontSize: "clamp(18px, 1.4vw, 22px)",
+                  fontSize: "clamp(19px, 1.4vw, 23px)",
                   fontWeight: 600,
                   lineHeight: 1.2,
                   letterSpacing: "-0.015em",

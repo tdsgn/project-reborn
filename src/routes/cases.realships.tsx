@@ -146,7 +146,7 @@ function RealShipsCase() {
         {/* INTRO */}
         <section className="px-8 pt-12 pb-24 md:px-12 md:pt-20 md:pb-40">
           <div className="w-full">
-            <h1 className="text-black" style={{ fontWeight: 500, fontSize: "clamp(48px, 9vw, 180px)", lineHeight: 0.85, letterSpacing: "-0.06em" }}>
+            <h1 className="text-black" style={{ fontWeight: 500, fontSize: "clamp(49px, 9vw, 181px)", lineHeight: 0.85, letterSpacing: "-0.06em" }}>
               Настоящие корабли,<br />сделано в Калининграде
             </h1>
 
@@ -170,7 +170,7 @@ function RealShipsCase() {
                     className="relative block overflow-hidden"
                     style={{
                       fontWeight: 500,
-                      fontSize: "clamp(17px, 1.2vw, 20px)",
+                      fontSize: "clamp(18px, 1.2vw, 21px)",
                       lineHeight: 1.1,
                       letterSpacing: "-0.01em",
                     }}
@@ -196,7 +196,7 @@ function RealShipsCase() {
               </div>
 
               <div className="md:col-span-8">
-                <p className="text-black/80 font-normal" style={{ fontSize: "clamp(24px, 2.5vw, 42px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}>
+                <p className="text-black/80 font-normal" style={{ fontSize: "clamp(25px, 2.5vw, 43px)", lineHeight: 1.25, letterSpacing: "-0.03em" }}>
                   Предприятие оснащено самым современным оборудованием, на&nbsp;котором производятся стальные
                   водоизмещающие моторные яхты длиной до&nbsp;17&nbsp;метров. Персонал постоянно проходит обучения
                   и&nbsp;стажировки в&nbsp;Голландии у&nbsp;лучших яхтостроителей&nbsp;— этим обосновано качество
@@ -210,7 +210,7 @@ function RealShipsCase() {
                     { v: "2022", l: "серебро Tagline Awards" },
                   ].map((s, i) => (
                     <div key={i} className="flex flex-col gap-3">
-                      <div style={{ fontWeight: 500, fontSize: "clamp(40px, 5vw, 96px)", lineHeight: 1, letterSpacing: "-0.04em" }}>{s.v}</div>
+                      <div style={{ fontWeight: 500, fontSize: "clamp(41px, 5vw, 97px)", lineHeight: 1, letterSpacing: "-0.04em" }}>{s.v}</div>
                       <div className="text-black/50 text-sm md:text-base font-medium uppercase tracking-widest leading-tight">{s.l}</div>
                     </div>
                   ))}
@@ -236,7 +236,7 @@ function RealShipsCase() {
 
         {/* ABOUT / GOALS */}
         <Stage num="1" title={"Входящие данные\nи цели"} bg>
-          <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+          <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
             <p>
               Проектные и&nbsp;конструкторские компетенции предприятия способствуют не&nbsp;только строительству
               базовых моделей, но&nbsp;и&nbsp;подбору решений, адекватных потребностям клиентов. А&nbsp;локация
@@ -260,7 +260,7 @@ function RealShipsCase() {
 
         {/* AUDIENCE */}
         <Stage num="2" title="Целевая аудитория">
-          <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+          <p className="text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
             Целевую аудиторию сайта составляют в&nbsp;основном состоятельные мужчины&nbsp;— их&nbsp;75%&nbsp;—
             или замужние пары. Согласно данным, интерес к&nbsp;покупке проявляют лица в&nbsp;возрасте
             от&nbsp;40&nbsp;до&nbsp;80&nbsp;лет: либо уже имевшие опыт с&nbsp;яхтами, либо задумывающиеся
@@ -274,7 +274,7 @@ function RealShipsCase() {
 
         {/* AUDIT */}
         <Stage num="3" title={"Аудит прошлого сайта\nи анализ конкурентов"} bg>
-          <p className="text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+          <p className="text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
             Исходя из&nbsp;полученной информации, дизайнеры провели аудит прошлого сайта и&nbsp;анализ конкурентов.
             Во&nbsp;время аудита выявились следующие проблемы:
           </p>
@@ -286,8 +286,8 @@ function RealShipsCase() {
         <section className="px-8 py-40 md:px-12 md:py-64 border-t border-black/10">
           <div className="w-full md:w-[80%] mx-auto space-y-24">
             <ScrollReveal direction="up">
-              <h2 style={{ fontWeight: 500, fontSize: "clamp(40px, 3.6vw, 68px)", lineHeight: 1, letterSpacing: "-0.04em" }}>Стайлборд</h2>
-              <p className="mt-10 text-black/70" style={{ fontSize: "clamp(19px, 1.4vw, 26px)", lineHeight: 1.45 }}>
+              <h2 style={{ fontWeight: 500, fontSize: "clamp(41px, 3.6vw, 69px)", lineHeight: 1, letterSpacing: "-0.04em" }}>Стайлборд</h2>
+              <p className="mt-10 text-black/70" style={{ fontSize: "clamp(20px, 1.4vw, 27px)", lineHeight: 1.45 }}>
                 На&nbsp;основе проведённой аналитической работы собрали стайлборд с&nbsp;предлагаемыми направлениями
                 стиля сайта и&nbsp;получили обратную связь от&nbsp;заказчика.
               </p>
@@ -311,14 +311,14 @@ function RealShipsCase() {
                     >
                       {f.good ? "нравится" : "не нравится"}
                     </span>
-                    <p className="text-black/80" style={{ fontSize: "clamp(18px, 1.3vw, 24px)", lineHeight: 1.4 }}>{f.text}</p>
+                    <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.3vw, 25px)", lineHeight: 1.4 }}>{f.text}</p>
                   </div>
                 ))}
               </div>
             </ScrollReveal>
 
             <ScrollReveal direction="up">
-              <p className="text-black/80 max-w-4xl" style={{ fontSize: "clamp(19px, 1.4vw, 26px)", lineHeight: 1.45 }}>
+              <p className="text-black/80 max-w-4xl" style={{ fontSize: "clamp(20px, 1.4vw, 27px)", lineHeight: 1.45 }}>
                 Одним из&nbsp;важных требований к&nbsp;сайту от&nbsp;заказчика было предусмотреть прелоадер страницы,
                 который бы&nbsp;выглядел как отрисовывающийся при загрузке логотип компании. При разработке главной
                 страницы учли фидбэк и&nbsp;сразу реализовали моушн, чтобы показать заказчику анимацию страницы.
@@ -329,7 +329,7 @@ function RealShipsCase() {
 
         {/* CONCEPT */}
         <Stage num="4" title={"Главная страница\nи концепция"} bg>
-          <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+          <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
             <p>
               На&nbsp;основе обсуждений и&nbsp;комментариев заказчика согласовали структуру и&nbsp;внешний вид главной
               страницы. В&nbsp;стайлборде были предложены шрифты с&nbsp;засечками, однако в&nbsp;дизайне приняли
@@ -356,8 +356,8 @@ function RealShipsCase() {
         <section className="px-8 py-40 md:px-12 md:py-64 border-t border-black/10">
           <div className="w-full md:w-[80%] mx-auto space-y-16">
             <ScrollReveal direction="up">
-              <h2 style={{ fontWeight: 500, fontSize: "clamp(40px, 3.6vw, 68px)", lineHeight: 1, letterSpacing: "-0.04em" }}>UI-kit</h2>
-              <p className="mt-10 max-w-4xl text-black/70" style={{ fontSize: "clamp(19px, 1.4vw, 26px)", lineHeight: 1.45 }}>
+              <h2 style={{ fontWeight: 500, fontSize: "clamp(41px, 3.6vw, 69px)", lineHeight: 1, letterSpacing: "-0.04em" }}>UI-kit</h2>
+              <p className="mt-10 max-w-4xl text-black/70" style={{ fontSize: "clamp(20px, 1.4vw, 27px)", lineHeight: 1.45 }}>
                 В&nbsp;остальном остались верны изначальным предложениям: использовали крупную типографику,
                 широкоформатные фото- и&nbsp;видеоматериалы, простые формы и&nbsp;линии элементов дизайна. Основные
                 моменты по&nbsp;стилистике отобразили в&nbsp;UI-ките.
@@ -381,7 +381,7 @@ function RealShipsCase() {
 
         {/* DEVELOPMENT */}
         <Stage num="5" title="Разработка" bg>
-          <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(20px, 1.6vw, 28px)", lineHeight: 1.45 }}>
+          <div className="space-y-12 text-black/80" style={{ fontSize: "clamp(21px, 1.6vw, 29px)", lineHeight: 1.45 }}>
             <p>
               <strong className="font-medium">Фронтенд.</strong> При разработке сайта использовали стек, подходящий
               для проекта с&nbsp;базовым наполнением, но&nbsp;нетривиальной анимацией: Vue.js, TWIG и&nbsp;Sass.
@@ -399,7 +399,7 @@ function RealShipsCase() {
         <section className="px-8 py-40 md:px-12 md:py-64 border-t border-black/10">
           <div className="w-full md:w-[80%] mx-auto">
             <ScrollReveal direction="up">
-              <h2 className="mb-20" style={{ fontWeight: 500, fontSize: "clamp(40px, 3.6vw, 68px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+              <h2 className="mb-20" style={{ fontWeight: 500, fontSize: "clamp(41px, 3.6vw, 69px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
                 Стек проекта
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20">
@@ -408,7 +408,7 @@ function RealShipsCase() {
                     <span className="block uppercase text-black/40 mb-4" style={{ fontSize: "13px", fontWeight: 500, letterSpacing: "0.2em" }}>
                       {s.title}
                     </span>
-                    <div style={{ fontWeight: 500, fontSize: "clamp(22px, 2vw, 36px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>{s.value}</div>
+                    <div style={{ fontWeight: 500, fontSize: "clamp(23px, 2vw, 37px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>{s.value}</div>
                   </div>
                 ))}
               </div>
@@ -422,7 +422,7 @@ function RealShipsCase() {
             <div className="md:col-span-5">
               <ScrollReveal direction="left">
                 <span className="block uppercase text-white/40 mb-10" style={{ fontSize: "16px", fontWeight: 500, letterSpacing: "0.2em" }}>итоги</span>
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 88px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Результаты</h2>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 89px)", fontWeight: 500, lineHeight: 1, letterSpacing: "-0.04em" }}>Результаты</h2>
               </ScrollReveal>
             </div>
             <div className="md:col-span-7">
@@ -445,7 +445,7 @@ function RealShipsCase() {
           <div className="w-full flex flex-col md:flex-row justify-between items-end gap-20">
             <div className="max-w-4xl">
               <ScrollReveal direction="up">
-                <h2 style={{ fontSize: "clamp(48px, 4.5vw, 84px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
+                <h2 style={{ fontSize: "clamp(49px, 4.5vw, 85px)", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.04em" }}>
                   Готовы обсудить <br /> ваш проект?
                 </h2>
                 <p className="mt-12 text-black/50 text-2xl max-w-2xl leading-relaxed">
@@ -481,7 +481,7 @@ function Stage({ num, title, bg, children }: { num: string; title: string; bg?: 
             <span className="block uppercase text-black/40" style={{ fontSize: "12px", fontWeight: 500, letterSpacing: "0.2em" }}>
               этап {num}
             </span>
-            <h2 className="mt-8 whitespace-pre-line" style={{ fontWeight: 500, fontSize: "clamp(44px, 4vw, 72px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
+            <h2 className="mt-8 whitespace-pre-line" style={{ fontWeight: 500, fontSize: "clamp(45px, 4vw, 73px)", lineHeight: 1, letterSpacing: "-0.04em" }}>
               {title}
             </h2>
           </ScrollReveal>
@@ -512,7 +512,7 @@ function NumberedList({ label, items }: { label: string; items: string[] }) {
             <span className="text-black/30 tabular-nums" style={{ fontSize: "18px", fontWeight: 500, letterSpacing: "0.05em" }}>
               {String(i + 1).padStart(2, "0")}
             </span>
-            <p className="text-black/80" style={{ fontSize: "clamp(18px, 1.3vw, 24px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>{t}</p>
+            <p className="text-black/80" style={{ fontSize: "clamp(19px, 1.3vw, 25px)", lineHeight: 1.4, letterSpacing: "-0.01em" }}>{t}</p>
           </div>
         ))}
       </div>
