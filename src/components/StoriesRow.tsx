@@ -643,9 +643,10 @@ export function StoriesRow() {
         >
           <button
             onClick={close}
-            className="absolute right-5 top-5 z-30 cursor-pointer rounded-full bg-white px-5 py-2 text-[14px] font-medium text-black transition-opacity duration-200 ease-out hover:opacity-80"
+            className="lv-stories-close absolute right-5 top-5 z-30 grid h-11 w-11 cursor-pointer place-items-center rounded-full bg-white/15 text-white backdrop-blur-md transition-opacity duration-200 ease-out hover:opacity-80 md:h-auto md:w-auto md:rounded-full md:bg-white md:px-5 md:py-2 md:text-[14px] md:font-medium md:text-black"
           >
-            Закрыть
+            <svg className="h-5 w-5 md:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M5 5l14 14M19 5L5 19" /></svg>
+            <span className="hidden md:inline">Закрыть</span>
           </button>
 
           {/* Лента: активная сторис по центру, соседние — уменьшенные по бокам */}
@@ -756,7 +757,7 @@ export function StoriesRow() {
                                     setProgress(0);
                                   }
                                 }}
-                                className="absolute inset-0 h-full w-full object-cover"
+                                className="absolute inset-0 h-full w-full object-contain"
                               >
                                 <source src={slide.video.mp4} type="video/mp4" />
                                 {slide.video.webm && <source src={slide.video.webm} type="video/webm" />}
@@ -768,7 +769,7 @@ export function StoriesRow() {
                                 decoding="async"
                                 src={slide.img ?? g.img}
                                 alt={g.title}
-                                className={`absolute inset-0 h-full w-full object-cover ${
+                                className={`absolute inset-0 h-full w-full object-contain ${
                                   !slide.img && g.id === 9 ? "object-[center_0%]" : !slide.img && g.id === 10 ? "object-[center_30%]" : ""
                                 }`}
                                 draggable={false}

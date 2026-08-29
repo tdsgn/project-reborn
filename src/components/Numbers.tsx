@@ -64,7 +64,7 @@ function AwardChip({
           })}
         </div>
         <span
-          className="text-foreground"
+          className="lv-award-count text-foreground"
           style={{
             fontWeight: 500,
             fontSize: "40px",
@@ -102,7 +102,7 @@ export function Numbers() {
           {/* Left — company */}
           <div className="md:border-r md:border-foreground/15 p-8 pt-[100px] pb-20 md:p-12 md:pt-[140px] md:pb-28" data-reveal-stagger="0.1">
             <h2
-              className="mb-20 block text-foreground md:mb-32"
+              className="lv-company-h2 mb-20 block text-foreground md:mb-32"
               style={{
                 fontWeight: 500,
                 fontSize: "clamp(57px, 6.5vw, 113px)",

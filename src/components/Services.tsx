@@ -334,7 +334,7 @@ export function Services() {
                 <div className="md:w-[80%]">
                   {/* 1. Description + Подробнее */}
                   <p
-                    className="text-[#0a0a0a]"
+                    className="lv-svc-lead text-[#0a0a0a]"
                     style={{
                       fontWeight: 500,
                       fontSize: "clamp(19px, 1.35vw, 25px)",

@@ -310,7 +310,7 @@ export function Media() {
                 Мы пишем для крупнейших<br />изданий страны
               </p>
             </div>
-            <div className="flex items-center justify-start gap-3 md:col-span-2 md:justify-end">
+            <div className="hidden items-center justify-start gap-3 md:col-span-2 md:flex md:justify-end">
               <button
                 type="button"
                 onClick={() => scrollByDir(-1)}
