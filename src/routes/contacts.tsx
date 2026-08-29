@@ -794,7 +794,7 @@ function DirectorQuoteSection() {
           >
             <img
               src={ceoPhoto.url}
-              alt="Валерий Пеньков — основатель студии ТМ"
+              alt="Валерий Пеньков — основатель Студии Т"
               loading="lazy"
               width={1024}
               height={1280}

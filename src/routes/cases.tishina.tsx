@@ -22,14 +22,14 @@ import tishinaSImg from "@/assets/cases/tishina/tishina-s-img.asset.json";
 export const Route = createFileRoute("/cases/tishina")({
   head: () => ({
     meta: [
-      { title: "Тишина — платформа закрытого инвест-клуба · Кейс ТМ" },
+      { title: "Тишина — платформа закрытого инвест-клуба · Кейс Студии Т" },
       {
         name: "description",
         content:
           "Как мы собрали цифровую площадку для закрытого сообщества инвесторов «Тишина»: позиционирование, UX без шума, Telegram-бот, интеграция с CRM.",
       },
       { property: "og:title", content: "Тишина — платформа закрытого инвест-клуба" },
-      { property: "og:description", content: "Кейс digital-студии ТМ: закрытая платформа для инвестиционного сообщества «Тишина»." },
+      { property: "og:description", content: "Кейс digital-студии Т: закрытая платформа для инвестиционного сообщества «Тишина»." },
       { property: "og:type", content: "article" },
       { property: "og:url", content: "/cases/tishina" },
     ],

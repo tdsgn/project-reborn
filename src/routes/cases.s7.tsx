@@ -25,13 +25,13 @@ import s7LogoNewAsset from "@/assets/cases/s7/s7-logo-new.asset.json";
 export const Route = createFileRoute("/cases/s7")({
   head: () => ({
     meta: [
-      { title: "S7 Airlines Social Media — Кейс ТМ" },
+      { title: "S7 Airlines Social Media — Кейс Студии Т" },
       {
         name: "description",
         content: "Как мы выстроили визуальную стратегию S7 Airlines для социальных сетей: аналитика, контент-стратегия и 3D-графика.",
       },
       { property: "og:title", content: "S7 Airlines Social Media" },
-      { property: "og:description", content: "Кейс digital-студии ТМ: визуальная экосистема S7 Airlines." },
+      { property: "og:description", content: "Кейс digital-студии Т: визуальная экосистема S7 Airlines." },
       { property: "og:type", content: "article" },
       { property: "og:url", content: "/cases/s7" },
     ],

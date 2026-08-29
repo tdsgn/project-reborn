@@ -21,14 +21,14 @@ import rudnExtra3 from "@/assets/rudn-extra-3.png.asset.json";
 export const Route = createFileRoute("/cases/rudn")({
   head: () => ({
     meta: [
-      { title: "РУДН — цифровая экосистема университета · Кейс ТМ" },
+      { title: "РУДН — цифровая экосистема университета · Кейс Студии Т" },
       {
         name: "description",
         content:
           "Как мы создали библиотеку и личные кабинеты для РУДН: аналитика, CustDev, интеграция с внутренними системами и безопасность.",
       },
       { property: "og:title", content: "РУДН — цифровая экосистема университета" },
-      { property: "og:description", content: "Кейс digital-студии ТМ: масштабная цифровая трансформация для РУДН." },
+      { property: "og:description", content: "Кейс digital-студии Т: масштабная цифровая трансформация для РУДН." },
       { property: "og:type", content: "article" },
       { property: "og:url", content: "/cases/rudn" },
     ],
