@@ -111,7 +111,7 @@ export function Media() {
   return (
     <section
       id="media"
-      className="relative w-full bg-white pt-[15.25rem] pb-24 text-[#0a0a0a] md:pt-[16rem] md:pb-32"
+      className="relative w-full bg-white pt-[10.75rem] pb-[4.2rem] text-[#0a0a0a] md:pt-[16rem] md:pb-32"
     >
       <div className="relative z-10 px-8 md:px-12">
         {/* ————————————— Video + copy — heading above video on the right, left column aligned to same top */}
@@ -283,7 +283,7 @@ export function Media() {
 
         {/* ————————————— Articles */}
 
-        <div className="mt-[180px] md:mt-[17rem]">
+        <div className="mt-[126px] md:mt-[17rem]">
           <div className="mb-14 grid grid-cols-1 items-end gap-10 md:mb-16 md:grid-cols-12 md:gap-16" data-reveal-stagger="0.1">
             <div className="md:col-span-3">
               <h3
