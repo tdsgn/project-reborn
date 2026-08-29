@@ -133,7 +133,7 @@ export function Header() {
       >
         {/* Mobile / tablet layout */}
         <div className="flex h-[60px] items-center justify-between gap-6 px-5 lg:hidden">
-          <a href="/" aria-label="ТМ" className="group/logo inline-block w-fit shrink-0">
+          <a href="/" aria-label="Студия Т — на главную" className="group/logo inline-block w-fit shrink-0">
             <Logo className="h-8 w-auto" />
           </a>
           <button
@@ -154,7 +154,7 @@ export function Header() {
         <div className="relative hidden h-[90px] items-center px-10 lg:block">
           <div className="grid h-full grid-cols-12 items-center gap-16">
             <div className="col-span-5 flex items-center">
-              <a href="/" aria-label="ТМ" className="group/logo inline-block w-fit">
+              <a href="/" aria-label="Студия Т — на главную" className="group/logo inline-block w-fit">
                 <Logo className="h-10 w-auto" />
               </a>
             </div>
