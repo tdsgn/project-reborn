@@ -158,7 +158,7 @@ export function Footer() {
           </div>
 
           {/* 2) Vertical space */}
-          <div className="h-32 md:h-56" />
+          <div className="h-16 md:h-56" />
 
           {/* 3) Big social icons on the left, link columns on the right */}
           <div className="grid gap-12 md:grid-cols-[1.1fr_1fr_1fr] md:gap-12">
@@ -174,7 +174,7 @@ export function Footer() {
               >
                 Соцсети
               </p>
-              <ul className="flex flex-wrap items-center gap-3 md:justify-start">
+              <ul className="flex flex-nowrap items-center gap-2.5 md:gap-3 md:justify-start">
                 {socials.map(({ label, href, Icon }) => (
                   <li key={label}>
                     <a
@@ -182,9 +182,9 @@ export function Footer() {
                       target="_blank"
                       rel="noreferrer"
                       aria-label={label}
-                      className="grid h-16 w-16 place-items-center rounded-full border border-[#0a0a0a] bg-[#0a0a0a] text-white transition-all duration-200 ease-out hover:-translate-y-1 hover:scale-105 hover:bg-transparent hover:text-[#0a0a0a] hover:shadow-[0_14px_34px_rgba(0,0,0,0.18)] md:h-20 md:w-20"
+                      className="grid h-12 w-12 place-items-center rounded-full border border-[#0a0a0a] bg-[#0a0a0a] text-white transition-all duration-200 ease-out hover:-translate-y-1 hover:scale-105 hover:bg-transparent hover:text-[#0a0a0a] hover:shadow-[0_14px_34px_rgba(0,0,0,0.18)] md:h-20 md:w-20"
                     >
-                      <Icon className="h-7 w-7 md:h-8 md:w-8" strokeWidth={1.5} />
+                      <Icon className="h-5 w-5 md:h-8 md:w-8" strokeWidth={1.5} />
                     </a>
                   </li>
                 ))}
