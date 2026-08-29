@@ -112,7 +112,7 @@ const cases: Case[] = [
     cover: CASE_MEDIA.rudn.mp4,
     webm: CASE_MEDIA.rudn.webm,
     poster: CASE_MEDIA.rudn.poster,
-    video: "https://tdsgn.ru/video/odnoy.mp4",
+    video: "/media/698685c8-1f62-4457-90b2-80be64faff65/odnoy.mp4",
     designer: { name: byName("Дмитрий").name, role: captionRole(byName("Дмитрий").role), avatar: byName("Дмитрий").photo },
   },
   {
@@ -167,7 +167,7 @@ const cases: Case[] = [
     cover: CASE_MEDIA.alfacapital.mp4,
     webm: CASE_MEDIA.alfacapital.webm,
     poster: CASE_MEDIA.alfacapital.poster,
-    video: "https://tdsgn.ru/video/odnoy.mp4",
+    video: "/media/698685c8-1f62-4457-90b2-80be64faff65/odnoy.mp4",
     designer: { name: byName("Карина").name, role: captionRole(byName("Карина").role), avatar: byName("Карина").photo },
   },
   {
