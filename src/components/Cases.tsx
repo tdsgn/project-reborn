@@ -243,7 +243,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
             className="lv-cta-circle grid h-[180px] w-[180px] place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[230px] md:w-[230px]"
             style={{
               fontWeight: 400,
-              fontSize: "clamp(16px, 1.28vw, 19px)",
+              fontSize: "clamp(17px, 1.35vw, 20px)",
               lineHeight: 1.2,
               letterSpacing: "-0.02em",
             }}
@@ -278,7 +278,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
           <p
             className="mt-4 max-w-[980px] text-white/65"
             style={{
-              fontSize: "clamp(17px, 1.2vw, 21px)",
+              fontSize: "clamp(18px, 1.3vw, 22px)",
               lineHeight: 1.5,
               letterSpacing: "-0.005em",
             }}
@@ -331,7 +331,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
                 <span
                   className="text-white"
                   style={{
-                    fontSize: "clamp(15px, 1vw, 17px)",
+                    fontSize: "clamp(16px, 1.06vw, 18px)",
                     fontWeight: 600,
                     lineHeight: 1.25,
                     letterSpacing: "-0.015em",
@@ -423,7 +423,7 @@ export function Cases() {
               className="relative block overflow-hidden"
               style={{
                 fontWeight: 500,
-                fontSize: "clamp(16px, 1.1vw, 19px)",
+                fontSize: "clamp(17px, 1.2vw, 20px)",
                 lineHeight: 1.1,
                 letterSpacing: "-0.01em",
               }}

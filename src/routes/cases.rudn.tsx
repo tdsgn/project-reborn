@@ -120,7 +120,7 @@ function RudnCase() {
                       className="relative block overflow-hidden"
                       style={{
                         fontWeight: 500,
-                        fontSize: "clamp(16px, 1.1vw, 19px)",
+                        fontSize: "clamp(17px, 1.2vw, 20px)",
                         lineHeight: 1.1,
                         letterSpacing: "-0.01em",
                       }}
@@ -572,7 +572,7 @@ function RudnCase() {
                 className="relative block overflow-hidden"
                 style={{
                   fontWeight: 500,
-                  fontSize: "clamp(16px, 1.1vw, 19px)",
+                  fontSize: "clamp(17px, 1.2vw, 20px)",
                   lineHeight: 1.1,
                   letterSpacing: "-0.01em",
                 }}

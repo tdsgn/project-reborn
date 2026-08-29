@@ -322,7 +322,7 @@ function VideoTheses() {
                     opacity: p3,
                     transform: `translateX(${(1 - p3) * -8}px)`,
                     fontWeight: 400,
-                    fontSize: "clamp(16px, 1.05vw, 19px)",
+                    fontSize: "clamp(17px, 1.15vw, 20px)",
                     lineHeight: 1.5,
                     letterSpacing: "-0.01em",
                   }}
@@ -393,7 +393,7 @@ function Numbers() {
               className="max-w-[240px] self-end text-right text-foreground/75"
               style={{
                 fontWeight: 400,
-                fontSize: "clamp(15px, 1.1vw, 19px)",
+                fontSize: "clamp(16px, 1.18vw, 20px)",
                 lineHeight: 1.4,
                 letterSpacing: "-0.01em",
               }}
@@ -566,7 +566,7 @@ function Products() {
                 </div>
                 <p
                   className="mt-4 w-[70%] text-white/65"
-                  style={{ fontWeight: 400, fontSize: "clamp(17px, 1.2vw, 21px)", lineHeight: 1.5, letterSpacing: "-0.005em" }}
+                  style={{ fontWeight: 400, fontSize: "clamp(18px, 1.3vw, 22px)", lineHeight: 1.5, letterSpacing: "-0.005em" }}
                 >
                   {p.body}
                 </p>
@@ -779,7 +779,7 @@ function TeamGrid() {
                 className="text-[#8a8a8a]"
                 style={{
                   fontWeight: 400,
-                  fontSize: "clamp(16px, 1.15vw, 20px)",
+                  fontSize: "clamp(17px, 1.22vw, 21px)",
                   letterSpacing: "-0.01em",
                   lineHeight: 1.25,
                 }}
@@ -829,7 +829,7 @@ function TeamGrid() {
                   className="relative block overflow-hidden"
                   style={{
                     fontWeight: 500,
-                    fontSize: "clamp(15px, 1.1vw, 18px)",
+                    fontSize: "clamp(16px, 1.18vw, 19px)",
                     lineHeight: 1.1,
                     letterSpacing: "-0.01em",
                   }}

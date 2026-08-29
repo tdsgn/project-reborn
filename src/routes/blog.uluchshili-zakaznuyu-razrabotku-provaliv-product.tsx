@@ -228,7 +228,7 @@ function ArticlePage() {
               </span>
               <span className="flex flex-col leading-tight text-[#0a0a0a]">
                 <span
-                  style={{ fontSize: "clamp(16px, 1.1vw, 19px)", fontWeight: 500, letterSpacing: "-0.01em" }}
+                  style={{ fontSize: "clamp(17px, 1.2vw, 20px)", fontWeight: 500, letterSpacing: "-0.01em" }}
                 >
                   {AUTHOR.name}
                 </span>

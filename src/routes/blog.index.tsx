@@ -434,7 +434,7 @@ function PostsFeed() {
                       className="lv-cta-circle grid h-32 w-32 place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[180px] md:w-[180px]"
                       style={{
                         fontWeight: 400,
-                        fontSize: "clamp(14px, 1.12vw, 18px)",
+                        fontSize: "clamp(15px, 1.2vw, 19px)",
                         lineHeight: 1.2,
                         letterSpacing: "-0.02em",
                       }}
@@ -490,7 +490,7 @@ function PostsFeed() {
                 <span className="flex min-w-0 flex-1 flex-col leading-tight text-[#0a0a0a]">
                   <span
                     style={{
-                      fontSize: "clamp(16px, 1.1vw, 19px)",
+                      fontSize: "clamp(17px, 1.2vw, 20px)",
                       fontWeight: 500,
                       letterSpacing: "-0.01em",
                     }}
