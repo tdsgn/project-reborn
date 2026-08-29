@@ -364,7 +364,7 @@ export function Header() {
         {/* Close (X) circle — sits on the left edge, half outside the panel */}
         <span
           aria-hidden="true"
-          className="absolute left-0 top-[26px] z-10"
+          className="absolute left-0 top-[26px] z-10 hidden lg:block"
           style={{
             transform: "translateX(calc(-100% - 24px))",
             opacity: open ? 1 : 0,
