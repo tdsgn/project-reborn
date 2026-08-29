@@ -111,7 +111,7 @@ export function Media() {
   return (
     <section
       id="media"
-      className="relative w-full bg-white pt-[10.75rem] pb-[4.2rem] text-[#0a0a0a] md:pt-[16rem] md:pb-32"
+      className="relative w-full bg-white pt-[12rem] pb-[4.2rem] text-[#0a0a0a] md:pt-[16rem] md:pb-32"
     >
       <div className="relative z-10 px-8 md:px-12">
         {/* ————————————— Video + copy — heading above video on the right, left column aligned to same top */}
