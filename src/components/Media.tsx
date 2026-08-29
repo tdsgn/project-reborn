@@ -409,8 +409,8 @@ export function Media() {
                 />
               </div>
 
-              <div className="mt-5 flex w-full items-center gap-4">
-                <span className="block h-20 w-20 shrink-0 overflow-hidden rounded-full ring-1 ring-black/10 md:h-24 md:w-24">
+              <div className="lv-media-author mt-5 flex w-full items-center gap-3 md:gap-4">
+                <span className="block h-14 w-14 shrink-0 overflow-hidden rounded-full ring-1 ring-black/10 md:h-24 md:w-24">
                   <img loading="lazy" decoding="async"
                     src={a.avatar}
                     alt={a.author}
@@ -421,6 +421,7 @@ export function Media() {
 
                 <span className="flex min-w-0 flex-1 flex-col leading-tight text-[#0a0a0a]">
                   <span
+                    className="lv-media-author-name"
                     style={{
                       fontSize: "clamp(18px, 1.2vw, 21px)",
                       fontWeight: 500,
@@ -430,7 +431,7 @@ export function Media() {
                     {a.author}
                   </span>
                   <span
-                    className="mt-1 uppercase text-black/55"
+                    className="lv-media-author-role mt-0.5 uppercase text-black/55 md:mt-1"
                     style={{ fontSize: "11px", fontWeight: 500, letterSpacing: "0.16em" }}
                   >
                     {a.role}
