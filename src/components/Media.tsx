@@ -283,7 +283,7 @@ export function Media() {
 
         {/* ————————————— Articles */}
 
-        <div className="mt-40 md:mt-[17rem]">
+        <div className="mt-[180px] md:mt-[17rem]">
           <div className="mb-14 grid grid-cols-1 items-end gap-10 md:mb-16 md:grid-cols-12 md:gap-16" data-reveal-stagger="0.1">
             <div className="md:col-span-3">
               <h3
