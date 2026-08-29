@@ -39,7 +39,7 @@ function AwardChip({
   const stackWidth = ringSize + offset * (shown - 1);
 
   return (
-    <div className="flex flex-col gap-6 p-8 md:p-10">
+    <div className="lv-award-chip flex flex-col gap-6 p-8 md:p-10">
       <div className="flex items-center gap-5">
         <div
           className="relative shrink-0"
@@ -128,7 +128,7 @@ export function Numbers() {
               Умеем в сложные интеграции, сжатые сроки и прозрачные процессы.
             </p>
 
-            <div className="mt-24 flex justify-end md:mt-32 md:pr-[100px]">
+            <div className="lv-voice-wrap mt-24 flex justify-end md:mt-32 md:pr-[100px]">
               <FounderVoiceCard />
             </div>
           </div>
@@ -138,7 +138,7 @@ export function Numbers() {
             {stats.map((s, i) => (
               <li
                 key={i}
-                className={`relative flex min-h-[320px] items-start justify-between gap-6 px-8 pb-20 pt-20 md:min-h-[380px] md:px-14 md:pb-24 md:pt-24 ${
+                className={`lv-stat-row relative flex min-h-[320px] items-start justify-between gap-6 px-8 pb-20 pt-20 md:min-h-[380px] md:px-14 md:pb-24 md:pt-24 ${
                   i > 0 ? "border-t border-foreground/15" : ""
                 }`}
                 data-reveal-stagger="0.1"
@@ -169,7 +169,7 @@ export function Numbers() {
                 </div>
 
                 <p
-                  className="max-w-[300px] self-end text-right text-foreground/75"
+                  className="lv-stat-caption max-w-[300px] self-end text-right text-foreground/75"
                   style={{
                     fontWeight: 400,
                     fontSize: "clamp(18px, 1.25vw, 23px)",
@@ -200,7 +200,7 @@ export function Numbers() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4" data-reveal-stagger="0.1" data-reveal-wrap="4">
+          <div className="grid grid-cols-1 min-[480px]:grid-cols-2 sm:grid-cols-3 lg:grid-cols-4" data-reveal-stagger="0.1" data-reveal-wrap="4">
             {awards.map((a) => (
               <div key={a.label}>
                 <AwardChip {...a} />

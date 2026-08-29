@@ -290,7 +290,7 @@ export function Services() {
               style={{ height: "var(--svc-row-h)" }}
             >
               <span
-                className="text-black/35"
+                className="hidden text-black/35 md:block"
                 style={{
                   fontSize: "clamp(21px, 1.5vw, 27px)",
                   fontWeight: 400,
@@ -302,7 +302,7 @@ export function Services() {
               </span>
 
               <h3
-                className="min-w-0"
+                className="lv-svc-title min-w-0"
                 style={{
                   fontWeight: 500,
                   fontSize: "clamp(31px, 2.4vw, 45px)",
@@ -327,7 +327,7 @@ export function Services() {
             </div>
 
             {/* Body */}
-            <div className="svc-fadeable px-8 pb-16 md:px-12 md:pb-24">
+            <div className="svc-fadeable lv-svc-body px-8 pb-16 md:px-12 md:pb-24">
               <div className="md:grid md:grid-cols-[80px_minmax(0,1.05fr)_minmax(0,1.35fr)] md:gap-12">
                 <div className="hidden md:block" />
                 <div className="hidden md:block" />

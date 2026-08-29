@@ -76,13 +76,13 @@ export function ParallaxTiles() {
               {row.map((src, j) => (
                 <div
                   key={j}
-                  className="flex-1 overflow-hidden rounded-2xl bg-neutral-100"
+                  className="lv-tile flex-1 overflow-hidden rounded-2xl bg-neutral-100"
                 >
                   <img
                     src={src}
                     alt=""
                     loading="lazy"
-                    className="h-full w-full object-cover"
+                    className="lv-tile-img h-full w-full object-cover"
                   />
                 </div>
               ))}

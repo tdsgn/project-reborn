@@ -21,7 +21,9 @@ export function FounderStory() {
       const reel = document.querySelector<HTMLElement>("[data-showreel]");
       if (!reel) return;
       const rect = reel.getBoundingClientRect();
-      setVisible(rect.top > window.innerHeight * 0.5);
+      // На мобильных прячем карточку, как только шоурил показался снизу.
+      const isMobile = window.innerWidth < 768;
+      setVisible(rect.top > window.innerHeight * (isMobile ? 0.97 : 0.5));
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -99,7 +101,7 @@ export function FounderStory() {
             className="absolute inset-x-3 bottom-3 transition-transform duration-600 ease-out group-hover:-translate-y-1 md:inset-x-5 md:bottom-6"
           >
             <div
-              className="text-[9px] uppercase text-white/70 md:text-[11px]"
+              className="lv-founder-kicker text-[9px] uppercase text-white/70 md:text-[11px]"
               style={{ fontWeight: 500, letterSpacing: "0.16em" }}
             >
               Слово учредителя

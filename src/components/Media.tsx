@@ -153,7 +153,7 @@ export function Media() {
                 href="https://youtube.com/@odnoynogoy"
                 target="_blank"
                 rel="noreferrer"
-                className="group/allep relative mt-[200px] inline-flex w-fit items-center gap-4 overflow-hidden rounded-full border border-black/25 py-4 pl-7 pr-3 text-[#0a0a0a] transition-colors hover:border-[#0a0a0a] hover:bg-[#0a0a0a] hover:text-white"
+                className="lv-allep group/allep relative mt-[200px] inline-flex w-fit items-center gap-4 overflow-hidden rounded-full border border-black/25 py-4 pl-7 pr-3 text-[#0a0a0a] transition-colors hover:border-[#0a0a0a] hover:bg-[#0a0a0a] hover:text-white"
                 style={{ fontSize: "clamp(18px, 1.2vw, 21px)", fontWeight: 500, letterSpacing: "-0.01em" }}
               >
                 <span className="relative block overflow-hidden">
@@ -265,7 +265,7 @@ export function Media() {
               </span>
 
               <span
-                className="pointer-events-none absolute left-1/2 top-1/2 grid -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white/12 backdrop-blur-md ring-1 ring-white/40 transition-transform duration-500 group-hover:scale-105"
+                className="lv-podcast-play pointer-events-none absolute left-1/2 top-1/2 grid -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white/12 backdrop-blur-md ring-1 ring-white/40 transition-transform duration-500 group-hover:scale-105"
                 style={{ height: "clamp(145px, 16vw, 231px)", width: "clamp(145px, 16vw, 231px)" }}
               >
                 <Play

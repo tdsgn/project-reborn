@@ -70,7 +70,7 @@ export function Footer() {
           filter: "saturate(1.05)",
         }}
       />
-      <div className="w-full px-[32px] pb-[32px] pt-[40vh] md:px-[40px] md:pb-[40px] md:pt-[40vh]">
+      <div className="w-full px-0 pb-0 pt-[90px] md:px-[40px] md:pb-[40px] md:pt-[40vh]">
         <footer className="relative w-full overflow-hidden bg-white text-[#0a0a0a]">
 
 
@@ -94,7 +94,7 @@ export function Footer() {
               <button
                 type="button"
                 onClick={copy}
-                className="mt-4 inline-flex items-center gap-2 text-black/50 transition-colors hover:text-[#0a0a0a]"
+                className="mt-4 hidden items-center gap-2 text-black/50 transition-colors hover:text-[#0a0a0a] md:inline-flex"
                 style={{
                   fontSize: "12px",
                   fontWeight: 500,
@@ -107,7 +107,7 @@ export function Footer() {
               </button>
 
               {/* Messenger buttons — thinner + longer, nav-flip style (same label on hover) */}
-              <div className="mt-10 flex flex-wrap items-center gap-4">
+              <div className="mt-10 flex flex-nowrap items-center gap-3 md:gap-4">
                 {contacts.map(({ label, value, href, Icon }) => (
                   <a
                     key={label}
@@ -115,7 +115,7 @@ export function Footer() {
                     target="_blank"
                     rel="noreferrer"
                     aria-label={`${label} ${value}`}
-                    className="group/more relative inline-flex items-center gap-8 overflow-hidden rounded-full border border-black/25 py-2 pl-10 pr-2 text-[#0a0a0a] transition-colors hover:border-[#0a0a0a] hover:bg-[#0a0a0a] hover:text-white md:py-2.5 md:pl-14 md:pr-2.5"
+                    className="lv-contact-pill group/more relative inline-flex items-center gap-8 overflow-hidden rounded-full border border-black/25 py-2 pl-10 pr-2 text-[#0a0a0a] transition-colors hover:border-[#0a0a0a] hover:bg-[#0a0a0a] hover:text-white md:py-2.5 md:pl-14 md:pr-2.5"
                   >
                     <span
                       className="relative block overflow-hidden"
@@ -158,7 +158,7 @@ export function Footer() {
           </div>
 
           {/* 2) Vertical space */}
-          <div className="h-32 md:h-56" />
+          <div className="h-16 md:h-56" />
 
           {/* 3) Big social icons on the left, link columns on the right */}
           <div className="grid gap-12 md:grid-cols-[1.1fr_1fr_1fr] md:gap-12">
@@ -174,7 +174,7 @@ export function Footer() {
               >
                 Соцсети
               </p>
-              <ul className="flex flex-wrap items-center gap-3 md:justify-start">
+              <ul className="flex flex-nowrap items-center gap-2.5 md:gap-3 md:justify-start">
                 {socials.map(({ label, href, Icon }) => (
                   <li key={label}>
                     <a
@@ -182,9 +182,9 @@ export function Footer() {
                       target="_blank"
                       rel="noreferrer"
                       aria-label={label}
-                      className="grid h-16 w-16 place-items-center rounded-full border border-[#0a0a0a] bg-[#0a0a0a] text-white transition-all duration-200 ease-out hover:-translate-y-1 hover:scale-105 hover:bg-transparent hover:text-[#0a0a0a] hover:shadow-[0_14px_34px_rgba(0,0,0,0.18)] md:h-20 md:w-20"
+                      className="grid h-12 w-12 place-items-center rounded-full border border-[#0a0a0a] bg-[#0a0a0a] text-white transition-all duration-200 ease-out hover:-translate-y-1 hover:scale-105 hover:bg-transparent hover:text-[#0a0a0a] hover:shadow-[0_14px_34px_rgba(0,0,0,0.18)] md:h-20 md:w-20"
                     >
-                      <Icon className="h-7 w-7 md:h-8 md:w-8" strokeWidth={1.5} />
+                      <Icon className="h-5 w-5 md:h-8 md:w-8" strokeWidth={1.5} />
                     </a>
                   </li>
                 ))}
@@ -226,7 +226,7 @@ export function Footer() {
               </ul>
             </div>
 
-            <div className="md:text-right">
+            <div className="hidden md:block md:text-right">
               <p
                 className="mb-4 text-black/40"
                 style={{

@@ -18,7 +18,7 @@ export function FounderVoiceCard() {
       <button
         onClick={() => setOpen(true)}
         aria-label="Анастасия — видео о студии"
-        className="group inline-flex items-stretch gap-6"
+        className="lv-voice-card group inline-flex items-stretch gap-6"
       >
         {/* Left parenthesis */}
         <svg
