@@ -119,53 +119,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
     ],
   }),
-  shellComponent: RootShell,
   component: RootComponent,
   notFoundComponent: NotFoundComponent,
   errorComponent: ErrorComponent,
 });
-
-function RootShell({ children }: { children: ReactNode }) {
-  return (
-    <html lang="ru">
-      <head>
-        <HeadContent />
-        <style
-          dangerouslySetInnerHTML={{
-            __html: `#__preloader_shell{position:fixed;inset:0;background:#fff;z-index:2147483647;pointer-events:auto}`,
-          }}
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `try{if(sessionStorage.getItem('tm_preloader_shown_v1')){document.documentElement.setAttribute('data-preloaded','1');}}catch(e){}`,
-          }}
-        />
-        <style
-          dangerouslySetInnerHTML={{
-            __html: `html[data-preloaded="1"] #__preloader_shell{display:none!important}`,
-          }}
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `try{var r=localStorage.getItem('lv-stories-viewed')||sessionStorage.getItem('lv-stories-viewed')||'{}';var v=JSON.parse(r);var c='';for(var k in v){for(var i=0;i<v[k];i++){c+='circle[data-story="'+k+'"][data-seg="'+i+'"]{stroke:#E0E0E0!important}';}}if(c){var s=document.createElement('style');s.id='__stories_viewed';s.textContent=c;document.head.appendChild(s);}}catch(e){}`,
-          }}
-        />
-
-      </head>
-      <body>
-        <div id="__preloader_shell" aria-hidden="true" />
-        {children}
-        <Scripts />
-      </body>
-    </html>
-  );
-}
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
   return (
     <QueryClientProvider client={queryClient}>
+      <HeadContent />
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <div id="page-root">
         <Outlet />
@@ -173,8 +137,6 @@ function RootComponent() {
       <PageTransition />
       <SitePreloader />
       <ScrollAnimations />
-
-
     </QueryClientProvider>
   );
 }
