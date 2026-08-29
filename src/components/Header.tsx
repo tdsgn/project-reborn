@@ -389,8 +389,8 @@ export function Header() {
           </button>
         </span>
 
-        {/* Top-right "Связаться" pill button */}
-        <div className="flex items-center justify-end px-10 pt-[34px]">
+        {/* Top-right: close button (mobile) / "Связаться" pill (desktop) */}
+        <div className="flex items-center justify-end px-5 pt-[18px] lg:px-10 lg:pt-[34px]">
           <span
             style={{
               opacity: open ? 1 : 0,
@@ -398,10 +398,19 @@ export function Header() {
               transitionDelay: open ? "300ms" : "0ms",
             }}
           >
+            <button
+              onClick={() => setOpen(false)}
+              aria-label="Закрыть"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-border bg-background text-foreground transition-colors duration-300 ease-out hover:border-foreground hover:bg-foreground hover:text-background lg:hidden"
+            >
+              <svg width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round">
+                <path d="M1 1l12 12M13 1L1 13" />
+              </svg>
+            </button>
             <a
               href="/contacts"
               onClick={() => setOpen(false)}
-              className="group/contact inline-flex cursor-pointer items-center gap-3 overflow-hidden rounded-full border border-foreground bg-foreground px-5 py-2.5 uppercase text-background transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-transparent hover:text-foreground hover:shadow-[0_10px_26px_rgba(0,0,0,0.18)]"
+              className="group/contact hidden cursor-pointer items-center gap-3 overflow-hidden rounded-full border border-foreground bg-foreground px-5 py-2.5 uppercase text-background transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-transparent hover:text-foreground hover:shadow-[0_10px_26px_rgba(0,0,0,0.18)] lg:inline-flex"
               style={{
                 fontSize: "12px",
                 fontWeight: 500,
