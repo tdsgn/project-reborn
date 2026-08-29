@@ -1,5 +1,7 @@
-import ceoPhoto from "@/assets/ceo-penkov.jpg.asset.json";
+import { byName } from "@/data/team";
 import { useState } from "react";
+
+const speaker = byName("Анастасия");
 import { Play, X, Video } from "lucide-react";
 
 /**
