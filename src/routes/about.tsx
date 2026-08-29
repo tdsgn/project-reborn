@@ -183,7 +183,7 @@ function AboutIntro() {
           <div className="mt-14 grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-16 md:mt-20">
             <p
               className="text-foreground/75"
-              style={{ fontWeight: 400, fontSize: "18px", lineHeight: 1.5, letterSpacing: "-0.01em" }}
+              style={{ fontWeight: 400, fontSize: "19px", lineHeight: 1.5, letterSpacing: "-0.01em" }}
             >
               Работаем с крупным, средним бизнесом и небольшими компаниями — от банков и авиакомпаний
               до IT-дистрибуторов, промышленных корпораций и небольших, уютных компаний. Разрабатываем сайты, сервисы,
@@ -191,7 +191,7 @@ function AboutIntro() {
             </p>
             <p
               className="text-foreground/75"
-              style={{ fontWeight: 400, fontSize: "18px", lineHeight: 1.5, letterSpacing: "-0.01em" }}
+              style={{ fontWeight: 400, fontSize: "19px", lineHeight: 1.5, letterSpacing: "-0.01em" }}
             >
               Ведём соцсети, запускаем performance-кампании и делаем видеопродакшн с использованием
               AI. Умеем в сложные интеграции, сжатые сроки и прозрачные процессы — так же честно,
@@ -503,7 +503,7 @@ function Products() {
 
           <p
             className="max-w-[560px] text-white/60"
-            style={{ fontWeight: 400, fontSize: "20px", lineHeight: 1.4, letterSpacing: "-0.015em" }}
+            style={{ fontWeight: 400, fontSize: "21px", lineHeight: 1.4, letterSpacing: "-0.015em" }}
           >
             Помимо клиентских проектов, развиваем собственные продукты — там применяем всё, что
             узнали за 17 лет: от продуктового дизайна до бизнес-моделей и роста команды.
@@ -633,7 +633,7 @@ function Industries() {
           </h2>
           <p
             className="mt-8 max-w-[380px] text-[#666]"
-            style={{ fontWeight: 400, fontSize: "17px", lineHeight: 1.45, letterSpacing: "-0.01em" }}
+            style={{ fontWeight: 400, fontSize: "18px", lineHeight: 1.45, letterSpacing: "-0.01em" }}
           >
             Работаем с любым масштабом бизнеса, но в перечисленных отраслях у нас особенно
             большой опыт и хорошая база аналитических отчётов.
@@ -912,7 +912,7 @@ function LifeInside() {
         <div className="md:col-span-7">
           <p
             className="max-w-[540px] text-[#666]"
-            style={{ fontWeight: 400, fontSize: "20px", lineHeight: 1.4, letterSpacing: "-0.015em" }}
+            style={{ fontWeight: 400, fontSize: "21px", lineHeight: 1.4, letterSpacing: "-0.015em" }}
           >
             Корпоративы у костра, поездки на озеро, кальяны и песни под гитару, внутренние
             хакатоны и школьные выпускные. Смотрим, как выглядит студия по будням и в неформальной

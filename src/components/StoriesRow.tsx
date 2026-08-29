@@ -188,7 +188,7 @@ const STORIES: StoryGroup[] = [
 
 const SLIDE_MS = 5000;
 const VIEWED_KEY = "lv-stories-viewed";
-const RING = 106; // px, внешний диаметр кольца (-5%)
+const RING = 106; // px, базовый диаметр кольца (переопределяется через --lv-ring)
 const STROKE = 3; // жирность обводки
 const PAD = 4; // отступ между обводкой и фото
 const VIEWED_STROKE = "#E0E0E0"; // светлый серый как на ochen.digital
@@ -555,7 +555,7 @@ export function StoriesRow() {
             >
               <span
                 className="relative block"
-                style={{ width: RING, height: RING }}
+                style={{ width: "var(--lv-ring, 106px)", height: "var(--lv-ring, 106px)" }}
               >
                 <svg viewBox="0 0 100 100" className="absolute inset-0 h-full w-full -rotate-90">
                   <defs>
@@ -603,7 +603,7 @@ export function StoriesRow() {
 
               <span
                 className="lv-story-cap max-w-[96px] truncate text-center text-foreground"
-                style={{ fontSize: "14px", fontWeight: 400, letterSpacing: "-0.025em" }}
+                style={{ fontSize: "15px", fontWeight: 400, letterSpacing: "-0.025em" }}
               >
                 {s.title}
               </span>
