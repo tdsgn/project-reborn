@@ -14,7 +14,6 @@ const articles = POSTS.slice(0, 4).map((p) => ({
   avatar: p.author.avatar,
   cover: p.image,
   title: p.title,
-  date: p.date,
   tag: p.tags[0] ?? "",
   href: p.slug ? `/blog/${p.slug}` : p.href,
   internal: Boolean(p.slug),
@@ -374,16 +373,10 @@ export function Media() {
                 >
                   {a.tag}
                 </span>
-                <span
-                  className="absolute right-4 top-4 rounded-full bg-white px-3.5 py-1.5 uppercase text-[#0a0a0a]"
-                  style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.06em" }}
-                >
-                  {a.date}
-                </span>
 
                 <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/55 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
                   <span
-                    className="grid h-32 w-32 place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[180px] md:w-[180px]"
+                    className="lv-cta-circle grid h-32 w-32 place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[180px] md:w-[180px]"
                     style={{
                       fontWeight: 400,
                       fontSize: "clamp(14px, 1.12vw, 18px)",
@@ -419,7 +412,7 @@ export function Media() {
 
               <div className="mt-5 flex w-full items-center gap-4">
                 <span className="block h-20 w-20 shrink-0 overflow-hidden rounded-full ring-1 ring-black/10 md:h-24 md:w-24">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={a.avatar}
                     alt={a.author}
                     draggable={false}

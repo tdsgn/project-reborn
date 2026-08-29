@@ -14,15 +14,17 @@ export const Route = createFileRoute("/blog/$slug")({
     const content = ARTICLE_CONTENT[params.slug];
     const title = post?.title ?? content?.title ?? "Статья";
     const description =
-      content?.lede || post?.excerpt || "Блог digital-агентства ТМ.";
+      content?.lede || post?.excerpt || "Медиа digital-агентства Студия Т.";
     return {
       meta: [
-        { title: `${title} — Блог ТМ` },
+        { title: `${title} — Медиа Студии Т` },
         { name: "description", content: description.slice(0, 158) },
         { property: "og:title", content: title },
         { property: "og:description", content: description.slice(0, 158) },
         { property: "og:type", content: "article" },
+        { property: "og:url", content: `/blog/${params.slug}` },
       ],
+      links: [{ rel: "canonical", href: `/blog/${params.slug}` }],
     };
   },
   loader: ({ params }) => {
@@ -436,7 +438,7 @@ function ArticlePage() {
             {author ? (
               <div className="mt-12 flex flex-wrap items-center gap-6">
                 <span className="block h-20 w-20 shrink-0 overflow-hidden rounded-full ring-1 ring-black/10 md:h-24 md:w-24">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={author.avatar}
                     alt={author.name}
                     className="h-full w-full object-cover object-[center_18%]"
@@ -464,7 +466,7 @@ function ArticlePage() {
 
             {post?.image ? (
               <div className="mt-14 aspect-[16/9] overflow-hidden rounded-[26px] bg-neutral-200 md:mt-20 md:rounded-[36px]">
-                <img
+                <img loading="lazy" decoding="async"
                   src={post.image}
                   alt={post.title}
                   className="h-full w-full object-cover"

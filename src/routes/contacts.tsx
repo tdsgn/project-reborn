@@ -11,18 +11,20 @@ import directorPortrait from "@/assets/director-portrait.jpg";
 export const Route = createFileRoute("/contacts")({
   head: () => ({
     meta: [
-      { title: "Контакты — ТМ digital-студия" },
+      { title: "Контакты — Студия Т: почта, мессенджеры, офис" },
       {
         name: "description",
         content:
-          "Свяжитесь со студией ТМ: телефоны, email, мессенджеры. Оставьте заявку — обсудим ваш проект.",
+          "Контакты Студии Т: почта mail@tdsgn.ru, Telegram и WhatsApp, схема проезда. Оставьте заявку — обсудим задачу и сроки.",
       },
-      { property: "og:title", content: "Контакты — ТМ digital-студия" },
+      { property: "og:title", content: "Контакты — Студия Т: почта, мессенджеры, офис" },
       {
         property: "og:description",
-        content: "Свяжитесь со студией ТМ. Оставьте заявку — обсудим ваш проект.",
+        content: "Свяжитесь со Студией Т: mail@tdsgn.ru, Telegram, WhatsApp. Обсудим ваш проект.",
       },
+      { property: "og:url", content: "/contacts" },
     ],
+    links: [{ rel: "canonical", href: "/contacts" }],
   }),
   component: ContactsPage,
 });
@@ -792,7 +794,7 @@ function DirectorQuoteSection() {
           >
             <img
               src={ceoPhoto.url}
-              alt="Валерий Пеньков — основатель студии ТМ"
+              alt="Валерий Пеньков — основатель Студии Т"
               loading="lazy"
               width={1024}
               height={1280}

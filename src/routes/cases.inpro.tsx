@@ -37,7 +37,9 @@ export const Route = createFileRoute("/cases/inpro")({
           "Кейс Студии Т: как объяснить сложный enterprise-продукт с жидкостным охлаждением через сайт — 3D, собственные иллюстрации, мультиязычность и быстрый доступ к обратной связи.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/inpro" },
     ],
+    links: [{ rel: "canonical", href: "/cases/inpro" }],
   }),
   component: InproCase,
 });
@@ -114,7 +116,7 @@ function InproCase() {
         {/* TOP PROJECT NAV BAR */}
         <div className="relative flex w-full items-center justify-between px-8 py-12 md:px-12 md:py-20">
           <div className="flex items-center gap-6">
-            <img src={inproLogo.url} alt="Inpro Technologies" className="h-8 w-auto md:h-10" />
+            <img loading="lazy" decoding="async" src={inproLogo.url} alt="Inpro Technologies" className="h-8 w-auto md:h-10" />
             <div className="h-12 w-px bg-black/10 hidden md:block" />
             <span className="hidden md:block text-black/40 uppercase" style={{ fontSize: "13px", letterSpacing: "0.2em" }}>
               Промо-сайт продукта / Hi-tech производство
@@ -129,7 +131,7 @@ function InproCase() {
                   className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white"
                   style={{ zIndex: 10 - idx }}
                 >
-                  <img src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                  <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
                 </div>
               ))}
             </div>
@@ -359,14 +361,14 @@ function InproCase() {
                   { src: dIndustries.url, alt: "Экран отраслей применения с wireframe-иконками" },
                   { src: dMenu.url, alt: "Ховер-состояние меню «О компании» с подразделами" },
                 ].map((s, i) => (
-                  <img key={i} src={s.src} alt={s.alt} className="w-full" />
+                  <img loading="lazy" decoding="async" key={i} src={s.src} alt={s.alt} className="w-full" />
                 ))}
               </div>
             </ScrollReveal>
             <ScrollReveal direction="up">
               <div className="mt-24 grid grid-cols-1 md:grid-cols-2 gap-10">
-                <img src={dProducts.url} alt="Раздел «Наши продукты»: исполнения Liquid Cube OS, DS, CS, SE" className="w-full" />
-                <img src={dCircle.url} alt="Круговая навигация по услугам: проектирование, интеграция, НИОКР, сервис" className="w-full" />
+                <img loading="lazy" decoding="async" src={dProducts.url} alt="Раздел «Наши продукты»: исполнения Liquid Cube OS, DS, CS, SE" className="w-full" />
+                <img loading="lazy" decoding="async" src={dCircle.url} alt="Круговая навигация по услугам: проектирование, интеграция, НИОКР, сервис" className="w-full" />
               </div>
             </ScrollReveal>
           </div>
@@ -390,7 +392,7 @@ function InproCase() {
               </p>
             </ScrollReveal>
             <ScrollReveal direction="up">
-              <img
+              <img loading="lazy" decoding="async"
                 src={inproIcons.url}
                 alt="Иконки и иллюстрации Inpro Technologies: циркуль, спутник, нефтяная вышка, атом, серверная стойка, микроскоп, ЛЭП, робот-манипулятор, шестерни"
                 className="mt-20 w-full"
@@ -477,7 +479,7 @@ function InproCase() {
                   { src: m16.url, alt: "Мобильный раздел отраслей применения" },
                   { src: m17.url, alt: "Мобильная страница отрасли «Электроэнергетика»" },
                 ].map((s, i) => (
-                  <img key={i} src={s.src} alt={s.alt} className="w-full rounded-[18px]" />
+                  <img loading="lazy" decoding="async" key={i} src={s.src} alt={s.alt} className="w-full rounded-[18px]" />
                 ))}
               </div>
             </ScrollReveal>
@@ -618,7 +620,7 @@ function Quote({ name, text }: { name: string; text: string }) {
   return (
     <div className="flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-white p-12 rounded-[40px] border border-black/5">
       <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-        <img src={byName(name).photo} alt={name} className="h-full w-full object-cover object-top scale-110" />
+        <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} className="h-full w-full object-cover object-top scale-110" />
       </div>
       <div className="flex flex-col gap-6">
         <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">«{text}»</p>
@@ -636,7 +638,7 @@ function QuoteDark({ name, text }: { name: string; text: string }) {
   return (
     <div className="flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-white/5 p-12 rounded-[40px] border border-white/10">
       <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white/10 ring-1 ring-white/10">
-        <img src={byName(name).photo} alt={name} className="h-full w-full object-cover object-top scale-110" />
+        <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} className="h-full w-full object-cover object-top scale-110" />
       </div>
       <div className="flex flex-col gap-6">
         <p className="text-xl md:text-2xl font-light italic text-white/80 leading-snug">«{text}»</p>

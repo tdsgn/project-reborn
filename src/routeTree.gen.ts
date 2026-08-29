@@ -9,6 +9,7 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as PreloaderRouteImport } from './routes/preloader'
 import { Route as ContactsRouteImport } from './routes/contacts'
 import { Route as AwardsRouteImport } from './routes/awards'
@@ -34,6 +35,11 @@ import { Route as CasesAlfacapitalRouteImport } from './routes/cases.alfacapital
 import { Route as BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRouteImport } from './routes/blog.uluchshili-zakaznuyu-razrabotku-provaliv-product'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PreloaderRoute = PreloaderRouteImport.update({
   id: '/preloader',
   path: '/preloader',
@@ -162,6 +168,7 @@ export interface FileRoutesByFullPath {
   '/awards': typeof AwardsRoute
   '/contacts': typeof ContactsRoute
   '/preloader': typeof PreloaderRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product': typeof BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute
   '/cases/alfacapital': typeof CasesAlfacapitalRoute
@@ -188,6 +195,7 @@ export interface FileRoutesByTo {
   '/awards': typeof AwardsRoute
   '/contacts': typeof ContactsRoute
   '/preloader': typeof PreloaderRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product': typeof BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute
   '/cases/alfacapital': typeof CasesAlfacapitalRoute
@@ -215,6 +223,7 @@ export interface FileRoutesById {
   '/awards': typeof AwardsRoute
   '/contacts': typeof ContactsRoute
   '/preloader': typeof PreloaderRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product': typeof BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute
   '/cases/alfacapital': typeof CasesAlfacapitalRoute
@@ -243,6 +252,7 @@ export interface FileRouteTypes {
     | '/awards'
     | '/contacts'
     | '/preloader'
+    | '/sitemap.xml'
     | '/blog/$slug'
     | '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
     | '/cases/alfacapital'
@@ -269,6 +279,7 @@ export interface FileRouteTypes {
     | '/awards'
     | '/contacts'
     | '/preloader'
+    | '/sitemap.xml'
     | '/blog/$slug'
     | '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
     | '/cases/alfacapital'
@@ -295,6 +306,7 @@ export interface FileRouteTypes {
     | '/awards'
     | '/contacts'
     | '/preloader'
+    | '/sitemap.xml'
     | '/blog/$slug'
     | '/blog/uluchshili-zakaznuyu-razrabotku-provaliv-product'
     | '/cases/alfacapital'
@@ -322,6 +334,7 @@ export interface RootRouteChildren {
   AwardsRoute: typeof AwardsRoute
   ContactsRoute: typeof ContactsRoute
   PreloaderRoute: typeof PreloaderRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   BlogSlugRoute: typeof BlogSlugRoute
   BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute: typeof BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute
   CasesAlfacapitalRoute: typeof CasesAlfacapitalRoute
@@ -345,6 +358,13 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/preloader': {
       id: '/preloader'
       path: '/preloader'
@@ -522,6 +542,7 @@ const rootRouteChildren: RootRouteChildren = {
   AwardsRoute: AwardsRoute,
   ContactsRoute: ContactsRoute,
   PreloaderRoute: PreloaderRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
   BlogSlugRoute: BlogSlugRoute,
   BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute:
     BlogUluchshiliZakaznuyuRazrabotkuProvalivProductRoute,

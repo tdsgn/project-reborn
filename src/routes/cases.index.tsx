@@ -32,7 +32,7 @@ function ClientsHorizontalMarquee() {
             key={`${logo.name}-${i}`}
             className="mx-9 flex h-[67px] shrink-0 items-center md:h-[77px]"
           >
-            <img
+            <img loading="lazy" decoding="async"
               src={logo.url}
               alt=""
               draggable={false}
@@ -53,18 +53,20 @@ function ClientsHorizontalMarquee() {
 export const Route = createFileRoute("/cases/")({
   head: () => ({
     meta: [
-      { title: "Кейсы — ТМ digital-студия" },
+      { title: "Кейсы — портфолио Студии Т: сайты, сервисы и мобильные приложения" },
       {
         name: "description",
         content:
-          "Избранные проекты студии ТМ: цифровые продукты, интерфейсы и сервисы для сильных брендов.",
+          "Портфолио Студии Т: сайты, сервисы, мобильные приложения, брендинг, реклама и соцсети. Делаем digital на стыке технологий и креатива с множеством интеграций — за 17 лет помогли ~400 компаниям.",
       },
-      { property: "og:title", content: "Кейсы — ТМ digital-студия" },
+      { property: "og:title", content: "Кейсы — портфолио Студии Т: сайты, сервисы и мобильные приложения" },
       {
         property: "og:description",
-        content: "Избранные проекты студии ТМ для сильных брендов.",
+        content: "Избранные проекты Студии Т: цифровые продукты, интерфейсы и сервисы для сильных брендов.",
       },
+      { property: "og:url", content: "/cases" },
     ],
+    links: [{ rel: "canonical", href: "/cases" }],
   }),
   component: CasesPage,
 });
@@ -460,7 +462,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
             <span className="flex items-center gap-3 py-1">
               <span className="relative block h-[72px] w-[72px] shrink-0 rounded-full border-2 border-black/40 p-[4px] md:h-20 md:w-20">
                 <span className="block h-full w-full overflow-hidden rounded-full">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={c.designer.avatar}
                     alt=""
                     className="h-full w-full object-cover transition-transform duration-500 group-hover/talk:scale-105"

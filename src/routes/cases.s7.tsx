@@ -25,15 +25,17 @@ import s7LogoNewAsset from "@/assets/cases/s7/s7-logo-new.asset.json";
 export const Route = createFileRoute("/cases/s7")({
   head: () => ({
     meta: [
-      { title: "S7 Airlines Social Media — Кейс ТМ" },
+      { title: "S7 Airlines Social Media — Кейс Студии Т" },
       {
         name: "description",
         content: "Как мы выстроили визуальную стратегию S7 Airlines для социальных сетей: аналитика, контент-стратегия и 3D-графика.",
       },
       { property: "og:title", content: "S7 Airlines Social Media" },
-      { property: "og:description", content: "Кейс digital-студии ТМ: визуальная экосистема S7 Airlines." },
+      { property: "og:description", content: "Кейс digital-студии Т: визуальная экосистема S7 Airlines." },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/s7" },
     ],
+    links: [{ rel: "canonical", href: "/cases/s7" }],
   }),
   component: S7Case,
 });
@@ -59,7 +61,7 @@ function S7Case() {
         {/* TOP PROJECT NAV BAR */}
         <div className="relative flex w-full items-center justify-between px-8 py-12 md:px-12 md:py-20">
           <div className="flex items-center gap-6">
-            <img 
+            <img loading="lazy" decoding="async" 
               src={s7LogoNewAsset.url} 
               alt="S7 Airlines" 
               className="h-12 md:h-16 w-auto object-contain"
@@ -70,7 +72,7 @@ function S7Case() {
             <div className="flex items-start -space-x-8 md:-space-x-12">
               {["Ольга", "Мария", "Полина"].map((name, idx) => (
                 <div key={name} className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white" style={{ zIndex: 10 - idx }}>
-                  <img src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                  <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
                 </div>
               ))}
               <div className="relative h-24 w-24 md:h-[156px] md:w-[156px] flex items-center justify-center rounded-full border-[8px] border-white bg-neutral-100 ring-1 ring-black/5 text-black/40 font-medium md:text-4xl" style={{ zIndex: 5 }}>
@@ -149,10 +151,10 @@ function S7Case() {
                 </div>
                 <div className="mt-24 grid grid-cols-1 md:grid-cols-2 gap-12">
                   <div className="w-full">
-                    <img src={s7SpreadAsset.url} alt="S7 Analysis Spread" className="w-full h-auto block" />
+                    <img loading="lazy" decoding="async" src={s7SpreadAsset.url} alt="S7 Analysis Spread" className="w-full h-auto block" />
                   </div>
                   <div className="w-full">
-                    <img src={s7TinkoffAsset.url} alt="S7 Tinkoff Cards" className="w-full h-auto block" />
+                    <img loading="lazy" decoding="async" src={s7TinkoffAsset.url} alt="S7 Tinkoff Cards" className="w-full h-auto block" />
                   </div>
                 </div>
               </ScrollReveal>
@@ -181,8 +183,8 @@ function S7Case() {
                       </div>
                       <div className="md:col-span-7">
                         <div className="flex flex-col gap-12 w-full">
-                           <img src={s7BaliAsset.url} alt="Много зелени 1" className="w-full h-auto block" />
-                           <img src={s7SaleAsset.url} alt="Много зелени 2" className="w-full h-auto block" />
+                           <img loading="lazy" decoding="async" src={s7BaliAsset.url} alt="Много зелени 1" className="w-full h-auto block" />
+                           <img loading="lazy" decoding="async" src={s7SaleAsset.url} alt="Много зелени 2" className="w-full h-auto block" />
                         </div>
                       </div>
                     </div>
@@ -198,8 +200,8 @@ function S7Case() {
                       </div>
                       <div className="md:col-span-7">
                         <div className="flex flex-col gap-12 w-full">
-                           <img src={s7MountainAsset.url} alt="Больше людей 1" className="w-full h-auto block" />
-                           <img src={s7LondonAsset.url} alt="Больше людей 2" className="w-full h-auto block" />
+                           <img loading="lazy" decoding="async" src={s7MountainAsset.url} alt="Больше людей 1" className="w-full h-auto block" />
+                           <img loading="lazy" decoding="async" src={s7LondonAsset.url} alt="Больше людей 2" className="w-full h-auto block" />
                         </div>
                       </div>
                     </div>
@@ -215,8 +217,8 @@ function S7Case() {
                       </div>
                       <div className="md:col-span-7">
                         <div className="flex flex-col gap-12 w-full">
-                           <img src={s7FranceAsset.url} alt="Новые грани 1" className="w-full h-auto block" />
-                           <img src={s7TicketAsset.url} alt="Новые грани 2" className="w-full h-auto block" />
+                           <img loading="lazy" decoding="async" src={s7FranceAsset.url} alt="Новые грани 1" className="w-full h-auto block" />
+                           <img loading="lazy" decoding="async" src={s7TicketAsset.url} alt="Новые грани 2" className="w-full h-auto block" />
                         </div>
                       </div>
                     </div>
@@ -257,7 +259,7 @@ function S7Case() {
               ].map((item, idx) => (
                 <ScrollReveal key={idx} direction="up" delay={idx * 0.1}>
                   <div className="w-full">
-                    <img src={item.image} alt={item.title} className="w-full h-auto block" />
+                    <img loading="lazy" decoding="async" src={item.image} alt={item.title} className="w-full h-auto block" />
                   </div>
                 </ScrollReveal>
               ))}

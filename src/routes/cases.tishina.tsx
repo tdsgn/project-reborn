@@ -22,16 +22,18 @@ import tishinaSImg from "@/assets/cases/tishina/tishina-s-img.asset.json";
 export const Route = createFileRoute("/cases/tishina")({
   head: () => ({
     meta: [
-      { title: "Тишина — платформа закрытого инвест-клуба · Кейс ТМ" },
+      { title: "Тишина — платформа закрытого инвест-клуба · Кейс Студии Т" },
       {
         name: "description",
         content:
           "Как мы собрали цифровую площадку для закрытого сообщества инвесторов «Тишина»: позиционирование, UX без шума, Telegram-бот, интеграция с CRM.",
       },
       { property: "og:title", content: "Тишина — платформа закрытого инвест-клуба" },
-      { property: "og:description", content: "Кейс digital-студии ТМ: закрытая платформа для инвестиционного сообщества «Тишина»." },
+      { property: "og:description", content: "Кейс digital-студии Т: закрытая платформа для инвестиционного сообщества «Тишина»." },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/tishina" },
     ],
+    links: [{ rel: "canonical", href: "/cases/tishina" }],
   }),
   component: TishinaCase,
 });
@@ -57,7 +59,7 @@ function TishinaCase() {
         {/* TOP PROJECT NAV BAR */}
         <div className="relative flex w-full items-center justify-between px-8 py-12 md:px-12 md:py-20">
           <div className="flex items-center gap-6">
-            <img src={tishinaLogo.url} alt="Тишина" className="h-10 md:h-12 w-auto" />
+            <img loading="lazy" decoding="async" src={tishinaLogo.url} alt="Тишина" className="h-10 md:h-12 w-auto" />
             <div className="h-12 w-px bg-black/10 hidden md:block" />
             <span className="text-2xl md:text-3xl font-medium tracking-tight hidden md:block">ИНВЕСТ-КЛУБ</span>
           </div>
@@ -66,7 +68,7 @@ function TishinaCase() {
             <div className="flex items-start -space-x-8 md:-space-x-12">
               {["Дмитрий", "Илья", "Карина", "Алина"].map((name, idx) => (
                 <div key={name} className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white" style={{ zIndex: 10 - idx }}>
-                  <img src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                  <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
                 </div>
               ))}
             </div>
@@ -218,10 +220,10 @@ function TishinaCase() {
                       </div>
                   </div>
                   <div className="md:col-span-8 flex flex-col gap-20">
-                     <ScrollReveal direction="up"><img src={tishina1.url} alt="Design System Architecture" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
-                     <ScrollReveal direction="up"><img src={tishina2.url} alt="Design System" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
-                     <ScrollReveal direction="up"><img src={tishina3.url} alt="Design System" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
-                     <ScrollReveal direction="up"><img src={tishina4.url} alt="Design System" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
+                     <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={tishina1.url} alt="Design System Architecture" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
+                     <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={tishina2.url} alt="Design System" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
+                     <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={tishina3.url} alt="Design System" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
+                     <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={tishina4.url} alt="Design System" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
                   </div>
               </div>
             </div>
@@ -276,7 +278,7 @@ function TishinaCase() {
                 <div className="md:col-span-8 flex flex-col gap-12 relative z-0">
                    <ScrollReveal direction="up" delay={0.2}>
                       <div className="overflow-hidden shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 w-full rounded-[clamp(40px,5.46vw,140px)]">
-                         <img src={tishina5.url} alt="Mobile Adaptation" className="w-full h-full object-cover rounded-[clamp(40px,5.46vw,140px)]" />
+                         <img loading="lazy" decoding="async" src={tishina5.url} alt="Mobile Adaptation" className="w-full h-full object-cover rounded-[clamp(40px,5.46vw,140px)]" />
                       </div>
                    </ScrollReveal>
                 </div>
@@ -325,16 +327,16 @@ function TishinaCase() {
                <ScrollReveal direction="up">
                   <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-12 items-center justify-items-center">
                      <div className="w-full translate-y-12 md:translate-y-20">
-                        <img src={tishina7.url} alt="Mobile View 1" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)]" />
+                        <img loading="lazy" decoding="async" src={tishina7.url} alt="Mobile View 1" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)]" />
                      </div>
                      <div className="w-full -translate-y-12 md:-translate-y-20">
-                        <img src={tishina8.url} alt="Mobile View 2" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)]" />
+                        <img loading="lazy" decoding="async" src={tishina8.url} alt="Mobile View 2" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)]" />
                      </div>
                      <div className="w-full translate-y-12 md:translate-y-20">
-                        <img src={tishina7.url} alt="Mobile View 3" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)]" />
+                        <img loading="lazy" decoding="async" src={tishina7.url} alt="Mobile View 3" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)]" />
                      </div>
                      <div className="w-full -translate-y-12 md:-translate-y-20">
-                        <img src={tishina8.url} alt="Mobile View 4" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)]" />
+                        <img loading="lazy" decoding="async" src={tishina8.url} alt="Mobile View 4" className="w-full h-auto shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[clamp(12px,1.56vw,40px)]" />
                      </div>
                   </div>
                </ScrollReveal>

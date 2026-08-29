@@ -32,7 +32,9 @@ export const Route = createFileRoute("/cases/urban")({
           "Кейс Студии Т: сайт как основной канал привлечения инвесторов и клиентов, чат-бот с автоконсультациями, финмоделями и кейсами.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/urban" },
     ],
+    links: [{ rel: "canonical", href: "/cases/urban" }],
   }),
   component: UrbanCase,
 });
@@ -116,7 +118,7 @@ function UrbanCase() {
                   className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white"
                   style={{ zIndex: 10 - idx }}
                 >
-                  <img src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                  <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
                 </div>
               ))}
             </div>
@@ -236,8 +238,8 @@ function UrbanCase() {
         <section className="px-8 pb-24 md:px-12 md:pb-40">
           <ScrollReveal direction="up">
             <div className="w-full md:w-[80%] mx-auto grid grid-cols-1 gap-12">
-              <img src={hero1.url} alt="Главный экран сайта Urban Development" className="lv-urban-shot-wide w-full" />
-              <img src={hero2.url} alt="Блок услуг компании Urban Development" className="lv-urban-shot-wide w-full" />
+              <img loading="lazy" decoding="async" src={hero1.url} alt="Главный экран сайта Urban Development" className="lv-urban-shot-wide w-full" />
+              <img loading="lazy" decoding="async" src={hero2.url} alt="Блок услуг компании Urban Development" className="lv-urban-shot-wide w-full" />
             </div>
           </ScrollReveal>
         </section>
@@ -347,7 +349,7 @@ function UrbanCase() {
           <ScrollReveal direction="up">
             <div className="mx-auto flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
               <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                <img src={byName("Мария").photo} alt="Мария" className="h-full w-full object-cover object-top scale-110" />
+                <img loading="lazy" decoding="async" src={byName("Мария").photo} alt="Мария" className="h-full w-full object-cover object-top scale-110" />
               </div>
               <div className="flex flex-col gap-6">
                 <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">
@@ -403,9 +405,9 @@ function UrbanCase() {
           <div className="w-full md:w-[80%] mx-auto">
             <ScrollReveal direction="up">
               <div className="grid grid-cols-1 gap-12">
-                <img src={stage1.url} alt="Раздел услуг сайта Urban Development" className="lv-urban-shot-wide w-full" />
-                <img src={stage2.url} alt="Раздел для инвесторов с финансовыми моделями" className="lv-urban-shot-wide w-full" />
-                <img src={stage3.url} alt="Кейсы объектов и результаты реновации" className="lv-urban-shot-wide w-full" />
+                <img loading="lazy" decoding="async" src={stage1.url} alt="Раздел услуг сайта Urban Development" className="lv-urban-shot-wide w-full" />
+                <img loading="lazy" decoding="async" src={stage2.url} alt="Раздел для инвесторов с финансовыми моделями" className="lv-urban-shot-wide w-full" />
+                <img loading="lazy" decoding="async" src={stage3.url} alt="Кейсы объектов и результаты реновации" className="lv-urban-shot-wide w-full" />
               </div>
             </ScrollReveal>
           </div>
@@ -490,10 +492,10 @@ function UrbanCase() {
           <div className="w-full md:w-[80%] mx-auto">
             <ScrollReveal direction="up">
               <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
-                <img src={result1.url} alt="Экран сайта Urban Development: инвестиции" className="lv-urban-shot w-full" />
-                <img src={result2.url} alt="Экран сайта Urban Development: управление объектами" className="lv-urban-shot w-full" />
-                <img src={result3.url} alt="Экран сайта Urban Development: кейсы" className="lv-urban-shot w-full" />
-                <img src={result4.url} alt="Экран сайта Urban Development: чат-бот и заявки" className="lv-urban-shot w-full" />
+                <img loading="lazy" decoding="async" src={result1.url} alt="Экран сайта Urban Development: инвестиции" className="lv-urban-shot w-full" />
+                <img loading="lazy" decoding="async" src={result2.url} alt="Экран сайта Urban Development: управление объектами" className="lv-urban-shot w-full" />
+                <img loading="lazy" decoding="async" src={result3.url} alt="Экран сайта Urban Development: кейсы" className="lv-urban-shot w-full" />
+                <img loading="lazy" decoding="async" src={result4.url} alt="Экран сайта Urban Development: чат-бот и заявки" className="lv-urban-shot w-full" />
               </div>
             </ScrollReveal>
           </div>

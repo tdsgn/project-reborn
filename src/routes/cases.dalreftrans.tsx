@@ -26,16 +26,18 @@ import drt19 from "@/assets/cases/fesco/drt-19.jpg.asset.json";
 export const Route = createFileRoute("/cases/dalreftrans")({
   head: () => ({
     meta: [
-      { title: "Дальрефтранс — корпоративный портал логистики · Кейс ТМ" },
+      { title: "Дальрефтранс — корпоративный портал логистики · Кейс Студии Т" },
       {
         name: "description",
         content:
           "Как мы обновили и масштабировали сайт транспортной компании группы FESCO: аналитика, трекинг грузов и дизайн-система.",
       },
       { property: "og:title", content: "Дальрефтранс — корпоративный портал логистики" },
-      { property: "og:description", content: "Кейс digital-студии ТМ: масштабная реновация портала для Дальрефтранс (FESCO)." },
+      { property: "og:description", content: "Кейс digital-студии Т: масштабная реновация портала для Дальрефтранс (FESCO)." },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/dalreftrans" },
     ],
+    links: [{ rel: "canonical", href: "/cases/dalreftrans" }],
   }),
   component: DalreftransCase,
 });
@@ -61,7 +63,7 @@ function DalreftransCase() {
         {/* TOP PROJECT NAV BAR */}
         <div className="relative flex w-full items-center justify-between px-8 py-12 md:px-12 md:py-20">
           <div className="flex items-center gap-6">
-            <img src="/assets/cases/fesco/fesco-logo.svg" alt="Дальрефтранс" className="h-10 md:h-12 w-auto" />
+            <img loading="lazy" decoding="async" src="/assets/cases/fesco/fesco-logo.svg" alt="Дальрефтранс" className="h-10 md:h-12 w-auto" />
             <div className="h-12 w-px bg-black/10 hidden md:block" />
             <span className="text-2xl md:text-3xl font-medium tracking-tight hidden md:block uppercase">Дальрефтранс</span>
           </div>
@@ -70,7 +72,7 @@ function DalreftransCase() {
               <div className="flex items-start -space-x-8 md:-space-x-12">
                 {["Дмитрий", "Анастасия", "Илья", "Мария"].map((name, idx) => (
                   <div key={name} className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white" style={{ zIndex: 10 - idx }}>
-                    <img src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                    <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
                   </div>
                 ))}
               </div>
@@ -205,7 +207,7 @@ function DalreftransCase() {
                 {/* Analyst Quote */}
                 <div className="mb-32 flex flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%] lg:w-[84%]">
                   <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                    <img 
+                    <img loading="lazy" decoding="async" 
                       src={byName("Мария").photo} 
                       alt="Мария" 
                       className="h-full w-full object-cover object-top scale-110"
@@ -244,7 +246,7 @@ function DalreftransCase() {
             {[1, 2, 3, 4, 5, 6].map((num) => (
               <ScrollReveal key={num} direction="up" delay={num * 0.1}>
                 <div className="group relative overflow-hidden rounded-[20px] md:rounded-[40px] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-all duration-700 hover:scale-[1.02] h-full">
-                  <img 
+                  <img loading="lazy" decoding="async" 
                     src={`/assets/cases/fesco/proto/${num}.png`} 
                     alt={`Прототип ${num}`} 
                     className="w-full h-full object-cover" 
@@ -269,7 +271,7 @@ function DalreftransCase() {
                       Для «Дальрефтранса» мы предложили концепцию в светлых тонах с фирменным синим акцентом. Использовали строгие формы для презентабельности, швейцарскую верстку и качественные профильные фотографии.
                     </p>
                     <div className="mt-20 overflow-hidden w-full rounded-[20px] md:rounded-[40px]">
-                       <img src={designNew.url} alt="Дизайн главной" className="w-full object-cover" />
+                       <img loading="lazy" decoding="async" src={designNew.url} alt="Дизайн главной" className="w-full object-cover" />
                     </div>
                   </div>
                 </ScrollReveal>
@@ -280,7 +282,7 @@ function DalreftransCase() {
                 <ScrollReveal direction="up">
                   <div className="mb-24 flex flex-col md:flex-row gap-12 items-start bg-white p-12 rounded-[40px] border border-black/5 md:w-[60%] lg:w-[84%]">
                     <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                      <img 
+                      <img loading="lazy" decoding="async" 
                         src={byName("Мария").photo} 
                         alt="Мария" 
                         className="h-full w-full object-cover object-top scale-110"
@@ -298,8 +300,8 @@ function DalreftransCase() {
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 mb-32">
-                    <img src={img2.url} alt="Дизайн 8" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
-                    <img src={img3.url} alt="Дизайн 9" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                    <img loading="lazy" decoding="async" src={img2.url} alt="Дизайн 8" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                    <img loading="lazy" decoding="async" src={img3.url} alt="Дизайн 9" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
                   </div>
                 </ScrollReveal>
               </div>
@@ -309,7 +311,7 @@ function DalreftransCase() {
                 <ScrollReveal direction="up">
                   <div className="flex flex-col md:flex-row gap-12 items-start bg-white p-12 rounded-[40px] border border-black/5 md:w-[60%] lg:w-[84%]">
                     <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                      <img 
+                      <img loading="lazy" decoding="async" 
                         src={byName("Мария").photo} 
                         alt="Мария" 
                         className="h-full w-full object-cover object-top scale-110"
@@ -340,10 +342,10 @@ function DalreftransCase() {
                   </div>
                   <div className="md:col-span-8 flex flex-col gap-20 -ml-4 md:-ml-20">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
-                      <ScrollReveal direction="up"><img src={dsLong1.url} alt="Дизайн-система 1" className="w-full shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px] md:rounded-[40px] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
-                      <ScrollReveal direction="up"><img src={dsLong2.url} alt="Дизайн-система 2" className="w-full shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px] md:rounded-[40px] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
-                      <ScrollReveal direction="up"><img src={dsShort1.url} alt="Дизайн-система 3" className="w-full shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px] md:rounded-[40px] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
-                      <ScrollReveal direction="up"><img src={dsShort2.url} alt="Дизайн-система 4" className="w-full shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px] md:rounded-[40px] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
+                      <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={dsLong1.url} alt="Дизайн-система 1" className="w-full shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px] md:rounded-[40px] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
+                      <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={dsLong2.url} alt="Дизайн-система 2" className="w-full shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px] md:rounded-[40px] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
+                      <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={dsShort1.url} alt="Дизайн-система 3" className="w-full shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px] md:rounded-[40px] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
+                      <ScrollReveal direction="up"><img loading="lazy" decoding="async" src={dsShort2.url} alt="Дизайн-система 4" className="w-full shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] rounded-[20px] md:rounded-[40px] transition-transform hover:scale-[1.02] duration-700" /></ScrollReveal>
                     </div>
                   </div>
               </div>
@@ -390,7 +392,7 @@ function DalreftransCase() {
                 <ScrollReveal direction="up">
                   <div className="flex flex-col md:flex-row gap-8 items-start bg-neutral-50 p-10 rounded-[40px] border border-black/5">
                     <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                      <img src={byName("Илья").photo} alt="Илья" className="h-full w-full object-cover object-top scale-110" />
+                      <img loading="lazy" decoding="async" src={byName("Илья").photo} alt="Илья" className="h-full w-full object-cover object-top scale-110" />
                     </div>
                     <div className="flex flex-col gap-4">
                       <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">
@@ -406,7 +408,7 @@ function DalreftransCase() {
                 <ScrollReveal direction="up" delay={0.2}>
                   <div className="flex flex-col md:flex-row gap-8 items-start bg-neutral-50 p-10 rounded-[40px] border border-black/5">
                     <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                      <img src={byName("Карина").photo} alt="Карина" className="h-full w-full object-cover object-top scale-110" />
+                      <img loading="lazy" decoding="async" src={byName("Карина").photo} alt="Карина" className="h-full w-full object-cover object-top scale-110" />
                     </div>
                     <div className="flex flex-col gap-4">
                       <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">
@@ -430,10 +432,10 @@ function DalreftransCase() {
                       У&nbsp;компании контент для разных стран отличался, поэтому нужна была возможность редактировать каждую версию независимо от&nbsp;других. В&nbsp;итоге каждая языковая версия сайта в&nbsp;админ. системе редактируется отдельно.
                     </p>
                     <div className="mt-20 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
-                       <img src={drt13.url} alt="Мультиязычность: английская версия" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
-                       <img src={drt14.url} alt="Мультиязычность: китайская версия" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
-                       <img src={drt15.url} alt="Пункты отправления в админ. системе" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
-                       <img src={drt16.url} alt="Построение маршрута: информационные блоки" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                       <img loading="lazy" decoding="async" src={drt13.url} alt="Мультиязычность: английская версия" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                       <img loading="lazy" decoding="async" src={drt14.url} alt="Мультиязычность: китайская версия" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                       <img loading="lazy" decoding="async" src={drt15.url} alt="Пункты отправления в админ. системе" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
+                       <img loading="lazy" decoding="async" src={drt16.url} alt="Построение маршрута: информационные блоки" className="w-full shadow-lg rounded-[20px] md:rounded-[40px]" />
                     </div>
                  </ScrollReveal>
               </div>
@@ -467,7 +469,7 @@ function DalreftransCase() {
 
                 <div className="mt-20 flex flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%] lg:w-[84%]">
                   <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                    <img src={byName("Александр").photo} alt="Александр" className="h-full w-full object-cover object-top scale-110" />
+                    <img loading="lazy" decoding="async" src={byName("Александр").photo} alt="Александр" className="h-full w-full object-cover object-top scale-110" />
                   </div>
                   <div className="flex flex-col gap-6">
                     <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">
@@ -512,9 +514,9 @@ function DalreftransCase() {
                <ScrollReveal direction="right">
                   <div className="relative z-10 scale-110 md:scale-125">
                      <div className="grid grid-cols-1 gap-8">
-                        <img src={drt18.url} alt="Раздел «Активы»" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
-                        <img src={drt17.url} alt="Страница 404" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
-                        <img src={drt19.url} alt="Страница «Контакты» с интерактивной картой" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
+                        <img loading="lazy" decoding="async" src={drt18.url} alt="Раздел «Активы»" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
+                        <img loading="lazy" decoding="async" src={drt17.url} alt="Страница 404" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
+                        <img loading="lazy" decoding="async" src={drt19.url} alt="Страница «Контакты» с интерактивной картой" className="w-full rounded-[20px] md:rounded-[40px] shadow-2xl" />
                      </div>
 
                   </div>
@@ -530,7 +532,7 @@ function DalreftransCase() {
              <ScrollReveal direction="up">
                 <div className="flex flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%] lg:w-[84%]">
                    <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                      <img src={byName("Валерий").photo} alt="Валерий Пеньков" className="h-full w-full object-cover object-top scale-110" />
+                      <img loading="lazy" decoding="async" src={byName("Валерий").photo} alt="Валерий Пеньков" className="h-full w-full object-cover object-top scale-110" />
                    </div>
                    <div className="flex flex-col gap-6">
                       <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">

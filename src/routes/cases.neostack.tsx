@@ -36,7 +36,9 @@ export const Route = createFileRoute("/cases/neostack")({
           "Кейс Студии Т: сайт для компании, которая разрабатывает геоинформационное ПО. Две языковые версии, крупная типографика, кастомные лэйауты и анимация.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/neostack" },
     ],
+    links: [{ rel: "canonical", href: "/cases/neostack" }],
   }),
   component: NeoStackCase,
 });
@@ -135,7 +137,7 @@ function NeoStackCase() {
                   className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white"
                   style={{ zIndex: 10 - idx }}
                 >
-                  <img src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                  <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
                 </div>
               ))}
             </div>
@@ -437,14 +439,14 @@ function NeoStackCase() {
             <ScrollReveal direction="up">
               <div className="grid grid-cols-1 gap-12 md:grid-cols-2 md:gap-16">
                 <div className="space-y-8">
-                  <img src={concept1.url} alt="Концепция «Воздушная» — стайлборд для NeoStack" className="w-full" />
+                  <img loading="lazy" decoding="async" src={concept1.url} alt="Концепция «Воздушная» — стайлборд для NeoStack" className="w-full" />
                   <p className="text-black/70" style={{ fontSize: "clamp(18px, 1.3vw, 24px)", lineHeight: 1.4 }}>
                     В&nbsp;данной концепции предлагали использовать большую типографику, сочные цвета
                     и&nbsp;разбавлять всё это микро-анимациями&nbsp;— интерактивными элементами.
                   </p>
                 </div>
                 <div className="space-y-8">
-                  <img src={concept2.url} alt="Концепция «Объёмная» — стайлборд для NeoStack" className="w-full" />
+                  <img loading="lazy" decoding="async" src={concept2.url} alt="Концепция «Объёмная» — стайлборд для NeoStack" className="w-full" />
                   <p className="text-black/70" style={{ fontSize: "clamp(18px, 1.3vw, 24px)", lineHeight: 1.4 }}>
                     В&nbsp;этой концепции предлагали использовать тени, яркие цвета и&nbsp;их&nbsp;оттенки для создания
                     объёма и&nbsp;гармоничного сочетания. За&nbsp;счёт теней создаём эффект «многослойного» сайта.
@@ -539,9 +541,9 @@ function NeoStackCase() {
           <div className="w-full md:w-[80%] mx-auto">
             <ScrollReveal direction="up">
               <div className="grid grid-cols-1 gap-12">
-                <img src={screen1.url} alt="Блок событий и новостей на сайте NeoStack" className="w-full" />
-                <img src={screen2.url} alt="Блок рейтингов и партнёрских статусов на сайте NeoStack" className="w-full" />
-                <img src={screen3.url} alt="Раздел услуг на сайте NeoStack" className="w-full" />
+                <img loading="lazy" decoding="async" src={screen1.url} alt="Блок событий и новостей на сайте NeoStack" className="w-full" />
+                <img loading="lazy" decoding="async" src={screen2.url} alt="Блок рейтингов и партнёрских статусов на сайте NeoStack" className="w-full" />
+                <img loading="lazy" decoding="async" src={screen3.url} alt="Раздел услуг на сайте NeoStack" className="w-full" />
               </div>
             </ScrollReveal>
           </div>
@@ -619,8 +621,8 @@ function NeoStackCase() {
               </ScrollReveal>
               <ScrollReveal direction="up">
                 <div className="grid grid-cols-1 gap-12 md:grid-cols-[2fr_1fr] items-start">
-                  <img src={frontDesktop.url} alt="Страница вакансии на сайте NeoStack, десктоп" className="w-full" />
-                  <img src={frontMobile.url} alt="Адаптивная версия сайта NeoStack" className="w-full" />
+                  <img loading="lazy" decoding="async" src={frontDesktop.url} alt="Страница вакансии на сайте NeoStack, десктоп" className="w-full" />
+                  <img loading="lazy" decoding="async" src={frontMobile.url} alt="Адаптивная версия сайта NeoStack" className="w-full" />
                 </div>
               </ScrollReveal>
               <ScrollReveal direction="up">
@@ -818,7 +820,7 @@ function Quote({ name, text }: { name: string; role?: string; text: string }) {
   return (
     <div className="flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
       <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-        <img src={byName(name).photo} alt={name} className="h-full w-full object-cover object-top scale-110" />
+        <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} className="h-full w-full object-cover object-top scale-110" />
       </div>
       <div className="flex flex-col gap-6">
         <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">«{text}»</p>

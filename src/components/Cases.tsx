@@ -200,6 +200,7 @@ const CASE_ROUTES: Record<string, string> = {
   neostack: "/cases/neostack",
   realships: "/cases/realships",
   volta: "/cases/volta",
+  axoft: "/cases/axoft",
 };
 
 function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
@@ -239,7 +240,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
         {/* Hover overlay with CTA */}
         <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/55 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
           <span
-            className="grid h-[180px] w-[180px] place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[230px] md:w-[230px]"
+            className="lv-cta-circle grid h-[180px] w-[180px] place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[230px] md:w-[230px]"
             style={{
               fontWeight: 400,
               fontSize: "clamp(16px, 1.28vw, 19px)",
@@ -309,7 +310,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
             <span className="flex items-center gap-3 py-1">
               <span className="relative block h-[72px] w-[72px] shrink-0 rounded-full border-2 border-white/42 p-[4px] md:h-20 md:w-20">
                 <span className="block h-full w-full overflow-hidden rounded-full">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={c.designer.avatar}
                     alt=""
                     className="h-full w-full object-cover transition-transform duration-500 group-hover/talk:scale-105"

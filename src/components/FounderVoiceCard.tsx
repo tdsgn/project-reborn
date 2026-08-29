@@ -35,7 +35,7 @@ export function FounderVoiceCard() {
           {/* Big avatar with play badge at bottom-right */}
           <div className="relative h-32 w-32 shrink-0 rounded-full border-2 border-foreground/42 p-[7px] md:h-40 md:w-40">
             <div className="h-full w-full overflow-hidden rounded-full">
-              <img
+              <img loading="lazy" decoding="async"
                 src={ceoPhoto.url}
                 alt=""
                 className="h-full w-full object-cover object-[center_18%] transition-transform duration-500 group-hover:scale-105"

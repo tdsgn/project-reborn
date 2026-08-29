@@ -46,7 +46,9 @@ export const Route = createFileRoute("/cases/vtb")({
           "Визуальное оформление соцсетей «ВТБ Капитал»: эстетика минимализма. Рубрики, инфографика, адаптации под сторис.",
       },
       { property: "og:type", content: "article" },
+      { property: "og:url", content: "/cases/vtb" },
     ],
+    links: [{ rel: "canonical", href: "/cases/vtb" }],
   }),
   component: VtbCase,
 });
@@ -108,7 +110,7 @@ function VtbCase() {
         {/* TOP PROJECT NAV BAR */}
         <div className="relative flex w-full items-center justify-between px-8 py-12 md:px-12 md:py-20">
           <div className="flex items-center gap-6">
-            <img src={logo.url} alt="ВТБ Капитал. Управление инвестициями" className="h-8 w-auto md:h-11" />
+            <img loading="lazy" decoding="async" src={logo.url} alt="ВТБ Капитал. Управление инвестициями" className="h-8 w-auto md:h-11" />
             <div className="h-12 w-px bg-black/10 hidden md:block" />
             <span className="hidden md:block text-black/40 uppercase" style={{ fontSize: "13px", letterSpacing: "0.2em" }}>
               Дизайн-концепция / Соцсети
@@ -123,7 +125,7 @@ function VtbCase() {
                   className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white"
                   style={{ zIndex: 10 - idx }}
                 >
-                  <img src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                  <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
                 </div>
               ))}
             </div>
@@ -255,13 +257,13 @@ function VtbCase() {
             />
             <ScrollReveal direction="up">
               <div className="mt-20 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
-                <img src={event1.url} alt="Макет рубрики «Событие дня»: кредит «Газпрома» у Mitsubishi UFJ" className="w-full" />
-                <img src={event2.url} alt="Макет рубрики «Событие дня»: IPO ГК «Самолет» на Мосбирже" className="w-full" />
+                <img loading="lazy" decoding="async" src={event1.url} alt="Макет рубрики «Событие дня»: кредит «Газпрома» у Mitsubishi UFJ" className="w-full" />
+                <img loading="lazy" decoding="async" src={event2.url} alt="Макет рубрики «Событие дня»: IPO ГК «Самолет» на Мосбирже" className="w-full" />
               </div>
               <Caption>Пример постов ВК</Caption>
               <div className="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
-                <img src={eventPost1.url} alt="Пост ВКонтакте с макетом «Событие дня» про «Газпром»" className="w-full" />
-                <img src={eventPost2.url} alt="Пост ВКонтакте с макетом «Событие дня» про ГК «Самолет»" className="w-full" />
+                <img loading="lazy" decoding="async" src={eventPost1.url} alt="Пост ВКонтакте с макетом «Событие дня» про «Газпром»" className="w-full" />
+                <img loading="lazy" decoding="async" src={eventPost2.url} alt="Пост ВКонтакте с макетом «Событие дня» про ГК «Самолет»" className="w-full" />
               </div>
             </ScrollReveal>
 
@@ -273,7 +275,7 @@ function VtbCase() {
           <ScrollReveal direction="up">
             <div className="mx-auto flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
               <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                <img src={byName("Дмитрий").photo} alt="Дмитрий" className="h-full w-full object-cover object-top scale-110" />
+                <img loading="lazy" decoding="async" src={byName("Дмитрий").photo} alt="Дмитрий" className="h-full w-full object-cover object-top scale-110" />
               </div>
               <div className="flex flex-col gap-6">
                 <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">
@@ -299,13 +301,13 @@ function VtbCase() {
             />
             <ScrollReveal direction="up">
               <div className="mt-20 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
-                <img src={trade1.url} alt="Имидж рубрики «Торговая идея» с фотографией биржевого терминала" className="w-full" />
-                <img src={trade2.url} alt="Имидж рубрики «Торговая идея» с графиком котировок" className="w-full" />
+                <img loading="lazy" decoding="async" src={trade1.url} alt="Имидж рубрики «Торговая идея» с фотографией биржевого терминала" className="w-full" />
+                <img loading="lazy" decoding="async" src={trade2.url} alt="Имидж рубрики «Торговая идея» с графиком котировок" className="w-full" />
               </div>
               <Caption>Пример непосредственно поста ВК</Caption>
               <div className="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
-                <img src={tradePost.url} alt="Пост ВКонтакте с макетом «Торговая идея»" className="w-full" />
-                <img src={tradePost2.url} alt="Пост ВКонтакте «Торговая идея» с графиком «Северстали»" className="w-full" />
+                <img loading="lazy" decoding="async" src={tradePost.url} alt="Пост ВКонтакте с макетом «Торговая идея»" className="w-full" />
+                <img loading="lazy" decoding="async" src={tradePost2.url} alt="Пост ВКонтакте «Торговая идея» с графиком «Северстали»" className="w-full" />
               </div>
             </ScrollReveal>
 
@@ -322,10 +324,10 @@ function VtbCase() {
             />
             <ScrollReveal direction="up">
               <div className="mt-20 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
-                <img src={book1.url} alt="Макет «Обзор книги» с фирменным синим пятном" className="w-full" />
-                <img src={book2.url} alt="Макет «Обзор книги» на светлом фоне" className="w-full" />
+                <img loading="lazy" decoding="async" src={book1.url} alt="Макет «Обзор книги» с фирменным синим пятном" className="w-full" />
+                <img loading="lazy" decoding="async" src={book2.url} alt="Макет «Обзор книги» на светлом фоне" className="w-full" />
               </div>
-              <img src={book3.url} alt="Вариант макета «Обзор книги» с книгой в перспективе" className="mt-8 md:mt-12 w-full md:w-1/2" />
+              <img loading="lazy" decoding="async" src={book3.url} alt="Вариант макета «Обзор книги» с книгой в перспективе" className="mt-8 md:mt-12 w-full md:w-1/2" />
             </ScrollReveal>
 
           </div>
@@ -341,9 +343,9 @@ function VtbCase() {
             />
             <ScrollReveal direction="up">
               <div className="mt-20 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
-                <img src={num1.url} alt="Макет «Цифра дня» с купюрами и выручкой девелоперов" className="w-full" />
-                <img src={num2.url} alt="Макет «Цифра дня» с фотографией здания" className="w-full" />
-                <img src={num3.url} alt="Типографский макет «Цифра дня» без фотографии" className="w-full" />
+                <img loading="lazy" decoding="async" src={num1.url} alt="Макет «Цифра дня» с купюрами и выручкой девелоперов" className="w-full" />
+                <img loading="lazy" decoding="async" src={num2.url} alt="Макет «Цифра дня» с фотографией здания" className="w-full" />
+                <img loading="lazy" decoding="async" src={num3.url} alt="Типографский макет «Цифра дня» без фотографии" className="w-full" />
               </div>
             </ScrollReveal>
           </div>
@@ -359,9 +361,9 @@ function VtbCase() {
             />
             <ScrollReveal direction="up">
               <div className="mt-20 grid grid-cols-1 gap-8 sm:grid-cols-3 md:gap-12">
-                <img src={story1.url} alt="Сторис ВТБ Капитал: цифра дня с вертикальным имиджем" className="w-full" />
-                <img src={story2.url} alt="Сторис ВТБ Капитал: цифра дня с предметной фотографией" className="w-full" />
-                <img src={story3.url} alt="Сторис ВТБ Капитал: типографический вариант с крупной цифрой" className="w-full" />
+                <img loading="lazy" decoding="async" src={story1.url} alt="Сторис ВТБ Капитал: цифра дня с вертикальным имиджем" className="w-full" />
+                <img loading="lazy" decoding="async" src={story2.url} alt="Сторис ВТБ Капитал: цифра дня с предметной фотографией" className="w-full" />
+                <img loading="lazy" decoding="async" src={story3.url} alt="Сторис ВТБ Капитал: типографический вариант с крупной цифрой" className="w-full" />
               </div>
             </ScrollReveal>
 
@@ -378,10 +380,10 @@ function VtbCase() {
             />
             <ScrollReveal direction="up">
               <div className="mt-20 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-12">
-                <img src={info1.url} alt="Инфографика по объёму инвестиций: плоские пиктограммы" className="w-full" />
-                <img src={info1blob.url} alt="Та же инфографика с мягкими «каплями» подложек под иконками" className="w-full" />
-                <img src={info2.url} alt="Инфографика по отраслям: плоские пиктограммы" className="w-full" />
-                <img src={info2blob.url} alt="Инфографика по отраслям с подложками под иконками" className="w-full" />
+                <img loading="lazy" decoding="async" src={info1.url} alt="Инфографика по объёму инвестиций: плоские пиктограммы" className="w-full" />
+                <img loading="lazy" decoding="async" src={info1blob.url} alt="Та же инфографика с мягкими «каплями» подложек под иконками" className="w-full" />
+                <img loading="lazy" decoding="async" src={info2.url} alt="Инфографика по отраслям: плоские пиктограммы" className="w-full" />
+                <img loading="lazy" decoding="async" src={info2blob.url} alt="Инфографика по отраслям с подложками под иконками" className="w-full" />
               </div>
             </ScrollReveal>
           </div>
@@ -395,7 +397,7 @@ function VtbCase() {
           <ScrollReveal direction="up">
             <div className="mx-auto flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-white p-12 rounded-[40px] border border-black/5">
               <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                <img src={byName("Мария").photo} alt="Мария" className="h-full w-full object-cover object-top scale-110" />
+                <img loading="lazy" decoding="async" src={byName("Мария").photo} alt="Мария" className="h-full w-full object-cover object-top scale-110" />
               </div>
               <div className="flex flex-col gap-6">
                 <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">
