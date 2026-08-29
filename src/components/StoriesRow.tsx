@@ -282,20 +282,44 @@ export function StoriesRow() {
   useEffect(() => {
     if (typeof window === "undefined") return;
     if (groupIdx < 0) return;
+
+    // Порядок важен: сначала текущий кадр, затем оставшиеся кадры этой
+    // сторис, и только потом соседние группы. Грузим по очереди (не более
+    // двух параллельно), чтобы браузер не «размазывал» канал на всё сразу.
     const urls: string[] = [];
-    for (let i = groupIdx - 1; i <= groupIdx + 1; i++) {
-      const g = STORIES[i];
-      if (!g) continue;
-      g.slides.forEach((sl) => {
-        if (sl.img) urls.push(sl.img);
-        if (sl.video?.poster) urls.push(sl.video.poster);
-      });
+    const push = (sl?: Slide) => {
+      if (!sl) return;
+      if (sl.img) urls.push(sl.img);
+      if (sl.video?.poster) urls.push(sl.video.poster);
+    };
+    const cur = STORIES[groupIdx];
+    if (cur) {
+      push(cur.slides[slideIndex]);
+      cur.slides.forEach((sl, i) => i !== slideIndex && push(sl));
     }
-    urls.forEach((u) => {
-      const im = new Image();
-      im.src = u;
+    [groupIdx + 1, groupIdx - 1, groupIdx + 2].forEach((i) => {
+      STORIES[i]?.slides.forEach(push);
     });
-  }, [groupIdx]);
+
+    const queue = urls.filter((u, i) => urls.indexOf(u) === i);
+    let cancelled = false;
+    let cursor = 0;
+    const pump = () => {
+      if (cancelled) return;
+      const u = queue[cursor++];
+      if (!u) return;
+      const im = new Image();
+      im.decoding = "async";
+      im.onload = im.onerror = pump;
+      im.src = u;
+    };
+    pump();
+    pump();
+    return () => {
+      cancelled = true;
+    };
+  }, [groupIdx, slideIndex]);
+
 
 
 
