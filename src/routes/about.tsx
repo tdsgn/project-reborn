@@ -343,7 +343,7 @@ function VideoTheses() {
 function Numbers() {
   return (
     <section className="w-full">
-      <div className="px-6 pt-[100px] md:px-10 md:pt-[140px]">
+      <div className="px-6 pt-[70px] md:px-10 md:pt-[140px]">
         <h2
           className="text-foreground"
           style={{
@@ -361,7 +361,7 @@ function Numbers() {
         {NUMBERS.map((n, i) => (
           <li
             key={i}
-            className={`relative flex min-h-[280px] items-start justify-between gap-6 px-6 pb-16 pt-16 md:min-h-[360px] md:px-10 md:pb-20 md:pt-20
+            className={`about-stat relative flex min-h-[280px] items-start justify-between gap-6 px-6 pb-16 pt-16 md:min-h-[360px] md:px-10 md:pb-20 md:pt-20
               ${i % 3 !== 0 ? "md:border-l md:border-foreground/15" : ""}
               ${i >= 3 ? "border-t border-foreground/15" : ""}`}
           >
@@ -390,7 +390,7 @@ function Numbers() {
               </span>
             </div>
             <p
-              className="max-w-[240px] self-end text-right text-foreground/75"
+              className="about-stat-caption max-w-[240px] self-end text-right text-foreground/75"
               style={{
                 fontWeight: 400,
                 fontSize: "clamp(17px, 1.18vw, 21px)",
@@ -518,7 +518,7 @@ function Products() {
               href={p.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group/card mx-auto flex w-[85%] flex-col"
+              className="group/card flex w-full flex-col md:mx-auto md:w-[85%]"
             >
               <div className="relative aspect-[5/4] w-full overflow-hidden rounded-[22px] bg-neutral-900 md:rounded-[28px]">
                 <CoverVideo
@@ -565,7 +565,7 @@ function Products() {
                   {p.title}
                 </div>
                 <p
-                  className="mt-4 w-[70%] text-white/65"
+                  className="mt-4 w-full text-white/65 md:w-[70%]"
                   style={{ fontWeight: 400, fontSize: "clamp(19px, 1.3vw, 23px)", lineHeight: 1.5, letterSpacing: "-0.005em" }}
                 >
                   {p.body}
@@ -732,7 +732,7 @@ function TeamGrid() {
           <span className="inline-flex items-start gap-4 align-top">
             <span>Команда</span>
             <span
-              className="inline-flex items-center justify-center rounded-full bg-[#eef1f5] px-4 py-2 text-[#6b7280]"
+              className="team-count-pill inline-flex items-center justify-center rounded-full bg-[#eef1f5] px-4 py-2 text-[#6b7280]"
               style={{
                 fontSize: "14px",
                 fontWeight: 400,

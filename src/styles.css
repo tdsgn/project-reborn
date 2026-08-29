@@ -1019,3 +1019,22 @@ html, body {
     letter-spacing: normal !important;
   }
 }
+
+@media (max-width: 767.98px) {
+  /* — о нас: бейдж «58 человек» меньше на 3 пт */
+  .team-count-pill { font-size: 11px !important; }
+
+  /* — о нас: цифры — колонкой, чтобы ничего не вылезало */
+  .about-stat {
+    flex-direction: column !important;
+    min-height: 0 !important;
+    gap: 24px !important;
+    padding-top: 48px !important;
+    padding-bottom: 48px !important;
+  }
+  .about-stat-caption {
+    align-self: flex-start !important;
+    text-align: left !important;
+    max-width: none !important;
+  }
+}
