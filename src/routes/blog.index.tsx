@@ -345,7 +345,7 @@ function AuthorsRow() {
 
 
 // —— Posts feed ————————————————————————————————————————————————
-const POSTS_PAGE = 6;
+const POSTS_PAGE = 4;
 
 function PostsFeed() {
   const [active, setActive] = useState<Category>("Все");
