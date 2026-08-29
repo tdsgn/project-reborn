@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import { Play, X, ArrowUpRight, ArrowDown, Award, Star, Trophy, Sparkles } from "lucide-react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import tishinaHero from "@/assets/cases/tishina-hero.jpg";
+import tishinaHero from "@/assets/cases/tishina-hero.webp";
 
 const LOGOS: Array<{ name: string; url: string }> = CLIENT_LOGOS;
 

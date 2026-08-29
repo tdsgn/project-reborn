@@ -4,8 +4,8 @@ import { Check, Copy } from "lucide-react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import ceoPhoto from "@/assets/ceo-penkov.jpg.asset.json";
-import faceImage from "@/assets/ai-assistant-face.jpg";
-import directorPortrait from "@/assets/director-portrait.jpg";
+import faceImage from "@/assets/ai-assistant-face.webp";
+import directorPortrait from "@/assets/director-portrait.webp";
 
 
 export const Route = createFileRoute("/contacts")({

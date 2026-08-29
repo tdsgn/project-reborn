@@ -58,7 +58,7 @@ function RudnCase() {
         {/* TOP PROJECT NAV BAR (logo + team) */}
         <div className="relative flex w-full items-center justify-between px-8 py-12 md:px-12 md:py-20">
           <div className="flex items-center gap-6">
-            <img loading="lazy" decoding="async" src="/assets/cases/rudn/rudn-logo.png" alt="РУДН" className="h-12 md:h-16 w-auto" />
+            <img loading="lazy" decoding="async" src="/assets/cases/rudn/rudn-logo.webp" alt="РУДН" className="h-12 md:h-16 w-auto" />
             <div className="h-12 w-px bg-black/10 hidden md:block" />
             <span className="text-2xl md:text-3xl font-medium tracking-tight hidden md:block">УНИБЦ РУДН</span>
           </div>
@@ -249,7 +249,7 @@ function RudnCase() {
                     </p>
                     <ScrollReveal direction="up">
                       <div className="mt-20 overflow-hidden shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.01] duration-700 w-full rounded-[20px]">
-                         <img loading="lazy" decoding="async" src="/assets/cases/rudn/analytics.jpg" alt="Проектирование" className="w-full object-cover" />
+                         <img loading="lazy" decoding="async" src="/assets/cases/rudn/analytics.webp" alt="Проектирование" className="w-full object-cover" />
                       </div>
                     </ScrollReveal>
 
@@ -315,7 +315,7 @@ function RudnCase() {
             <div className="w-full md:w-[70%] ml-auto space-y-24">
               <ScrollReveal direction="up">
                 <div className="w-full shadow-[0_40px_100px_rgba(0,0,0,0.6)] rounded-[20px] overflow-hidden">
-                   <img loading="lazy" decoding="async" src="/assets/cases/rudn/cabinet.png" alt="Личный кабинет" className="w-full" />
+                   <img loading="lazy" decoding="async" src="/assets/cases/rudn/cabinet.webp" alt="Личный кабинет" className="w-full" />
                 </div>
               </ScrollReveal>
 
@@ -390,12 +390,12 @@ function RudnCase() {
                   <div className="md:col-span-8 flex flex-col gap-12 relative z-0">
                      <ScrollReveal direction="up" delay={0.2}>
                         <div className="overflow-hidden shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 w-full rounded-[20px]">
-                           <img loading="lazy" decoding="async" src="/assets/cases/rudn/admin1.png" alt="Admin Dashboard" className="w-full object-cover" />
+                           <img loading="lazy" decoding="async" src="/assets/cases/rudn/admin1.webp" alt="Admin Dashboard" className="w-full object-cover" />
                         </div>
                      </ScrollReveal>
                      <ScrollReveal direction="up" delay={0.3}>
                         <div className="overflow-hidden shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 w-full rounded-[20px]">
-                           <img loading="lazy" decoding="async" src="/assets/cases/rudn/admin2.jpg" alt="Content Editor" className="w-full object-cover" />
+                           <img loading="lazy" decoding="async" src="/assets/cases/rudn/admin2.webp" alt="Content Editor" className="w-full object-cover" />
                         </div>
                      </ScrollReveal>
                   </div>
