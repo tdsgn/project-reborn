@@ -246,19 +246,26 @@ const DESIGNERS = ["Дмитрий", "Мария", "Ольга", "Илья", "К
 });
 
 /** Кейсы, у которых остаётся блок с видео и аватаркой автора. */
-const WITH_TALK = new Set(["rudn", "tishina", "urban", "vodabro", "alfacapital", "neostack", "realships", "volta"]);
+const WITH_TALK = new Set(["rudn", "alfacapital"]);
+
+/** Автор видео-рассказа для кейса: РУДН — Анастасия, Альфа-капитал — Валерий. */
+const TALK_AUTHOR: Record<string, string> = { rudn: "Анастасия", alfacapital: "Валерий" };
 
 const ORDERED_RAW = RAW;
 
 const CASES: Case[] = ORDERED_RAW.map((r, i) => {
   const media = CASE_MEDIA[r.id];
+  const authorName = TALK_AUTHOR[r.id];
+  const author = authorName ? byName(authorName) : null;
   return {
     ...r,
     cover: media ? media.mp4 : i % 2 === 0 ? VIDEO_A : VIDEO_B,
     webm: media?.webm,
     poster: media ? media.poster : "",
     video: WITH_TALK.has(r.id) ? TALK_VIDEO : undefined,
-    designer: { ...DESIGNERS[i % DESIGNERS.length] },
+    designer: author
+      ? { name: author.name, role: captionRole(author.role), avatar: author.photo }
+      : { ...DESIGNERS[i % DESIGNERS.length] },
   };
 });
 
