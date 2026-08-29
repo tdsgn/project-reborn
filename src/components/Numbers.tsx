@@ -128,7 +128,7 @@ export function Numbers() {
               Умеем в сложные интеграции, сжатые сроки и прозрачные процессы.
             </p>
 
-            <div className="mt-24 flex justify-end md:mt-32 md:pr-[100px]">
+            <div className="lv-voice-wrap mt-24 flex justify-end md:mt-32 md:pr-[100px]">
               <FounderVoiceCard />
             </div>
           </div>
