@@ -161,6 +161,7 @@ export function SitePreloader() {
       cancelled = true;
       if (raf) cancelAnimationFrame(raf);
       if (timer) clearTimeout(timer);
+      clearTimeout(loadFailsafe);
       window.removeEventListener("load", markLoaded);
       window.removeEventListener("wheel", blockScroll);
       window.removeEventListener("touchmove", blockScroll);
