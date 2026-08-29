@@ -920,6 +920,11 @@ html, body {
   .lv-case-desc.lv-case-desc { font-size: 17px !important; }
   .lv-media-title.lv-media-title { font-size: 19px !important; }
 
+  /* аватар + подпись в медиа-карточках */
+  .lv-media-author .lv-media-author-name { font-size: 15px !important; }
+  .lv-media-author .lv-media-author-role { font-size: 10px !important; }
+  .lv-media-author > span:first-child { width: 48px !important; height: 48px !important; }
+
   /* 10 — награды на обложках кейсов */
   .lv-award-coins { zoom: 0.5; }
 
