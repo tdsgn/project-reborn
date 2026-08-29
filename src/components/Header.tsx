@@ -80,7 +80,7 @@ export function Header() {
   }, []);
 
   const desktopNavTextStyle = {
-    fontSize: "20px",
+    fontSize: "21px",
     fontWeight: 400,
     letterSpacing: "-0.02em",
   } as const;

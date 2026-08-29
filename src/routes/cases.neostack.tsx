@@ -179,7 +179,7 @@ function NeoStackCase() {
                 >
                   <span
                     className="relative block overflow-hidden"
-                    style={{ fontWeight: 500, fontSize: "clamp(16px, 1.1vw, 19px)", lineHeight: 1.1, letterSpacing: "-0.01em" }}
+                    style={{ fontWeight: 500, fontSize: "clamp(17px, 1.2vw, 20px)", lineHeight: 1.1, letterSpacing: "-0.01em" }}
                   >
                     <span className="block transition-transform duration-500 group-hover:-translate-y-full">Открыть сайт</span>
                     <span className="absolute inset-0 block translate-y-full transition-transform duration-500 group-hover:translate-y-0">

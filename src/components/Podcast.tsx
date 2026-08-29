@@ -50,7 +50,7 @@ export function Podcast() {
                 target="_blank"
                 rel="noreferrer"
                 className="group/allep relative mt-[200px] inline-flex w-fit items-center gap-4 overflow-hidden rounded-full border border-black/25 py-4 pl-7 pr-3 text-[#0a0a0a] transition-colors hover:border-[#0a0a0a] hover:bg-[#0a0a0a] hover:text-white"
-                style={{ fontSize: "clamp(16px, 1.1vw, 19px)", fontWeight: 500, letterSpacing: "-0.01em" }}
+                style={{ fontSize: "clamp(17px, 1.2vw, 20px)", fontWeight: 500, letterSpacing: "-0.01em" }}
               >
                 <span className="relative block overflow-hidden">
                   <span className="block transition-transform duration-500 group-hover/allep:-translate-y-full">

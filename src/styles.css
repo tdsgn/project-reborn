@@ -670,8 +670,9 @@ html, body {
   .text-\[12px\],
   .text-\[13px\],
   .text-\[14px\],
-  .text-\[15px\] {
-    font-size: 16px !important;
+  .text-\[15px\],
+  .text-\[16px\] {
+    font-size: 17px !important;
     line-height: 1.35;
   }
 
@@ -681,8 +682,9 @@ html, body {
   [style*="font-size: 12px"],
   [style*="font-size: 13px"],
   [style*="font-size: 14px"],
-  [style*="font-size: 15px"] {
-    font-size: 16px !important;
+  [style*="font-size: 15px"],
+  [style*="font-size: 16px"] {
+    font-size: 17px !important;
   }
 }
 
@@ -692,14 +694,14 @@ html, body {
    the zoom factor to land on real on-screen sizes.
 ------------------------------------------------------------------- */
 @media (max-device-width: 1919.98px) {
-  .lv-story-cap { font-size: 16px !important; line-height: 1.3 !important; }
+  .lv-story-cap { font-size: 18px !important; line-height: 1.3 !important; }
   .lv-footer-baseline, .lv-footer-baseline p, .lv-footer-baseline a { font-size: 16px !important; line-height: 1.35 !important; }
   .lv-case-card { width: 95% !important; }
   .lv-br { display: none !important; }
 }
 
 @media (min-device-width: 768px) and (max-device-width: 1919.98px) {
-  .lv-tiles-grid { width: 118% !important; height: 118% !important; }
+  .lv-tiles-grid { width: 142% !important; height: 142% !important; }
   .lv-client-logo { height: 60px !important; max-width: 195px !important; }
   .lv-media-scroller { gap: 4rem !important; }
 }
@@ -725,7 +727,7 @@ html, body {
 @media (min-device-width: 1920px) {
   .lv-case-card { width: 85% !important; }
   .lv-tiles { height: 90vh !important; }
-  .lv-tiles-grid { width: 150% !important; height: 130% !important; }
+  .lv-tiles-grid { width: 180% !important; height: 156% !important; }
   .lv-client-logo { height: 40px !important; max-width: 130px !important; }
   .lv-media-scroller { gap: 6rem !important; }
   .lv-media-card { width: calc((100vw - 3rem - 12rem) / 2.1) !important; }
@@ -792,4 +794,15 @@ html, body {
     width: 36px;
     height: 36px;
   }
+}
+
+
+/* Диаметр кольца сторис: на ноутбуках крупнее, чтобы не выглядело мелко */
+:root { --lv-ring: 106px; }
+@media (min-device-width: 1024px) and (max-device-width: 1919.98px) {
+  :root { --lv-ring: 132px; }
+  .lv-stories-viewer { --st-h: 88vh; }
+}
+@media (max-width: 767.98px) {
+  :root { --lv-ring: 92px; }
 }

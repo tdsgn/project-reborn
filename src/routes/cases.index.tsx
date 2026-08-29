@@ -362,7 +362,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
             <CoverVideo mp4={c.cover} webm={c.webm} poster={c.poster} className={`absolute inset-0 h-full w-full object-cover transition-transform duration-[1200ms] ease-out will-change-transform group-hover:scale-[1.04] ${c.id === "astralinux" ? "lv-cover-astra" : ""}`} />
             <span className="absolute left-4 top-4 rounded-full bg-black/40 px-3 py-1.5 uppercase text-white backdrop-blur-md ring-1 ring-white/20" style={{ fontSize: "11px", fontWeight: 500, letterSpacing: "0.14em" }}>{c.client}</span>
             <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/55 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
-              <span className="grid h-[180px] w-[180px] place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[230px] md:w-[230px]" style={{ fontWeight: 400, fontSize: "clamp(16px, 1.28vw, 19px)", lineHeight: 1.2, letterSpacing: "-0.02em" }}>
+              <span className="grid h-[180px] w-[180px] place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[230px] md:w-[230px]" style={{ fontWeight: 400, fontSize: "clamp(17px, 1.35vw, 20px)", lineHeight: 1.2, letterSpacing: "-0.02em" }}>
                 <span className="flex flex-col items-center gap-3"><ArrowUpRight className="h-[52px] w-[52px] md:h-16 md:w-16" strokeWidth={1.25} /><span>Смотреть кейс</span></span>
 
               </span>
@@ -431,7 +431,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
           <p
             className="mt-4 max-w-[980px] text-[#0a0a0a]/65"
             style={{
-              fontSize: "clamp(17px, 1.2vw, 21px)",
+              fontSize: "clamp(18px, 1.3vw, 22px)",
               lineHeight: 1.5,
               letterSpacing: "-0.005em",
             }}
@@ -483,7 +483,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
                 <span
                   className="text-[#0a0a0a]"
                   style={{
-                    fontSize: "clamp(15px, 1vw, 17px)",
+                    fontSize: "clamp(16px, 1.06vw, 18px)",
                     fontWeight: 600,
                     lineHeight: 1.25,
                     letterSpacing: "-0.015em",

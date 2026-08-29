@@ -56,7 +56,7 @@ export function ParallaxTiles() {
       aria-hidden="true"
     >
       <div
-        className="lv-tiles-grid absolute left-1/2 top-1/2 flex h-[130%] w-[150%] flex-col gap-4"
+        className="lv-tiles-grid absolute left-1/2 top-1/2 flex h-[156%] w-[180%] flex-col gap-4"
         style={{
           transform: "translate(-50%, -50%) rotate(-8deg)",
           transformOrigin: "center",

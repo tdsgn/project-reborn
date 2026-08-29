@@ -293,7 +293,7 @@ function InproCase() {
                       <div style={{ fontWeight: 500, fontSize: "clamp(24px, 2vw, 36px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
                         {a.t}
                       </div>
-                      <p className="mt-5 text-black/70" style={{ fontSize: "clamp(17px, 1.2vw, 21px)", lineHeight: 1.5 }}>
+                      <p className="mt-5 text-black/70" style={{ fontSize: "clamp(18px, 1.3vw, 22px)", lineHeight: 1.5 }}>
                         {a.d}
                       </p>
                     </div>

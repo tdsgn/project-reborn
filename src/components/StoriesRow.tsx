@@ -188,7 +188,7 @@ const STORIES: StoryGroup[] = [
 
 const SLIDE_MS = 5000;
 const VIEWED_KEY = "lv-stories-viewed";
-const RING = 106; // px, внешний диаметр кольца (-5%)
+const RING = 106; // px, базовый диаметр кольца (переопределяется через --lv-ring)
 const STROKE = 3; // жирность обводки
 const PAD = 4; // отступ между обводкой и фото
 const VIEWED_STROKE = "#E0E0E0"; // светлый серый как на ochen.digital
@@ -282,20 +282,44 @@ export function StoriesRow() {
   useEffect(() => {
     if (typeof window === "undefined") return;
     if (groupIdx < 0) return;
+
+    // Порядок важен: сначала текущий кадр, затем оставшиеся кадры этой
+    // сторис, и только потом соседние группы. Грузим по очереди (не более
+    // двух параллельно), чтобы браузер не «размазывал» канал на всё сразу.
     const urls: string[] = [];
-    for (let i = groupIdx - 1; i <= groupIdx + 1; i++) {
-      const g = STORIES[i];
-      if (!g) continue;
-      g.slides.forEach((sl) => {
-        if (sl.img) urls.push(sl.img);
-        if (sl.video?.poster) urls.push(sl.video.poster);
-      });
+    const push = (sl?: Slide) => {
+      if (!sl) return;
+      if (sl.img) urls.push(sl.img);
+      if (sl.video?.poster) urls.push(sl.video.poster);
+    };
+    const cur = STORIES[groupIdx];
+    if (cur) {
+      push(cur.slides[slideIndex]);
+      cur.slides.forEach((sl, i) => i !== slideIndex && push(sl));
     }
-    urls.forEach((u) => {
-      const im = new Image();
-      im.src = u;
+    [groupIdx + 1, groupIdx - 1, groupIdx + 2].forEach((i) => {
+      STORIES[i]?.slides.forEach(push);
     });
-  }, [groupIdx]);
+
+    const queue = urls.filter((u, i) => urls.indexOf(u) === i);
+    let cancelled = false;
+    let cursor = 0;
+    const pump = () => {
+      if (cancelled) return;
+      const u = queue[cursor++];
+      if (!u) return;
+      const im = new Image();
+      im.decoding = "async";
+      im.onload = im.onerror = pump;
+      im.src = u;
+    };
+    pump();
+    pump();
+    return () => {
+      cancelled = true;
+    };
+  }, [groupIdx, slideIndex]);
+
 
 
 
@@ -555,7 +579,7 @@ export function StoriesRow() {
             >
               <span
                 className="relative block"
-                style={{ width: RING, height: RING }}
+                style={{ width: "var(--lv-ring, 106px)", height: "var(--lv-ring, 106px)" }}
               >
                 <svg viewBox="0 0 100 100" className="absolute inset-0 h-full w-full -rotate-90">
                   <defs>
@@ -602,8 +626,8 @@ export function StoriesRow() {
               </span>
 
               <span
-                className="lv-story-cap max-w-[96px] truncate text-center text-foreground"
-                style={{ fontSize: "14px", fontWeight: 400, letterSpacing: "-0.025em" }}
+                className="lv-story-cap max-w-[132px] truncate text-center text-foreground"
+                style={{ fontSize: "15px", fontWeight: 400, letterSpacing: "-0.025em" }}
               >
                 {s.title}
               </span>
@@ -723,7 +747,7 @@ export function StoriesRow() {
                                     }
                                   }
                                 }}
-                                preload="auto"
+                                preload={isCurrent && active ? "auto" : "none"}
                                 playsInline
                                 onLoadedMetadata={(e) => {
                                   // Принудительно триггерим обновление эффекта автопрокрутки 
@@ -738,7 +762,10 @@ export function StoriesRow() {
                                 {slide.video.webm && <source src={slide.video.webm} type="video/webm" />}
                               </video>
                             ) : (
-                              <img loading="lazy" decoding="async"
+                              <img
+                                loading={isCurrent && active ? "eager" : "lazy"}
+                                fetchPriority={isCurrent && active ? "high" : "low"}
+                                decoding="async"
                                 src={slide.img ?? g.img}
                                 alt={g.title}
                                 className={`absolute inset-0 h-full w-full object-cover ${

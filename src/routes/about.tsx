@@ -183,7 +183,7 @@ function AboutIntro() {
           <div className="mt-14 grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-16 md:mt-20">
             <p
               className="text-foreground/75"
-              style={{ fontWeight: 400, fontSize: "18px", lineHeight: 1.5, letterSpacing: "-0.01em" }}
+              style={{ fontWeight: 400, fontSize: "19px", lineHeight: 1.5, letterSpacing: "-0.01em" }}
             >
               Работаем с крупным, средним бизнесом и небольшими компаниями — от банков и авиакомпаний
               до IT-дистрибуторов, промышленных корпораций и небольших, уютных компаний. Разрабатываем сайты, сервисы,
@@ -191,7 +191,7 @@ function AboutIntro() {
             </p>
             <p
               className="text-foreground/75"
-              style={{ fontWeight: 400, fontSize: "18px", lineHeight: 1.5, letterSpacing: "-0.01em" }}
+              style={{ fontWeight: 400, fontSize: "19px", lineHeight: 1.5, letterSpacing: "-0.01em" }}
             >
               Ведём соцсети, запускаем performance-кампании и делаем видеопродакшн с использованием
               AI. Умеем в сложные интеграции, сжатые сроки и прозрачные процессы — так же честно,
@@ -322,7 +322,7 @@ function VideoTheses() {
                     opacity: p3,
                     transform: `translateX(${(1 - p3) * -8}px)`,
                     fontWeight: 400,
-                    fontSize: "clamp(16px, 1.05vw, 19px)",
+                    fontSize: "clamp(17px, 1.15vw, 20px)",
                     lineHeight: 1.5,
                     letterSpacing: "-0.01em",
                   }}
@@ -393,7 +393,7 @@ function Numbers() {
               className="max-w-[240px] self-end text-right text-foreground/75"
               style={{
                 fontWeight: 400,
-                fontSize: "clamp(15px, 1.1vw, 19px)",
+                fontSize: "clamp(16px, 1.18vw, 20px)",
                 lineHeight: 1.4,
                 letterSpacing: "-0.01em",
               }}
@@ -503,7 +503,7 @@ function Products() {
 
           <p
             className="max-w-[560px] text-white/60"
-            style={{ fontWeight: 400, fontSize: "20px", lineHeight: 1.4, letterSpacing: "-0.015em" }}
+            style={{ fontWeight: 400, fontSize: "21px", lineHeight: 1.4, letterSpacing: "-0.015em" }}
           >
             Помимо клиентских проектов, развиваем собственные продукты — там применяем всё, что
             узнали за 17 лет: от продуктового дизайна до бизнес-моделей и роста команды.
@@ -566,7 +566,7 @@ function Products() {
                 </div>
                 <p
                   className="mt-4 w-[70%] text-white/65"
-                  style={{ fontWeight: 400, fontSize: "clamp(17px, 1.2vw, 21px)", lineHeight: 1.5, letterSpacing: "-0.005em" }}
+                  style={{ fontWeight: 400, fontSize: "clamp(18px, 1.3vw, 22px)", lineHeight: 1.5, letterSpacing: "-0.005em" }}
                 >
                   {p.body}
                 </p>
@@ -633,7 +633,7 @@ function Industries() {
           </h2>
           <p
             className="mt-8 max-w-[380px] text-[#666]"
-            style={{ fontWeight: 400, fontSize: "17px", lineHeight: 1.45, letterSpacing: "-0.01em" }}
+            style={{ fontWeight: 400, fontSize: "18px", lineHeight: 1.45, letterSpacing: "-0.01em" }}
           >
             Работаем с любым масштабом бизнеса, но в перечисленных отраслях у нас особенно
             большой опыт и хорошая база аналитических отчётов.
@@ -779,7 +779,7 @@ function TeamGrid() {
                 className="text-[#8a8a8a]"
                 style={{
                   fontWeight: 400,
-                  fontSize: "clamp(16px, 1.15vw, 20px)",
+                  fontSize: "clamp(17px, 1.22vw, 21px)",
                   letterSpacing: "-0.01em",
                   lineHeight: 1.25,
                 }}
@@ -829,7 +829,7 @@ function TeamGrid() {
                   className="relative block overflow-hidden"
                   style={{
                     fontWeight: 500,
-                    fontSize: "clamp(15px, 1.1vw, 18px)",
+                    fontSize: "clamp(16px, 1.18vw, 19px)",
                     lineHeight: 1.1,
                     letterSpacing: "-0.01em",
                   }}
@@ -912,7 +912,7 @@ function LifeInside() {
         <div className="md:col-span-7">
           <p
             className="max-w-[540px] text-[#666]"
-            style={{ fontWeight: 400, fontSize: "20px", lineHeight: 1.4, letterSpacing: "-0.015em" }}
+            style={{ fontWeight: 400, fontSize: "21px", lineHeight: 1.4, letterSpacing: "-0.015em" }}
           >
             Корпоративы у костра, поездки на озеро, кальяны и песни под гитару, внутренние
             хакатоны и школьные выпускные. Смотрим, как выглядит студия по будням и в неформальной

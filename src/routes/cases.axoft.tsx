@@ -216,7 +216,7 @@ function AxoftCase() {
                 >
                   <span
                     className="relative block overflow-hidden"
-                    style={{ fontWeight: 500, fontSize: "clamp(16px, 1.1vw, 19px)", lineHeight: 1.1, letterSpacing: "-0.01em" }}
+                    style={{ fontWeight: 500, fontSize: "clamp(17px, 1.2vw, 20px)", lineHeight: 1.1, letterSpacing: "-0.01em" }}
                   >
                     <span className="block transition-transform duration-500 group-hover:-translate-y-full">Открыть сайт</span>
                     <span className="absolute inset-0 block translate-y-full transition-transform duration-500 group-hover:translate-y-0">
@@ -355,7 +355,7 @@ function AxoftCase() {
                       <div style={{ fontWeight: 500, fontSize: "clamp(24px, 2vw, 36px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
                         {a.t}
                       </div>
-                      <p className="mt-5 text-black/70" style={{ fontSize: "clamp(17px, 1.2vw, 21px)", lineHeight: 1.5 }}>
+                      <p className="mt-5 text-black/70" style={{ fontSize: "clamp(18px, 1.3vw, 22px)", lineHeight: 1.5 }}>
                         {a.d}
                       </p>
                     </div>
@@ -474,7 +474,7 @@ function AxoftCase() {
                       <div style={{ fontWeight: 500, fontSize: "clamp(22px, 1.8vw, 32px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
                         {p.t}
                       </div>
-                      <p className="mt-4 text-black/70" style={{ fontSize: "clamp(17px, 1.2vw, 21px)", lineHeight: 1.5 }}>
+                      <p className="mt-4 text-black/70" style={{ fontSize: "clamp(18px, 1.3vw, 22px)", lineHeight: 1.5 }}>
                         {p.d}
                       </p>
                     </div>
@@ -564,7 +564,7 @@ function AxoftCase() {
                       <div style={{ fontWeight: 500, fontSize: "clamp(22px, 1.8vw, 32px)", lineHeight: 1.1, letterSpacing: "-0.03em" }}>
                         {s.t}
                       </div>
-                      <p className="mt-4 text-black/70" style={{ fontSize: "clamp(17px, 1.2vw, 21px)", lineHeight: 1.5 }}>
+                      <p className="mt-4 text-black/70" style={{ fontSize: "clamp(18px, 1.3vw, 22px)", lineHeight: 1.5 }}>
                         {s.d}
                       </p>
                     </div>
