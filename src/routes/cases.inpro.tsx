@@ -13,6 +13,13 @@ import m14 from "@/assets/cases/inpro/14.png.asset.json";
 import m15 from "@/assets/cases/inpro/15.png.asset.json";
 import m16 from "@/assets/cases/inpro/16.png.asset.json";
 import m17 from "@/assets/cases/inpro/17.png.asset.json";
+import dHome1 from "@/assets/cases/inpro/home-1.jpg.asset.json";
+import dHome2 from "@/assets/cases/inpro/home-2.png.asset.json";
+import dServices from "@/assets/cases/inpro/services.png.asset.json";
+import dIndustries from "@/assets/cases/inpro/industries.jpg.asset.json";
+import dMenu from "@/assets/cases/inpro/menu-hover.jpg.asset.json";
+import dProducts from "@/assets/cases/inpro/products.png.asset.json";
+import dCircle from "@/assets/cases/inpro/circle.png.asset.json";
 
 export const Route = createFileRoute("/cases/inpro")({
   head: () => ({
