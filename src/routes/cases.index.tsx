@@ -333,7 +333,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
   return (
     <article className="lv-case-card mx-auto flex w-[95%] flex-col">
       {(() => {
-        const Wrapper: any = (c.id === "cupis" || c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" || c.id === "alfacapital" || c.id === "yandex" || c.id === "vtb" || c.id === "vodabro" || c.id === "urban" || c.id === "neostack" || c.id === "realships" || c.id === "volta" || c.id === "axoft") ? Link : "a";
+        const Wrapper: any = (c.id === "cupis" || c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" || c.id === "alfacapital" || c.id === "yandex" || c.id === "vtb" || c.id === "vodabro" || c.id === "urban" || c.id === "neostack" || c.id === "realships" || c.id === "volta" || c.id === "axoft" || c.id === "inpro") ? Link : "a";
         const wrapperProps: any = 
           c.id === "cupis" ? { to: "/cases/cupis" } : 
           c.id === "tishina" ? { to: "/cases/tishina" } : 
@@ -349,6 +349,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
           c.id === "realships" ? { to: "/cases/realships" } : 
           c.id === "volta" ? { to: "/cases/volta" } : 
           c.id === "axoft" ? { to: "/cases/axoft" } : 
+          c.id === "inpro" ? { to: "/cases/inpro" } : 
           { href: `#case-${c.id}` };
 
         return (
@@ -372,7 +373,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
 
       <div className="mt-5 flex flex-col gap-6 md:flex-row md:items-start md:justify-between md:gap-10">
         <div className={`min-w-0 flex-1 ${c.video ? "" : "lv-case-textblock"}`}>
-          {c.id === "cupis" || c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" || c.id === "alfacapital" || c.id === "yandex" || c.id === "vtb" || c.id === "vodabro" || c.id === "urban" || c.id === "neostack" || c.id === "realships" || c.id === "volta" || c.id === "axoft" ? (
+          {c.id === "cupis" || c.id === "tishina" || c.id === "rudn" || c.id === "s7" || c.id === "dalreftrans" || c.id === "alfacapital" || c.id === "yandex" || c.id === "vtb" || c.id === "vodabro" || c.id === "urban" || c.id === "neostack" || c.id === "realships" || c.id === "volta" || c.id === "axoft" || c.id === "inpro" ? (
             <Link
               to={
                 c.id === "cupis" ? "/cases/cupis" : 
@@ -388,6 +389,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
                 c.id === "realships" ? "/cases/realships" : 
                 c.id === "volta" ? "/cases/volta" : 
                 c.id === "axoft" ? "/cases/axoft" : 
+                c.id === "inpro" ? "/cases/inpro" : 
                 "/cases/dalreftrans"
               }
 

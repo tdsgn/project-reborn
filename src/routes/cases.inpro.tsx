@@ -32,7 +32,7 @@ export const Route = createFileRoute("/cases/inpro")({
       { property: "og:type", content: "article" },
     ],
   }),
-  component: InproCase;
+  component: InproCase,
 });
 
 const TAGS = ["Yii 2", "Интеграция с CRM", "3D", "Оптимизация", "Docker", "ИБ", "Мультиязычность"];
