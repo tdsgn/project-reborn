@@ -42,7 +42,7 @@ export function CaseTalkCard({ talkKey, className = "" }: { talkKey: TalkKey; cl
           </div>
           <div
             className="mt-2 whitespace-nowrap text-black"
-            style={{ fontSize: "clamp(16px, 1.15vw, 20px)", fontWeight: 550, lineHeight: 1.15, letterSpacing: "-0.02em" }}
+            style={{ fontSize: "clamp(13px, 2.6vw, 20px)", fontWeight: 550, lineHeight: 1.15, letterSpacing: "-0.02em" }}
           >
             {talk.speaker}, {talk.role} — {talk.title}
           </div>
