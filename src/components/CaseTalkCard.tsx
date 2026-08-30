@@ -45,7 +45,7 @@ export function CaseTalkCard({ talkKey, className = "" }: { talkKey: TalkKey; cl
             style={{ fontSize: "clamp(18px, 1.4vw, 22px)", fontWeight: 550, lineHeight: 1.15, letterSpacing: "-0.02em" }}
           >
             {talk.speaker}, {talk.role}
-            <br />— {talk.title.toLowerCase()}
+            <br />— {talk.title}
           </div>
         </div>
       </div>

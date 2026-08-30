@@ -101,7 +101,7 @@ export function TalkStoryModal({ talk, open, onClose }: Props) {
             className="mt-1 text-white"
             style={{ fontSize: "clamp(19px, 2vw, 24px)", fontWeight: 600, letterSpacing: "-0.02em" }}
           >
-            {talk.speaker} — {talk.title.toLowerCase()}
+            {talk.speaker} — {talk.title}
           </div>
         </div>
 
