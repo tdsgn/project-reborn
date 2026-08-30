@@ -1274,3 +1274,15 @@ img.lv-img.is-loaded {
   .lv-case-close a { height: 52px !important; width: 52px !important; }
   .lv-media-close a { height: 52px !important; width: 52px !important; }
 }
+
+/* ==================================================================
+   Тактильный отклик: нажатие на ссылку/кнопку — лёгкое сжатие.
+   :where() с нулевой специфичностью — не перебивает Tailwind-утилиты
+   transition/transform, где они уже заданы.
+  ================================================================== */
+:where(a, button, [role="button"]) {
+  transition: transform 0.2s ease;
+}
+:where(a, button, [role="button"]):active {
+  transform: scale(0.98);
+}

@@ -485,7 +485,7 @@ function RudnCase() {
                   </ScrollReveal>
                 </div>
 
-                <div className="md:col-span-7 pr-[10%]">
+                <div className="md:col-span-7 md:pr-[10%]">
                   <ScrollReveal direction="up" delay={0.2}>
                      <div className="bg-neutral-50 p-12 md:p-20 rounded-[48px] relative">
                       <div className="absolute top-20 right-20 text-neutral-200">
@@ -499,8 +499,8 @@ function RudnCase() {
                             <img loading="lazy" decoding="async" src={byName("Анастасия").photo} alt="Анастасия Дикович" className="h-full w-full object-cover object-[center_20%]" style={{ objectPosition: "50% 20%" }} />
                          </div>
                          <div>
-                            <div className="text-3xl font-medium">Анастасия Дикович</div>
-                            <div className="text-black/40 text-lg uppercase mt-1">Директор</div>
+                             <div className="text-xl font-medium md:text-3xl">Анастасия Дикович</div>
+                             <div className="text-black/40 text-[13px] uppercase mt-1 md:text-lg">Директор</div>
                          </div>
                       </div>
                      </div>

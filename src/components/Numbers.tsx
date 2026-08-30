@@ -100,7 +100,7 @@ export function Numbers() {
       <div>
         <div className="grid grid-cols-1 md:grid-cols-2">
           {/* Left — company */}
-          <div className="md:border-r md:border-foreground/15 p-8 pt-[100px] pb-20 md:p-12 md:pt-[140px] md:pb-28" data-reveal-stagger="0.1">
+          <div className="md:border-r md:border-foreground/15 pt-[100px] pb-20 md:p-12 md:pt-[140px] md:pb-28" data-reveal-stagger="0.1">
             <h2
               className="lv-company-h2 mb-20 block text-foreground md:mb-32"
               style={{
@@ -138,7 +138,7 @@ export function Numbers() {
             {stats.map((s, i) => (
               <li
                 key={i}
-                className={`lv-stat-row relative flex min-h-[320px] items-start justify-between gap-6 px-8 pb-20 pt-20 md:min-h-[380px] md:px-14 md:pb-24 md:pt-24 ${
+                className={`lv-stat-row relative flex min-h-[320px] items-start justify-between gap-6 pb-20 pt-20 md:min-h-[380px] md:px-14 md:pb-24 md:pt-24 ${
                   i > 0 ? "border-t border-foreground/15" : ""
                 }`}
                 data-reveal-stagger="0.1"
