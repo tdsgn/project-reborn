@@ -33,7 +33,7 @@ export function CaseTalkCard({ talkKey, className = "" }: { talkKey: TalkKey; cl
           </span>
         </button>
 
-        <div className="w-full min-w-0">
+        <div className="w-full min-w-0 max-w-[24ch]">
           <div
             className="uppercase text-black/40"
             style={{ fontSize: "11px", fontWeight: 500, letterSpacing: "0.18em" }}
