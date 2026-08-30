@@ -18,11 +18,11 @@ export function CaseTalkCard({ talkKey, className = "" }: { talkKey: TalkKey; cl
         <button
           onClick={() => setOpen(true)}
           aria-label={`${talk.speaker} — ${talk.title}`}
-          className="group relative w-[132px] shrink-0 overflow-hidden rounded-2xl bg-neutral-900 ring-1 ring-black/10 transition-transform duration-500 hover:-translate-y-1 md:w-[168px]"
+          className="group relative w-[172px] shrink-0 overflow-hidden rounded-2xl bg-neutral-900 ring-1 ring-black/10 transition-transform duration-500 hover:-translate-y-1 md:w-[218px]"
           style={{ aspectRatio: "9 / 16" }}
         >
           <LazyVideo
-            src={talk.src}
+            src={talk.preview}
             poster={talk.poster}
             loop
             className="absolute inset-0 h-full w-full object-cover"
@@ -33,7 +33,7 @@ export function CaseTalkCard({ talkKey, className = "" }: { talkKey: TalkKey; cl
           </span>
         </button>
 
-        <div className="max-w-[220px]">
+        <div className="min-w-0">
           <div
             className="uppercase text-black/40"
             style={{ fontSize: "11px", fontWeight: 500, letterSpacing: "0.18em" }}
@@ -41,14 +41,14 @@ export function CaseTalkCard({ talkKey, className = "" }: { talkKey: TalkKey; cl
             Слово команды · {talkTime(talk.duration)}
           </div>
           <div
-            className="mt-2 text-black"
-            style={{ fontSize: "clamp(18px, 1.4vw, 22px)", fontWeight: 550, lineHeight: 1.15, letterSpacing: "-0.02em" }}
+            className="mt-2 whitespace-nowrap text-black"
+            style={{ fontSize: "clamp(16px, 1.15vw, 20px)", fontWeight: 550, lineHeight: 1.15, letterSpacing: "-0.02em" }}
           >
-            {talk.speaker}, {talk.role}
-            <br />— {talk.title}
+            {talk.speaker}, {talk.role} — {talk.title}
           </div>
         </div>
       </div>
+
 
       <TalkStoryModal talk={talk} open={open} onClose={() => setOpen(false)} />
     </>
