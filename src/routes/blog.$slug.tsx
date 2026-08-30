@@ -291,7 +291,7 @@ function ArticleVideo({ url, title }: { url: string; title: string }) {
             className="group/play absolute inset-0 h-full w-full"
           >
             <img
-              src={`https://i.ytimg.com/vi/${id}/maxresdefault.jpg`}
+              src={`/blog-assets/yt/${id}.jpg`}
               alt={title}
               loading="lazy"
               className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover/play:scale-105"

@@ -79,12 +79,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Студия Т — создание сайтов, сервисов и мобильных приложений, реклама и соцсети" },
+      { title: "Т-студия — сложные digital-проекты с сильной упаковкой / создание сайтов, сервисов и мобильных приложений / дизайн и креатив" },
       { name: "description", content: "Digital-агентство Студия Т: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:title", content: "Студия Т — создание сайтов, сервисов и мобильных приложений, реклама и соцсети" },
-      { name: "twitter:title", content: "Студия Т — создание сайтов, сервисов и мобильных приложений, реклама и соцсети" },
+      { property: "og:title", content: "Т-студия — сложные digital-проекты с сильной упаковкой / создание сайтов, сервисов и мобильных приложений / дизайн и креатив" },
+      { name: "twitter:title", content: "Т-студия — сложные digital-проекты с сильной упаковкой / создание сайтов, сервисов и мобильных приложений / дизайн и креатив" },
       { property: "og:description", content: "Digital-агентство Студия Т: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
       { name: "twitter:description", content: "Digital-агентство Студия Т: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
       { property: "og:image", content: "https://tdsgn.ru/media/site/og-cover.webp" },
@@ -126,6 +126,23 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const router = useRouter();
+
+  // Яндекс.Метрика: SPA-переходы между роутами шлём вручную.
+  useEffect(() => {
+    const unsub = router.subscribe("onResolved", () => {
+      const ym = (window as unknown as { ym?: (...a: unknown[]) => void }).ym;
+      if (typeof ym === "function") {
+        ym(7992946, "hit", window.location.href, {
+          referer: document.referrer,
+          title: document.title,
+        });
+      }
+    });
+    return unsub;
+  }, [router]);
+
+
 
   return (
     <QueryClientProvider client={queryClient}>

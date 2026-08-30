@@ -8,6 +8,37 @@ Options -MultiViews
   RewriteEngine On
   RewriteBase /
 
+  # ---------------------------------------------------------------
+  # 1. Редиректы со старой структуры сайта (tdsgn.ru до редизайна)
+  # ---------------------------------------------------------------
+
+  # Кейсы, которые перенесены 1:1
+  RewriteRule ^portfolio/264/?$ /cases/alfacapital [R=301,L]
+  RewriteRule ^portfolio/volta/?$ /cases/volta [R=301,L]
+
+  # Остальные страницы портфолио и список — на новый раздел кейсов
+  RewriteRule ^portfolio/?$ /cases [R=301,L]
+  RewriteRule ^portfolio/.+$ /cases [R=301,L]
+
+  # Разделы, которых нет в новой структуре
+  RewriteRule ^clients/?$ /cases [R=301,L]
+  RewriteRule ^services/?$ /#services [R=301,L]
+  RewriteRule ^services/.+$ /#services [R=301,L]
+  RewriteRule ^vacancy/?$ /contacts [R=301,L]
+  RewriteRule ^events/?$ /blog [R=301,L]
+
+  # Статьи блога, не перенесённые на новый сайт
+  RewriteRule ^blog/(ashmanov-i-partnyory-prodvizhenie-v-poiskovom-prostranstve-i-internet-reklama|growth-hacking-vzrivnoy-rost-prodaj|intervyu-s-igorem-ashmanovym-biznesmenom-specializiruyushchijsya-na-it|kak-prodvinut-sait-v-poiskoviki-seo-instrumenti|kak-razvivat-smm-agentstvo-iz-regiona|sber-interview-virse-prezident|testirovanie-proektov-documenty-i-shablony)/?$ /blog [R=301,L]
+
+  # Старые URL со слешем на конце -> без слеша (кроме реальных директорий)
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_URI} !^/api/
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  # ---------------------------------------------------------------
+  # 2. SPA
+  # ---------------------------------------------------------------
+
   # Не трогаем существующие файлы и директории
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d

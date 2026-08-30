@@ -51,6 +51,9 @@ function ContactsPage() {
   const [subAgreeMarketing, setSubAgreeMarketing] = useState(false);
   const [subDone, setSubDone] = useState(false);
   const [emailCopied, setEmailCopied] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [sendError, setSendError] = useState<string | null>(null);
+
 
   const handleCopyEmail = async () => {
     const email = "mail@tdsgn.ru";
@@ -333,12 +336,49 @@ function ContactsPage() {
                 </div>
               ) : (
                 <form
-                  onSubmit={(e) => {
+                  onSubmit={async (e) => {
                     e.preventDefault();
-                    if (!agreePersonal) return;
-                    setSubmitted(true);
+                    if (!agreePersonal || sending) return;
+                    const form = e.currentTarget;
+                    const fd = new FormData(form);
+                    setSending(true);
+                    setSendError(null);
+                    try {
+                      const res = await fetch("/api/send.php", {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({
+                          form: "request",
+                          name: fd.get("name"),
+                          phone: fd.get("phone"),
+                          email: fd.get("email"),
+                          message: fd.get("message"),
+                          company: fd.get("company"),
+                          page: typeof window !== "undefined" ? window.location.href : "",
+                        }),
+                      });
+                      const json = await res.json().catch(() => null);
+                      if (!res.ok || !json?.ok) throw new Error(json?.error || "Ошибка отправки");
+                      setSubmitted(true);
+                    } catch (err) {
+                      setSendError(
+                        err instanceof Error ? err.message : "Не удалось отправить заявку",
+                      );
+                    } finally {
+                      setSending(false);
+                    }
                   }}
                 >
+                  {/* honeypot для ботов */}
+                  <input
+                    type="text"
+                    name="company"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    aria-hidden="true"
+                    className="absolute left-[-9999px] h-0 w-0 opacity-0"
+                  />
+
                   {/* Ваше имя */}
                   <div className="border-t border-b border-border">
                     <input
@@ -406,7 +446,8 @@ function ContactsPage() {
 
                     <button
                       type="submit"
-                      disabled={!agreePersonal}
+                      disabled={!agreePersonal || sending}
+
                       className="contacts-cta group/submit relative inline-flex items-center gap-6 self-start overflow-hidden rounded-full border border-foreground bg-foreground py-4 pl-8 pr-3 text-background transition-colors hover:bg-background hover:text-foreground disabled:opacity-40 md:self-end md:py-5 md:pl-10 md:pr-4"
                     >
                       <span
@@ -449,7 +490,11 @@ function ContactsPage() {
                       </span>
                     </button>
                   </div>
+                  {sendError && (
+                    <p className="mt-6 text-[14px] text-red-600 md:pl-14">{sendError}</p>
+                  )}
                 </form>
+
               )}
             </div>
           </div>
@@ -483,12 +528,26 @@ function ContactsPage() {
                 </p>
               ) : (
                 <form
-                  onSubmit={(e) => {
+                  onSubmit={async (e) => {
                     e.preventDefault();
                     if (!subEmail) return;
+                    try {
+                      await fetch("/api/send.php", {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({
+                          form: "subscribe",
+                          email: subEmail,
+                          page: typeof window !== "undefined" ? window.location.href : "",
+                        }),
+                      });
+                    } catch {
+                      /* письмо не ушло — пользователю показываем благодарность всё равно */
+                    }
                     setSubDone(true);
                   }}
                 >
+
                   <div className="flex items-center gap-4 border-b border-foreground/40 pb-3">
                     <input
                       type="email"
