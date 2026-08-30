@@ -1074,36 +1074,27 @@ img.lv-img.is-loaded {
    Мобильные правки (≤767px) — кнопки, кейсы, медиа, награды, о нас
 ================================================================== */
 @media (max-width: 767.98px) {
-  /* 1 + 7 — единые пропорциональные отступы у ВСЕХ кнопок/пилюль */
-  a[class*="rounded-full"],
-  button[class*="rounded-full"],
-  [role="button"][class*="rounded-full"],
-  a[class*="inline-flex"][class*="rounded-full"],
-  button[class*="inline-flex"][class*="rounded-full"] {
-    padding-left: max(18px, var(--lv-btn-pl, 0px)) !important;
-    padding-right: max(18px, var(--lv-btn-pr, 0px)) !important;
-  }
-  /* пилюли-иконки (квадратные кружки) не трогаем */
-  a[class*="rounded-full"][class*="w-1"],
-  a[class*="rounded-full"][class*="aspect-square"],
-  button[class*="rounded-full"][class*="w-1"],
-  span[class*="rounded-full"][class*="w-1"],
-  .lv-cta-circle,
-  .lv-stories-close,
-  .lv-podcast-play {
-    padding-left: 0 !important;
-    padding-right: 0 !important;
+  /* 1 + 7 — единые пропорциональные отступы у ВСЕХ кнопок/пилюль,
+     у которых изначально задан горизонтальный padding */
+  :is(a, button, [role="button"], summary):is([class*="px-"], [class*="pl-"]):is([class*="rounded-full"], [class*="rounded-["], [class*="rounded-2xl"]) {
+    padding-left: 18px !important;
+    padding-right: 18px !important;
   }
   /* CTA со стрелкой-кружком: слева больше, справа под кружок */
   :is(a, button, span)[class*="inline-flex"][class*="rounded-full"][class*="pl-"] {
     padding-left: 22px !important;
     padding-right: 12px !important;
   }
-  /* кнопки в сторис */
-  .lv-stories-viewer a[class*="rounded-full"],
-  .lv-stories-viewer button[class*="rounded-full"]:not(.lv-stories-close) {
+  /* кнопки внутри сторис */
+  .lv-stories-viewer :is(a, button)[class*="rounded-full"][class*="px-"]:not(.lv-stories-close) {
     padding-left: 26px !important;
     padding-right: 26px !important;
+  }
+  /* круглые иконочные кнопки без текста — без принудительных отступов */
+  .lv-cta-circle, .lv-stories-close, .lv-podcast-play,
+  :is(a, button)[class*="rounded-full"][class*="place-items-center"]:not([class*="px-"]) {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
   }
 
   /* 2 + 16 — никакого двойного отступа у кейсов и медиа */
