@@ -1291,3 +1291,11 @@ img.lv-img.is-loaded {
 :where(a, button, [role="button"]):active {
   transform: scale(0.98);
 }
+
+/* Mobile preloader: проценты — в правый нижний угол с отступами 20px */
+@media (max-width: 767px) {
+  .lv-preloader-nums {
+    bottom: 20px !important;
+    padding-right: 20px !important;
+  }
+}
