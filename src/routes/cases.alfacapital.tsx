@@ -1,6 +1,7 @@
 import { byName } from "@/data/team";
 import { CASE_MEDIA } from "@/data/caseMedia";
 import { CoverVideo } from "@/components/CoverVideo";
+import { CaseTalkCard } from "@/components/CaseTalkCard";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { X, ArrowUpRight, CheckCircle } from "lucide-react";
 import { Header } from "@/components/Header";
@@ -147,6 +148,9 @@ function AlfaCapitalCase() {
                       />
                     </span>
                   </a>
+                  <div className="border-t border-black/10 pt-10">
+                    <CaseTalkCard talkKey="alfacapital" />
+                  </div>
                 </div>
               </div>
 
