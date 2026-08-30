@@ -618,7 +618,7 @@ export function StoriesRow() {
                     src={s.img}
                     alt={s.title}
                     loading="lazy"
-                    className={`block h-full w-full rounded-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.08] ${
+                    className={`block h-full w-full rounded-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform group-hover:scale-[1.08] ${
                       s.id === 9 ? "object-[center_0%]" : s.id === 10 ? "object-[center_30%]" : ""
                     }`}
                   />
