@@ -14,7 +14,7 @@ export function CaseTalkCard({ talkKey, className = "" }: { talkKey: TalkKey; cl
 
   return (
     <>
-      <div className={`flex items-center gap-6 ${className}`}>
+      <div className={`flex flex-col items-start gap-4 ${className}`}>
         <button
           onClick={() => setOpen(true)}
           aria-label={`${talk.speaker} — ${talk.title}`}
@@ -33,20 +33,23 @@ export function CaseTalkCard({ talkKey, className = "" }: { talkKey: TalkKey; cl
           </span>
         </button>
 
-        <div className="min-w-0">
+        <div className="w-full min-w-0 max-w-[24ch]">
           <div
-            className="uppercase text-black/40"
+            className="whitespace-nowrap uppercase text-black/40"
             style={{ fontSize: "11px", fontWeight: 500, letterSpacing: "0.18em" }}
           >
             Слово команды · {talkTime(talk.duration)}
           </div>
           <div
-            className="mt-2 whitespace-nowrap text-black"
-            style={{ fontSize: "clamp(13px, 2.6vw, 20px)", fontWeight: 550, lineHeight: 1.15, letterSpacing: "-0.02em" }}
+            className="mt-2 text-pretty text-black"
+            style={{ fontSize: "clamp(15px, 1.35vw, 20px)", fontWeight: 550, lineHeight: 1.2, letterSpacing: "-0.02em" }}
           >
             {talk.speaker}, {talk.role} — {talk.title}
           </div>
         </div>
+
+
+
       </div>
 
 
