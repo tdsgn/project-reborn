@@ -51,6 +51,9 @@ function ContactsPage() {
   const [subAgreeMarketing, setSubAgreeMarketing] = useState(false);
   const [subDone, setSubDone] = useState(false);
   const [emailCopied, setEmailCopied] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [sendError, setSendError] = useState<string | null>(null);
+
 
   const handleCopyEmail = async () => {
     const email = "mail@tdsgn.ru";
