@@ -443,7 +443,8 @@ function ContactsPage() {
 
                     <button
                       type="submit"
-                      disabled={!agreePersonal}
+                      disabled={!agreePersonal || sending}
+
                       className="contacts-cta group/submit relative inline-flex items-center gap-6 self-start overflow-hidden rounded-full border border-foreground bg-foreground py-4 pl-8 pr-3 text-background transition-colors hover:bg-background hover:text-foreground disabled:opacity-40 md:self-end md:py-5 md:pl-10 md:pr-4"
                     >
                       <span
