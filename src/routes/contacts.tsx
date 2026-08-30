@@ -487,7 +487,11 @@ function ContactsPage() {
                       </span>
                     </button>
                   </div>
+                  {sendError && (
+                    <p className="mt-6 text-[14px] text-red-600 md:pl-14">{sendError}</p>
+                  )}
                 </form>
+
               )}
             </div>
           </div>
