@@ -1,0 +1,56 @@
+import { useState } from "react";
+import { Play } from "lucide-react";
+import { LazyVideo } from "@/components/LazyVideo";
+import { TalkStoryModal } from "@/components/TalkStoryModal";
+import { TALKS, talkTime, type TalkKey } from "@/data/talks";
+
+/**
+ * Карточка «слово команды» на первом экране кейса:
+ * вертикальный превью-луп 9:16 без звука + подпись, по клику — сторис-плеер.
+ */
+export function CaseTalkCard({ talkKey, className = "" }: { talkKey: TalkKey; className?: string }) {
+  const talk = TALKS[talkKey];
+  const [open, setOpen] = useState(false);
+
+  return (
+    <>
+      <div className={`flex items-center gap-6 ${className}`}>
+        <button
+          onClick={() => setOpen(true)}
+          aria-label={`${talk.speaker} — ${talk.title}`}
+          className="group relative w-[132px] shrink-0 overflow-hidden rounded-2xl bg-neutral-900 ring-1 ring-black/10 transition-transform duration-500 hover:-translate-y-1 md:w-[168px]"
+          style={{ aspectRatio: "9 / 16" }}
+        >
+          <LazyVideo
+            src={talk.src}
+            poster={talk.poster}
+            loop
+            className="absolute inset-0 h-full w-full object-cover"
+          />
+          <span className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
+          <span className="absolute bottom-3 left-3 grid h-11 w-11 place-items-center rounded-full bg-white text-black transition-transform duration-300 group-hover:scale-110">
+            <Play className="ml-0.5 h-4 w-4 fill-black" />
+          </span>
+        </button>
+
+        <div className="max-w-[220px]">
+          <div
+            className="uppercase text-black/40"
+            style={{ fontSize: "11px", fontWeight: 500, letterSpacing: "0.18em" }}
+          >
+            Слово команды · {talkTime(talk.duration)}
+          </div>
+          <div
+            className="mt-2 text-black"
+            style={{ fontSize: "clamp(18px, 1.4vw, 22px)", fontWeight: 550, lineHeight: 1.15, letterSpacing: "-0.02em" }}
+          >
+            {talk.speaker}, {talk.role}
+            <br />— {talk.title.toLowerCase()}
+          </div>
+        </div>
+      </div>
+
+      <TalkStoryModal talk={talk} open={open} onClose={() => setOpen(false)} />
+    </>
+  );
+}

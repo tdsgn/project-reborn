@@ -1,5 +1,7 @@
 import { CLIENT_LOGOS } from "@/data/clientLogos";
 import { byName, captionRole } from "@/data/team";
+import { TALKS, type TalkKey } from "@/data/talks";
+import { TalkStoryModal } from "@/components/TalkStoryModal";
 import { CASE_MEDIA } from "@/data/caseMedia";
 import { CoverVideo } from "@/components/CoverVideo";
 import { createFileRoute, Link } from "@tanstack/react-router";
@@ -88,7 +90,7 @@ type Case = {
 
 const VIDEO_A = "/media/site/cases-a.mp4";
 const VIDEO_B = "/media/site/cases-b.mp4";
-const TALK_VIDEO = "/media/698685c8-1f62-4457-90b2-80be64faff65/odnoy.mp4";
+
 const AVATAR =
   "/media/site/slide6.webp";
 
@@ -262,7 +264,7 @@ const CASES: Case[] = ORDERED_RAW.map((r, i) => {
     cover: media ? media.mp4 : i % 2 === 0 ? VIDEO_A : VIDEO_B,
     webm: media?.webm,
     poster: media ? media.poster : "",
-    video: WITH_TALK.has(r.id) ? TALK_VIDEO : undefined,
+    video: WITH_TALK.has(r.id) ? TALKS[r.id as TalkKey]?.src : undefined,
     designer: author
       ? { name: author.name, role: captionRole(author.role), avatar: author.photo }
       : { ...DESIGNERS[i % DESIGNERS.length] },
@@ -662,41 +664,8 @@ function CasesPage() {
         </section>
 
         {/* Designer story modal */}
-        {active && (
-          <div
-            className="fixed inset-0 z-[95] flex items-center justify-center bg-black/90 p-4"
-            onClick={() => setActive(null)}
-          >
-            <button
-              onClick={() => setActive(null)}
-              aria-label="Закрыть"
-              className="absolute right-6 top-6 text-white/80 transition-colors duration-300 ease-out hover:text-white"
-            >
-              <X className="h-8 w-8" />
-            </button>
-            <div className="flex flex-col items-center gap-4">
-              <video
-                className="aspect-[9/16] h-[80vh] w-auto rounded-2xl bg-neutral-900 object-cover shadow-2xl"
-                src={active.video}
-                poster={active.designer.avatar}
-                autoPlay
-                controls
-                playsInline
-                onClick={(e) => e.stopPropagation()}
-              />
-              <div className="text-center text-white">
-                <div
-                  className="uppercase text-white/50"
-                  style={{ fontSize: "11px", letterSpacing: "0.16em" }}
-                >
-                  {active.client}
-                </div>
-                <div className="mt-1" style={{ fontSize: "15px", fontWeight: 500 }}>
-                  {active.designer.name}, {active.designer.role}
-                </div>
-              </div>
-            </div>
-          </div>
+        {active && TALKS[active.id as TalkKey] && (
+          <TalkStoryModal talk={TALKS[active.id as TalkKey]} open onClose={() => setActive(null)} />
         )}
       </main>
       <Footer />

@@ -1,5 +1,8 @@
 import { useEffect, useState } from "react";
-import { Play, X } from "lucide-react";
+import { Play } from "lucide-react";
+import { TalkStoryModal } from "@/components/TalkStoryModal";
+import { TALKS } from "@/data/talks";
+
 
 import ceoPhoto from "@/assets/ceo-penkov.jpg.asset.json";
 
@@ -119,28 +122,8 @@ export function FounderStory() {
         </button>
       </div>
 
-      {open && (
-        <div
-          className="fixed inset-0 z-[90] flex items-center justify-center bg-black/90 p-4"
-          onClick={() => setOpen(false)}
-        >
-          <button
-            onClick={() => setOpen(false)}
-            aria-label="Закрыть"
-            className="absolute right-6 top-6 text-white/80 transition-colors duration-300 ease-out hover:text-white"
-          >
-            <X className="h-8 w-8" />
-          </button>
-          <video
-            className="aspect-[9/16] h-[85vh] w-auto rounded-2xl bg-neutral-900 object-cover shadow-2xl"
-            src="/media/698685c8-1f62-4457-90b2-80be64faff65/odnoy.mp4"
-            autoPlay
-            controls
-            playsInline
-            onClick={(e) => e.stopPropagation()}
-          />
-        </div>
-      )}
+      <TalkStoryModal talk={TALKS.principles} open={open} onClose={() => setOpen(false)} />
+
     </>
   );
 }

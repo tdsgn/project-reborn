@@ -1,8 +1,11 @@
 import { byName } from "@/data/team";
 import { useState } from "react";
+import { TalkStoryModal } from "@/components/TalkStoryModal";
+import { TALKS, talkTime } from "@/data/talks";
 
 const speaker = byName("Анастасия");
-import { Play, X, Video } from "lucide-react";
+import { Play, Video } from "lucide-react";
+
 
 /**
  * Inline "voice message"-styled card that opens a vertical story-format video.
@@ -69,7 +72,7 @@ export function FounderVoiceCard() {
                 className="flex items-center gap-1.5 rounded-full border border-foreground/25 px-2.5 py-1 uppercase text-foreground"
                 style={{ fontSize: "11px", fontWeight: 500, letterSpacing: "0.18em" }}
               >
-                <Video className="h-3 w-3" strokeWidth={2} /> видео · 0:48
+                <Video className="h-3 w-3" strokeWidth={2} /> видео · {talkTime(TALKS.about.duration)}
               </span>
               <span
                 className="text-left text-foreground"
@@ -101,29 +104,8 @@ export function FounderVoiceCard() {
       </button>
 
 
-      {open && (
-        <div
-          className="fixed inset-0 z-[90] flex items-center justify-center bg-black/90 p-4"
-          onClick={() => setOpen(false)}
-        >
-          <button
-            onClick={() => setOpen(false)}
-            aria-label="Закрыть"
-            className="absolute right-6 top-6 text-white/80 transition-colors duration-300 ease-out hover:text-white"
-          >
-            <X className="h-8 w-8" />
-          </button>
-          <video
-            className="aspect-[9/16] h-[85vh] w-auto rounded-2xl bg-neutral-900 object-cover shadow-2xl"
-            src="/media/698685c8-1f62-4457-90b2-80be64faff65/odnoy.mp4"
-            poster={speaker.photo}
-            autoPlay
-            controls
-            playsInline
-            onClick={(e) => e.stopPropagation()}
-          />
-        </div>
-      )}
+      <TalkStoryModal talk={TALKS.about} open={open} onClose={() => setOpen(false)} />
+
     </>
   );
 }
