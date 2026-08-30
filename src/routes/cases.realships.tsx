@@ -115,7 +115,7 @@ function RealShipsCase() {
         </Link>
       </div>
 
-      <main className="relative w-full bg-white text-[#0a0a0a] pt-[80px]">
+      <main className="lv-case-page relative w-full bg-white text-[#0a0a0a] pt-[80px]">
         <div className="relative flex w-full items-center justify-between px-8 py-12 md:px-12 md:py-20">
           <div className="flex items-center gap-6">
             <span className="text-2xl md:text-3xl font-medium tracking-tight uppercase">Real Ships</span>

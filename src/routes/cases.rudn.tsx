@@ -55,7 +55,7 @@ function RudnCase() {
         </Link>
       </div>
 
-      <main className="relative w-full bg-white text-[#0a0a0a] pt-[80px]">
+      <main className="lv-case-page relative w-full bg-white text-[#0a0a0a] pt-[80px]">
         {/* TOP PROJECT NAV BAR (logo + team) */}
         <div className="relative flex w-full items-center justify-between px-8 py-12 md:px-12 md:py-20">
           <div className="flex items-center gap-6">
