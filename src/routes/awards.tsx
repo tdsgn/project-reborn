@@ -746,7 +746,7 @@ function AwardsPage() {
         <section className="mt-32 w-full border-t border-foreground/15 px-6 py-24 md:mt-48 md:px-10 md:py-32">
           <div className="grid grid-cols-1 items-end gap-10 md:grid-cols-12 md:gap-16">
             <h2 className="lv-awards-cta-h2 md:col-span-8 text-foreground" style={SECTION_H2}>
-              С&nbsp;удовольствием<br className="lv-br" />добавим и&nbsp;ваш проект<br className="lv-br" />в&nbsp;этот список
+              С&nbsp;удовольствием<br />добавим и&nbsp;ваш проект<br />в&nbsp;этот список
             </h2>
             <div className="md:col-span-4 flex justify-center md:-ml-72 md:justify-start">
               <a
