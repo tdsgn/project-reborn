@@ -1292,10 +1292,14 @@ img.lv-img.is-loaded {
   transform: scale(0.98);
 }
 
-/* Mobile preloader: проценты — в правый нижний угол с отступами 20px */
+/* Mobile preloader: проценты — по центру внизу с отступом 20px */
 @media (max-width: 767px) {
   .lv-preloader-nums {
+    right: auto !important;
+    left: 0 !important;
     bottom: 20px !important;
-    padding-right: 20px !important;
+    width: 100% !important;
+    text-align: center !important;
+    padding-right: 0 !important;
   }
 }
