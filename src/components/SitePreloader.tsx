@@ -210,12 +210,11 @@ export function SitePreloader() {
         </div>
       </div>
 
-      {/* Logo + phrase */}
+      {/* Logo + phrase — centered above the line */}
       <div
-        className="absolute left-0 flex items-end gap-[2px]"
+        className="absolute left-1/2 -translate-x-1/2 flex items-end gap-[2px]"
         style={{
           bottom: "calc(50% + clamp(19px, 2vw, 37px) + 1.5vh)",
-          paddingLeft: "clamp(25px, 3vw, 57px)",
           color: "#181818",
           fontFamily: '"Panton", "TT Firs Neue", Helvetica, Arial, sans-serif',
         }}
