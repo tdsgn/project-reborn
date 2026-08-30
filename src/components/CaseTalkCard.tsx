@@ -35,7 +35,7 @@ export function CaseTalkCard({ talkKey, className = "" }: { talkKey: TalkKey; cl
 
         <div className="w-full min-w-0 max-w-[24ch]">
           <div
-            className="uppercase text-black/40"
+            className="whitespace-nowrap uppercase text-black/40"
             style={{ fontSize: "11px", fontWeight: 500, letterSpacing: "0.18em" }}
           >
             Слово команды · {talkTime(talk.duration)}
