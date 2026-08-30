@@ -271,10 +271,10 @@ function AwardChip({
   const stackWidth = ringSize + offset * (shown - 1);
 
   return (
-    <div className="flex flex-col gap-6 p-8 md:p-10">
+    <div className="lv-award-chip flex flex-col gap-6 p-8 md:p-10">
       <div className="flex items-center gap-5">
         <div
-          className="relative shrink-0"
+          className="lv-award-coinstack relative shrink-0"
           style={{ height: `${ringSize}px`, width: `${stackWidth}px` }}
         >
           {rings.map((_, idx) => {
@@ -296,7 +296,7 @@ function AwardChip({
           })}
         </div>
         <span
-          className="text-foreground"
+          className="lv-award-count text-foreground"
           style={{
             fontWeight: 500,
             fontSize: "40px",
@@ -348,7 +348,7 @@ function MedalStack({ place }: { place: Medalist["place"] }) {
   if (isGold || isSilver) {
     return (
       <div
-        className="relative shrink-0"
+        className="lv-medal relative shrink-0"
         style={{ width: `${size}px`, height: `${size}px` }}
       >
         <video
@@ -369,7 +369,7 @@ function MedalStack({ place }: { place: Medalist["place"] }) {
 
   return (
     <div
-      className="relative shrink-0"
+      className="lv-medal relative shrink-0"
       style={{
         width: `${size}px`,
         height: `${size}px`,
@@ -745,10 +745,10 @@ function AwardsPage() {
         {/* Bottom CTA */}
         <section className="mt-32 w-full border-t border-foreground/15 px-6 py-24 md:mt-48 md:px-10 md:py-32">
           <div className="grid grid-cols-1 items-end gap-10 md:grid-cols-12 md:gap-16">
-            <h2 className="md:col-span-8 text-foreground" style={SECTION_H2}>
-              С&nbsp;удовольствием<br />добавим и&nbsp;ваш проект<br />в&nbsp;этот список
+            <h2 className="lv-awards-cta-h2 md:col-span-8 text-foreground" style={SECTION_H2}>
+              С&nbsp;удовольствием<br className="lv-br" />добавим и&nbsp;ваш проект<br className="lv-br" />в&nbsp;этот список
             </h2>
-            <div className="md:col-span-4 flex md:-ml-72 md:justify-start">
+            <div className="md:col-span-4 flex justify-center md:-ml-72 md:justify-start">
               <a
                 href="/contacts"
                 className="group/cta relative grid aspect-square w-48 place-items-center overflow-hidden rounded-full border border-foreground bg-foreground text-background transition-all duration-500 ease-out hover:-translate-y-1 hover:bg-transparent hover:text-foreground hover:shadow-[0_24px_60px_-20px_rgba(0,0,0,0.35)] md:w-64"

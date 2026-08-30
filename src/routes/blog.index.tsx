@@ -169,7 +169,7 @@ function VoicesRow() {
 
       <div className="w-full overflow-x-auto px-6 pb-2 md:px-10 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         <ul
-          className="grid w-full auto-cols-fr grid-flow-col gap-4 md:gap-6"
+          className="lv-voices-row grid w-full auto-cols-fr grid-flow-col gap-4 md:gap-6"
           data-reveal-stagger="0.1"
         >
           {VOICES.map((v, i) => (
@@ -241,7 +241,7 @@ function AuthorsRow() {
             <span className="inline-flex items-start gap-4 align-top">
               <span>Наши авторы</span>
               <span
-                className="inline-flex items-center justify-center rounded-full bg-[#eef1f5] px-4 py-2 text-[#6b7280]"
+                className="lv-authors-pill inline-flex items-center justify-center whitespace-nowrap rounded-full bg-[#eef1f5] px-4 py-2 text-[#6b7280]"
                 style={{
                   fontSize: "14px",
                   fontWeight: 400,
@@ -269,7 +269,7 @@ function AuthorsRow() {
             >
               публикуемся в ведущих СМИ
             </div>
-            <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
+            <div className="lv-logo-row flex flex-wrap items-center gap-x-8 gap-y-4">
               {PRESS_LOGOS.map((l) => (
                 <span
                   key={l.name}
@@ -292,7 +292,7 @@ function AuthorsRow() {
 
         <div className="flex flex-col justify-end md:col-span-8">
           <ul
-            className="flex flex-wrap items-start gap-x-2 gap-y-6 md:gap-x-3 md:gap-y-8"
+            className="lv-authors-row flex flex-wrap items-start gap-x-2 gap-y-6 md:gap-x-3 md:gap-y-8"
             data-reveal-stagger="0.06"
             data-reveal-wrap="5"
           >
@@ -383,7 +383,7 @@ function PostsFeed() {
   return (
     <section className="w-full border-t border-foreground/15 px-8 pt-[80px] pb-[160px] md:px-12 md:pt-[120px] md:pb-[220px]">
       {/* Filter chips */}
-      <ul className="mb-16 flex flex-wrap gap-3 md:mb-24">
+      <ul className="lv-tag-row mb-16 flex flex-wrap gap-3 md:mb-24">
         {CATEGORIES.map((c) => {
           const isActive = active === c;
           return (
@@ -477,7 +477,7 @@ function PostsFeed() {
               </div>
 
 
-              <div className="mt-5 flex w-full items-center gap-4">
+              <div className="lv-media-author mt-5 flex w-full items-center gap-4">
                 <span className="block h-20 w-20 shrink-0 overflow-hidden rounded-full ring-1 ring-black/10 md:h-24 md:w-24">
                   <img
                     src={p.author.avatar}
@@ -489,6 +489,7 @@ function PostsFeed() {
                 </span>
                 <span className="flex min-w-0 flex-1 flex-col leading-tight text-[#0a0a0a]">
                   <span
+                    className="lv-media-author-name"
                     style={{
                       fontSize: "clamp(18px, 1.2vw, 21px)",
                       fontWeight: 500,
@@ -498,7 +499,7 @@ function PostsFeed() {
                     {p.author.name}
                   </span>
                   <span
-                    className="mt-1 uppercase text-black/55"
+                    className="lv-media-author-role mt-1 uppercase text-black/55"
                     style={{ fontSize: "11px", fontWeight: 500, letterSpacing: "0.16em" }}
                   >
                     {p.author.role}
