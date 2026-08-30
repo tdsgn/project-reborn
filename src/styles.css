@@ -1047,3 +1047,23 @@ html, body {
     max-width: none !important;
   }
 }
+
+/* Прогрессивное проявление изображений (см. src/lib/progressive-images.ts).
+   Пока байты не пришли — картинка не «прыгает» и не мигает: плавный blur-in. */
+img.lv-img {
+  opacity: 0;
+  filter: blur(10px);
+  transition: opacity 420ms ease, filter 520ms ease;
+}
+img.lv-img.is-loaded {
+  opacity: 1;
+  filter: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  img.lv-img,
+  img.lv-img.is-loaded {
+    opacity: 1;
+    filter: none;
+    transition: none;
+  }
+}

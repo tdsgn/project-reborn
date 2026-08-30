@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { X, Pause, Play } from "lucide-react";
 import type { Talk } from "@/data/talks";
+
 
 type Props = {
   talk: Talk;
@@ -47,7 +49,7 @@ export function TalkStoryModal({ talk, open, onClose }: Props) {
     }
   };
 
-  return (
+  return createPortal(
     <div
       className="fixed inset-0 z-[120] flex items-center justify-center bg-black/95 p-0 md:p-6"
       onClick={onClose}
@@ -55,10 +57,11 @@ export function TalkStoryModal({ talk, open, onClose }: Props) {
       <button
         onClick={onClose}
         aria-label="Закрыть"
-        className="absolute right-4 top-4 z-10 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white backdrop-blur transition-colors hover:bg-white/20 md:right-8 md:top-8"
+        className="absolute right-4 top-4 z-10 grid h-[66px] w-[66px] place-items-center rounded-full bg-white/10 text-white backdrop-blur transition-colors hover:bg-white/20 md:right-8 md:top-8"
       >
-        <X className="h-6 w-6" strokeWidth={1.6} />
+        <X className="h-9 w-9" strokeWidth={1.6} />
       </button>
+
 
       <div
         className="relative h-full w-full overflow-hidden bg-neutral-950 md:h-[85vh] md:w-auto md:rounded-3xl"
@@ -120,12 +123,14 @@ export function TalkStoryModal({ talk, open, onClose }: Props) {
           <button
             onClick={toggle}
             aria-label="Пауза"
-            className="absolute right-4 top-8 grid h-10 w-10 place-items-center rounded-full bg-black/30 text-white opacity-0 transition-opacity hover:opacity-100 md:top-10"
+            className="absolute left-4 top-4 grid h-10 w-10 place-items-center rounded-full bg-black/30 text-white opacity-0 transition-opacity hover:opacity-100 md:top-6"
           >
             <Pause className="h-5 w-5" />
           </button>
         )}
       </div>
-    </div>
+    </div>,
+    document.body,
   );
+
 }
