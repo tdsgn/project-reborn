@@ -525,12 +525,26 @@ function ContactsPage() {
                 </p>
               ) : (
                 <form
-                  onSubmit={(e) => {
+                  onSubmit={async (e) => {
                     e.preventDefault();
                     if (!subEmail) return;
+                    try {
+                      await fetch("/api/send.php", {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({
+                          form: "subscribe",
+                          email: subEmail,
+                          page: typeof window !== "undefined" ? window.location.href : "",
+                        }),
+                      });
+                    } catch {
+                      /* письмо не ушло — пользователю показываем благодарность всё равно */
+                    }
                     setSubDone(true);
                   }}
                 >
+
                   <div className="flex items-center gap-4 border-b border-foreground/40 pb-3">
                     <input
                       type="email"
