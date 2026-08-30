@@ -44,7 +44,7 @@ function RudnCase() {
   return (
     <>
       <Header />
-      <div className="fixed right-6 top-[100px] z-[40] md:right-12 md:top-[120px]">
+      <div className="lv-case-close fixed right-6 top-[100px] z-[40] md:right-12 md:top-[120px]">
         <Link
           to="/cases"
           aria-label="Закрыть кейс"
@@ -55,7 +55,7 @@ function RudnCase() {
         </Link>
       </div>
 
-      <main className="relative w-full bg-white text-[#0a0a0a] pt-[80px]">
+      <main className="lv-case-page relative w-full bg-white text-[#0a0a0a] pt-[80px]">
         {/* TOP PROJECT NAV BAR (logo + team) */}
         <div className="relative flex w-full items-center justify-between px-8 py-12 md:px-12 md:py-20">
           <div className="flex items-center gap-6">
@@ -64,7 +64,7 @@ function RudnCase() {
             <span className="text-2xl md:text-3xl font-medium tracking-tight hidden md:block">УНИБЦ РУДН</span>
           </div>
           
-            <div className="flex items-center gap-6 md:gap-12">
+            <div className="lv-case-team flex items-center gap-6 md:gap-12">
               <div className="flex items-start -space-x-8 md:-space-x-12">
                 {["Дмитрий", "Анастасия", "Илья", "Карина"].map((name, idx) => (
                   <div key={name} className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white" style={{ zIndex: 10 - idx }}>

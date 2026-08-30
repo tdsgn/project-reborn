@@ -63,7 +63,7 @@ function YandexCase() {
   return (
     <>
       <Header />
-      <div className="fixed right-6 top-[100px] z-[40] md:right-12 md:top-[120px]">
+      <div className="lv-case-close fixed right-6 top-[100px] z-[40] md:right-12 md:top-[120px]">
         <Link
           to="/cases"
           aria-label="Закрыть кейс"
@@ -74,7 +74,7 @@ function YandexCase() {
         </Link>
       </div>
 
-      <main className="relative w-full bg-white text-[#0a0a0a] pt-[80px]">
+      <main className="lv-case-page relative w-full bg-white text-[#0a0a0a] pt-[80px]">
         {/* TOP PROJECT NAV BAR */}
         <div className="relative flex w-full items-center justify-between px-8 py-12 md:px-12 md:py-20">
           <div className="flex items-center gap-6">
@@ -85,7 +85,7 @@ function YandexCase() {
             </span>
           </div>
 
-          <div className="flex items-center gap-6 md:gap-12">
+          <div className="lv-case-team flex items-center gap-6 md:gap-12">
             <div className="flex items-start -space-x-8 md:-space-x-12">
               {["Дмитрий", "Мария", "Ольга", "Полина"].map((name, idx) => (
                 <div

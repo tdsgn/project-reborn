@@ -467,7 +467,7 @@ function AwardsPage() {
                 приложений
               </p>
             </div>
-            <ul className="md:col-span-8 md:grid md:grid-cols-2">
+            <ul className="lv-award-list md:col-span-8 md:grid md:grid-cols-2">
               {MEDALS.map((m, i) => (
                 <li
                   key={`${m.project}-${i}`}
