@@ -18,7 +18,7 @@ function ClientsHorizontalMarquee() {
   const doubled = [...items, ...items];
   return (
     <div
-      className="hidden md:block"
+      className="lv-cases-marquee block"
       style={{
         overflow: "hidden",
         maskImage:
@@ -371,7 +371,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
             <CoverVideo mp4={c.cover} webm={c.webm} poster={c.poster} className={`absolute inset-0 h-full w-full object-cover transition-transform duration-[1200ms] ease-out will-change-transform group-hover:scale-[1.04] ${c.id === "astralinux" ? "lv-cover-astra" : ""}`} />
             <span className="absolute left-4 top-4 rounded-full bg-black/40 px-3 py-1.5 uppercase text-white backdrop-blur-md ring-1 ring-white/20" style={{ fontSize: "11px", fontWeight: 500, letterSpacing: "0.14em" }}>{c.client}</span>
             <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/55 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
-              <span className="grid h-[180px] w-[180px] place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[230px] md:w-[230px]" style={{ fontWeight: 400, fontSize: "clamp(18px, 1.35vw, 21px)", lineHeight: 1.2, letterSpacing: "-0.02em" }}>
+              <span className="lv-cta-circle grid h-[180px] w-[180px] place-items-center rounded-full bg-white text-center text-[#0a0a0a] transition-transform duration-500 scale-90 group-hover:scale-100 md:h-[230px] md:w-[230px]" style={{ fontWeight: 400, fontSize: "clamp(18px, 1.35vw, 21px)", lineHeight: 1.2, letterSpacing: "-0.02em" }}>
                 <span className="flex flex-col items-center gap-3"><ArrowUpRight className="h-[52px] w-[52px] md:h-16 md:w-16" strokeWidth={1.25} /><span>Смотреть кейс</span></span>
 
               </span>
@@ -577,7 +577,7 @@ function CasesPage() {
         <section className="relative w-full py-24 md:py-32">
           <div className="relative z-10 px-8 md:px-12">
             {/* Header */}
-            <div className="flex flex-col gap-10 md:flex-row md:items-end md:justify-between md:gap-16" style={{ marginBottom: "calc(6rem + 50px)" }}>
+            <div className="lv-cases-head flex flex-col gap-10 md:flex-row md:items-end md:justify-between md:gap-16" style={{ marginBottom: "calc(6rem + 50px)" }}>
               <div className="shrink-0">
                 <span
                   className="mb-8 block uppercase text-black/50"
@@ -598,7 +598,7 @@ function CasesPage() {
                 </h1>
               </div>
 
-              <div className="min-w-0 flex-1 md:pb-6" style={{ paddingTop: 120 }}>
+              <div className="lv-cases-marquee-wrap min-w-0 flex-1 md:pb-6" style={{ paddingTop: 120 }}>
                 <ClientsHorizontalMarquee />
               </div>
 
@@ -607,7 +607,7 @@ function CasesPage() {
 
 
             {/* Grid — chulakov-style airy gaps, second column offset down */}
-            <div className="grid grid-cols-1 gap-x-10 gap-y-16 md:grid-cols-2 md:gap-x-16 md:gap-y-52">
+            <div className="lv-cases-grid grid grid-cols-1 gap-x-10 gap-y-16 md:grid-cols-2 md:gap-x-16 md:gap-y-52">
 
               {shown.map((c, i) => (
                 <div

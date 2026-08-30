@@ -184,7 +184,7 @@ export function Media() {
               >
                 снимали для
               </div>
-              <div className="flex flex-wrap items-center gap-x-10 gap-y-5 md:gap-x-14 md:gap-y-6">
+              <div className="lv-logo-row flex flex-wrap items-center gap-x-10 gap-y-5 md:gap-x-14 md:gap-y-6">
                 {clientLogos.map((l) => (
                   <span
                     key={l.name}

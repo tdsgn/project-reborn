@@ -49,7 +49,7 @@ export function Podcast() {
                 href="https://youtube.com/@odnoynogoy"
                 target="_blank"
                 rel="noreferrer"
-                className="group/allep relative mt-[200px] inline-flex w-fit items-center gap-4 overflow-hidden rounded-full border border-black/25 py-4 pl-7 pr-3 text-[#0a0a0a] transition-colors hover:border-[#0a0a0a] hover:bg-[#0a0a0a] hover:text-white"
+                className="lv-allep group/allep relative mt-[200px] inline-flex w-fit items-center gap-4 overflow-hidden rounded-full border border-black/25 py-4 pl-7 pr-3 text-[#0a0a0a] transition-colors hover:border-[#0a0a0a] hover:bg-[#0a0a0a] hover:text-white"
                 style={{ fontSize: "clamp(18px, 1.2vw, 21px)", fontWeight: 500, letterSpacing: "-0.01em" }}
               >
                 <span className="relative block overflow-hidden">
@@ -80,7 +80,7 @@ export function Podcast() {
               >
                 снимали для
               </div>
-              <div className="flex flex-wrap items-center gap-x-10 gap-y-5 md:gap-x-14 md:gap-y-6">
+              <div className="lv-logo-row flex flex-wrap items-center gap-x-10 gap-y-5 md:gap-x-14 md:gap-y-6">
                 {clientLogos.map((l) => (
                   <span
                     key={l.name}
