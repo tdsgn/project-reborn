@@ -1069,3 +1069,122 @@ img.lv-img.is-loaded {
     transition: none;
   }
 }
+
+/* ==================================================================
+   Мобильные правки (≤767px) — кнопки, кейсы, медиа, награды, о нас
+================================================================== */
+@media (max-width: 767.98px) {
+  /* 1 + 7 — единые пропорциональные отступы у ВСЕХ кнопок/пилюль */
+  a[class*="rounded-full"],
+  button[class*="rounded-full"],
+  [role="button"][class*="rounded-full"],
+  a[class*="inline-flex"][class*="rounded-full"],
+  button[class*="inline-flex"][class*="rounded-full"] {
+    padding-left: max(18px, var(--lv-btn-pl, 0px)) !important;
+    padding-right: max(18px, var(--lv-btn-pr, 0px)) !important;
+  }
+  /* пилюли-иконки (квадратные кружки) не трогаем */
+  a[class*="rounded-full"][class*="w-1"],
+  a[class*="rounded-full"][class*="aspect-square"],
+  button[class*="rounded-full"][class*="w-1"],
+  span[class*="rounded-full"][class*="w-1"],
+  .lv-cta-circle,
+  .lv-stories-close,
+  .lv-podcast-play {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  /* CTA со стрелкой-кружком: слева больше, справа под кружок */
+  :is(a, button, span)[class*="inline-flex"][class*="rounded-full"][class*="pl-"] {
+    padding-left: 22px !important;
+    padding-right: 12px !important;
+  }
+  /* кнопки в сторис */
+  .lv-stories-viewer a[class*="rounded-full"],
+  .lv-stories-viewer button[class*="rounded-full"]:not(.lv-stories-close) {
+    padding-left: 26px !important;
+    padding-right: 26px !important;
+  }
+
+  /* 2 + 16 — никакого двойного отступа у кейсов и медиа */
+  .lv-case-card.lv-case-card { width: 100% !important; }
+
+  /* 4 — воздух между самими карточками, шапка списка как везде */
+  .lv-cases-grid { row-gap: 96px !important; }
+  .lv-cases-head.lv-cases-head { margin-bottom: 56px !important; }
+  .lv-cases-marquee-wrap { padding-top: 32px !important; }
+
+  /* 3 — бегущие логотипы в кейсах видны и на телефоне */
+  .lv-cases-marquee { display: block !important; }
+  .lv-cases-marquee span { margin-left: 18px !important; margin-right: 18px !important; height: 44px !important; }
+  .lv-cases-marquee img { max-width: 130px !important; }
+
+  /* 6 — разделители у всех цифр на «О нас» */
+  .about-stat { border-top: 1px solid hsl(var(--foreground) / 0.15) !important; }
+
+  /* 8 — звёзды/медали в наградах меньше, текст помещается */
+  .lv-medal.lv-medal { width: 92px !important; height: 92px !important; }
+  .lv-medal span[style*="font-size: 62px"] { font-size: 34px !important; }
+
+  /* 10 — заголовок нижнего CTA в наградах влезает в экран */
+  .lv-awards-cta-h2.lv-awards-cta-h2 { font-size: 38px !important; line-height: 1.02 !important; }
+
+  /* 12 — «23 человека» в одну строку */
+  .lv-authors-pill { white-space: nowrap !important; font-size: 12px !important; padding: 6px 12px !important; }
+
+  /* 13 — авторы в одну строку с горизонтальным скроллом */
+  .lv-authors-row {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+    margin-left: -13px; margin-right: -13px;
+    padding-left: 13px; padding-right: 13px;
+    scrollbar-width: none;
+  }
+  .lv-authors-row::-webkit-scrollbar { display: none; }
+  .lv-authors-row > li { flex: 0 0 auto; width: 104px !important; scroll-snap-align: start; }
+  .lv-authors-row > li > div:first-child { width: 88px !important; height: 88px !important; }
+
+  /* 14 — «Живые голоса команды»: горизонтальная лента, ничего не режется */
+  .lv-voices-row {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+  }
+  .lv-voices-row > li { flex: 0 0 auto; width: 74vw !important; }
+
+  /* 15 — теги в одну строку со скроллом */
+  .lv-tag-row {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-left: -13px; margin-right: -13px;
+    padding-left: 13px; padding-right: 13px;
+    scrollbar-width: none;
+  }
+  .lv-tag-row::-webkit-scrollbar { display: none; }
+  .lv-tag-row > li { flex: 0 0 auto; }
+  .lv-tag-row button { padding: 12px 20px !important; font-size: 16px !important; }
+
+  /* 17 — заголовок статьи крупнее, автор компактнее */
+  .lv-media-title.lv-media-title { font-size: 26px !important; }
+  .lv-media-author > span:first-child { width: 44px !important; height: 44px !important; }
+  .lv-media-author .lv-media-author-name { font-size: 14px !important; }
+  .lv-media-author .lv-media-author-role { font-size: 9px !important; }
+
+  /* 18 — «Смотреть все выпуски» ближе к тексту */
+  .lv-allep.lv-allep { margin-top: 28px !important; }
+
+  /* 19 — логотипы «снимали для» в одну строку со скроллом */
+  .lv-logo-row {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-left: -13px; margin-right: -13px;
+    padding-left: 13px; padding-right: 13px;
+    scrollbar-width: none;
+  }
+  .lv-logo-row::-webkit-scrollbar { display: none; }
+  .lv-logo-row > span { flex: 0 0 auto; height: 44px !important; }
+  .lv-logo-row img { max-width: 132px !important; }
+}
