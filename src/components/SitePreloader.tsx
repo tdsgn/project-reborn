@@ -183,16 +183,14 @@ export function SitePreloader() {
       }}
       aria-hidden="true"
     >
-      {/* Numbers */}
+      {/* Numbers — bottom-right corner, 20px offset */}
       <div
-        className="absolute right-0 overflow-hidden text-[#181818]"
+        className="absolute bottom-5 right-5 overflow-hidden text-[#181818]"
         style={{
-          bottom: "calc(50% + clamp(7px, 0.8vw, 17px))",
-          paddingRight: "clamp(25px, 3vw, 57px)",
           height: "1em",
           fontFamily: '"TT Firs Neue", Helvetica, Arial, sans-serif',
           fontWeight: 500,
-          fontSize: "clamp(97px, 13vw, 221px)",
+          fontSize: "clamp(64px, 10vw, 155px)",
           lineHeight: 1,
           letterSpacing: "-0.03em",
         }}
