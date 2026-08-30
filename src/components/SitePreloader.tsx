@@ -212,8 +212,10 @@ export function SitePreloader() {
 
       {/* Logo + phrase — centered above the line */}
       <div
-        className="absolute left-1/2 -translate-x-1/2 flex items-end gap-[2px]"
+        className="absolute flex items-end gap-[2px]"
         style={{
+          left: "50%",
+          transform: "translateX(-50%)",
           bottom: "calc(50% + clamp(19px, 2vw, 37px) + 1.5vh)",
           color: "#181818",
           fontFamily: '"Panton", "TT Firs Neue", Helvetica, Arial, sans-serif',
