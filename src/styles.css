@@ -212,6 +212,7 @@
    1:1 with nav-flip: current stack exits upward, identical stack enters from below. */
 .parametr-burger {
   position: relative;
+  top: 2px;
   display: flex;
   align-items: center;
   justify-content: center;
