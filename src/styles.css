@@ -1124,7 +1124,7 @@ img.lv-img.is-loaded {
   .lv-medal span[style*="font-size: 62px"] { font-size: 34px !important; }
 
   /* 10 — заголовок нижнего CTA в наградах влезает в экран */
-  .lv-awards-cta-h2.lv-awards-cta-h2 { font-size: 38px !important; line-height: 1.02 !important; }
+  .lv-awards-cta-h2.lv-awards-cta-h2 { font-size: 30px !important; line-height: 1.05 !important; word-break: normal !important; }
 
   /* 12 — «23 человека» в одну строку */
   .lv-authors-pill { white-space: nowrap !important; font-size: 12px !important; padding: 6px 12px !important; }
