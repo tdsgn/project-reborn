@@ -1244,6 +1244,30 @@ img.lv-img.is-loaded {
     margin-left: 0 !important;
   }
 
+  /* Внутренний отступ нужен только настоящим текстовым карточкам.
+     Контейнеры секций, видео и изображения этим правилом не затрагиваются. */
+  .lv-case-page :is(div, article, figure, blockquote)[class*="p-"][class*="rounded-"]:is([class*="bg-"], [class*="border"]):not([class*="rounded-full"]),
+  main figure[class*="p-"][class*="rounded-"][class*="bg-"] {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+
+  /* Автор в цитате: кружок не сжимается даже рядом с длинной подписью. */
+  .lv-case-quote-author {
+    width: 88px !important;
+    height: 88px !important;
+    min-width: 88px !important;
+    aspect-ratio: 1 / 1 !important;
+    flex-shrink: 0 !important;
+    border-radius: 9999px !important;
+  }
+  .lv-case-quote-author img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: inherit !important;
+  }
+
   /* кнопки закрытия кейса и статьи */
   .lv-case-close.lv-case-close,
   .lv-media-close.lv-media-close { right: 12px !important; top: 76px !important; }

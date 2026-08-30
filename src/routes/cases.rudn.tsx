@@ -495,7 +495,7 @@ function RudnCase() {
                         «Проект по обновлению учебно-научного информационного библиотечного центра РУДН (УНИБЦ РУДН) стал для нас настоящим вызовом. Нам нужно было не просто обновить дизайн, а полностью переосмыслить подход к предоставлению цифровых услуг в университете, объединив десятки разрозненных сервисов в единую, удобную и безопасную экосистему».
                       </p>
                       <div className="mt-16 flex items-center gap-8">
-                         <div className="h-32 w-32 md:h-40 md:w-40 overflow-hidden rounded-full border-4 border-white shadow-xl flex items-center justify-center bg-neutral-200">
+                          <div className="lv-case-quote-author h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl flex items-center justify-center bg-neutral-200 md:h-40 md:w-40">
                             <img loading="lazy" decoding="async" src={byName("Анастасия").photo} alt="Анастасия Дикович" className="h-full w-full object-cover object-[center_20%]" style={{ objectPosition: "50% 20%" }} />
                          </div>
                          <div>
