@@ -1,6 +1,8 @@
 export type Talk = {
   /** Вертикальное видео 9:16 (mp4, h264, сжатое) */
   src: string;
+  /** Лёгкий беззвучный луп для превью-карточек */
+  preview: string;
   poster: string;
   speaker: string;
   role: string;
@@ -15,6 +17,7 @@ const base = "/media/talks";
 export const TALKS = {
   about: {
     src: `${base}/talk-about_tdsgn.mp4`,
+    preview: `${base}/talk-about_tdsgn-preview.mp4`,
     poster: `${base}/talk-about_tdsgn.jpg`,
     speaker: "Анастасия",
     role: "директор студии",
@@ -23,6 +26,7 @@ export const TALKS = {
   },
   principles: {
     src: `${base}/talk-principal.mp4`,
+    preview: `${base}/talk-principal-preview.mp4`,
     poster: `${base}/talk-principal.jpg`,
     speaker: "Валерий",
     role: "основатель студии",
@@ -31,6 +35,7 @@ export const TALKS = {
   },
   rudn: {
     src: `${base}/talk-rudn.mp4`,
+    preview: `${base}/talk-rudn-preview.mp4`,
     poster: `${base}/talk-rudn.jpg`,
     speaker: "Анастасия",
     role: "директор студии",
@@ -39,6 +44,7 @@ export const TALKS = {
   },
   alfacapital: {
     src: `${base}/talk-alfa.mp4`,
+    preview: `${base}/talk-alfa-preview.mp4`,
     poster: `${base}/talk-alfa.jpg`,
     speaker: "Валерий",
     role: "основатель студии",

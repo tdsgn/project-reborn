@@ -93,7 +93,7 @@ function YandexCase() {
                   className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white"
                   style={{ zIndex: 10 - idx }}
                 >
-                  <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                  <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-[center_20%]" />
                 </div>
               ))}
             </div>
@@ -243,7 +243,7 @@ function YandexCase() {
           <ScrollReveal direction="up">
             <div className="mx-auto flex w-full max-w-[720px] lg:max-w-[1000px] flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5">
               <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                <img loading="lazy" decoding="async" src={byName("Дмитрий").photo} alt="Дмитрий" className="h-full w-full object-cover object-top scale-110" />
+                <img loading="lazy" decoding="async" src={byName("Дмитрий").photo} alt="Дмитрий" className="h-full w-full object-cover object-[center_20%]" />
               </div>
               <div className="flex flex-col gap-6">
                 <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">

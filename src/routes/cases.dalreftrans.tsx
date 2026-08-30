@@ -72,7 +72,7 @@ function DalreftransCase() {
               <div className="flex items-start -space-x-8 md:-space-x-12">
                 {["Дмитрий", "Анастасия", "Илья", "Мария"].map((name, idx) => (
                   <div key={name} className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white" style={{ zIndex: 10 - idx }}>
-                    <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                    <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-[center_20%]" />
                   </div>
                 ))}
               </div>
@@ -210,7 +210,7 @@ function DalreftransCase() {
                     <img loading="lazy" decoding="async" 
                       src={byName("Мария").photo} 
                       alt="Мария" 
-                      className="h-full w-full object-cover object-top scale-110"
+                      className="h-full w-full object-cover object-[center_20%]"
                     />
                   </div>
                   <div className="flex flex-col gap-6">
@@ -285,7 +285,7 @@ function DalreftransCase() {
                       <img loading="lazy" decoding="async" 
                         src={byName("Мария").photo} 
                         alt="Мария" 
-                        className="h-full w-full object-cover object-top scale-110"
+                        className="h-full w-full object-cover object-[center_20%]"
                       />
                     </div>
                     <div className="flex flex-col gap-6">
@@ -314,7 +314,7 @@ function DalreftransCase() {
                       <img loading="lazy" decoding="async" 
                         src={byName("Мария").photo} 
                         alt="Мария" 
-                        className="h-full w-full object-cover object-top scale-110"
+                        className="h-full w-full object-cover object-[center_20%]"
                       />
                     </div>
                     <div className="flex flex-col gap-6">
@@ -392,7 +392,7 @@ function DalreftransCase() {
                 <ScrollReveal direction="up">
                   <div className="flex flex-col md:flex-row gap-8 items-start bg-neutral-50 p-10 rounded-[40px] border border-black/5">
                     <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                      <img loading="lazy" decoding="async" src={byName("Илья").photo} alt="Илья" className="h-full w-full object-cover object-top scale-110" />
+                      <img loading="lazy" decoding="async" src={byName("Илья").photo} alt="Илья" className="h-full w-full object-cover object-[center_20%]" />
                     </div>
                     <div className="flex flex-col gap-4">
                       <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">
@@ -408,7 +408,7 @@ function DalreftransCase() {
                 <ScrollReveal direction="up" delay={0.2}>
                   <div className="flex flex-col md:flex-row gap-8 items-start bg-neutral-50 p-10 rounded-[40px] border border-black/5">
                     <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                      <img loading="lazy" decoding="async" src={byName("Карина").photo} alt="Карина" className="h-full w-full object-cover object-top scale-110" />
+                      <img loading="lazy" decoding="async" src={byName("Карина").photo} alt="Карина" className="h-full w-full object-cover object-[center_20%]" />
                     </div>
                     <div className="flex flex-col gap-4">
                       <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">
@@ -469,7 +469,7 @@ function DalreftransCase() {
 
                 <div className="mt-20 flex flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%] lg:w-[84%]">
                   <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                    <img loading="lazy" decoding="async" src={byName("Александр").photo} alt="Александр" className="h-full w-full object-cover object-top scale-110" />
+                    <img loading="lazy" decoding="async" src={byName("Александр").photo} alt="Александр" className="h-full w-full object-cover object-[center_20%]" />
                   </div>
                   <div className="flex flex-col gap-6">
                     <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">
@@ -532,7 +532,7 @@ function DalreftransCase() {
              <ScrollReveal direction="up">
                 <div className="flex flex-col md:flex-row gap-12 items-start bg-neutral-50 p-12 rounded-[40px] border border-black/5 md:w-[60%] lg:w-[84%]">
                    <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-white shadow-xl ring-1 ring-black/5">
-                      <img loading="lazy" decoding="async" src={byName("Валерий").photo} alt="Валерий Пеньков" className="h-full w-full object-cover object-top scale-110" />
+                      <img loading="lazy" decoding="async" src={byName("Валерий").photo} alt="Валерий Пеньков" className="h-full w-full object-cover object-[center_20%]" />
                    </div>
                    <div className="flex flex-col gap-6">
                       <p className="text-xl md:text-2xl font-light italic text-black/80 leading-snug">
