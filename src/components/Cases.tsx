@@ -315,7 +315,7 @@ function CaseCard({ c, onPlay }: { c: Case; onPlay: (c: Case) => void }) {
                   <img loading="lazy" decoding="async"
                     src={c.designer.avatar}
                     alt=""
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover/talk:scale-105"
+                    className="h-full w-full object-cover object-[center_20%] transition-transform duration-500 group-hover/talk:scale-105"
                   />
                 </span>
                 <span className="absolute -bottom-1 -right-1 grid h-7 w-7 place-items-center rounded-full bg-white text-[#0a0a0a] ring-[3px] ring-[#0a0a0a] transition-transform duration-300 group-hover/talk:scale-110 md:h-8 md:w-8">

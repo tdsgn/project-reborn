@@ -68,7 +68,7 @@ function RudnCase() {
               <div className="flex items-start -space-x-8 md:-space-x-12">
                 {["Дмитрий", "Анастасия", "Илья", "Карина"].map((name, idx) => (
                   <div key={name} className="relative h-24 w-24 md:h-[156px] md:w-[156px] overflow-hidden rounded-full border-[8px] border-white ring-1 ring-black/5 bg-white" style={{ zIndex: 10 - idx }}>
-                    <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-top scale-110" />
+                    <img loading="lazy" decoding="async" src={byName(name).photo} alt={name} title={name} className="h-full w-full object-cover object-[center_20%]" />
                   </div>
                 ))}
                 <div className="relative h-24 w-24 md:h-[156px] md:w-[156px] flex items-center justify-center rounded-full border-[8px] border-white bg-neutral-100 ring-1 ring-black/5 text-black/40 font-medium md:text-4xl" style={{ zIndex: 5 }}>
@@ -496,7 +496,7 @@ function RudnCase() {
                       </p>
                       <div className="mt-16 flex items-center gap-8">
                          <div className="h-32 w-32 md:h-40 md:w-40 overflow-hidden rounded-full border-4 border-white shadow-xl flex items-center justify-center bg-neutral-200">
-                            <img loading="lazy" decoding="async" src={byName("Анастасия").photo} alt="Анастасия Дикович" className="h-full w-full object-cover" style={{ objectPosition: "50% 20%" }} />
+                            <img loading="lazy" decoding="async" src={byName("Анастасия").photo} alt="Анастасия Дикович" className="h-full w-full object-cover object-[center_20%]" style={{ objectPosition: "50% 20%" }} />
                          </div>
                          <div>
                             <div className="text-3xl font-medium">Анастасия Дикович</div>
