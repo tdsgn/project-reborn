@@ -1091,7 +1091,9 @@ img.lv-img.is-loaded {
     padding-right: 26px !important;
   }
   /* круглые иконочные кнопки без текста — без принудительных отступов */
-  .lv-cta-circle, .lv-stories-close, .lv-podcast-play,
+  .lv-cta-circle, .lv-podcast-play,
+  .lv-stories-viewer button.lv-stories-close,
+  .lv-stories-viewer .lv-stories-close,
   :is(a, button)[class*="rounded-full"][class*="place-items-center"]:not([class*="px-"]) {
     padding-left: 0 !important;
     padding-right: 0 !important;
