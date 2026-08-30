@@ -1212,7 +1212,13 @@ img.lv-img.is-loaded {
   .about-stat:first-child { border-top-width: 0 !important; }
 
   /* — сторис: крестик под полосками прогресса, у самого края */
-  .lv-stories-close.lv-stories-close { top: 76px !important; right: 16px !important; }
+  .lv-stories-close.lv-stories-close {
+    position: fixed !important;
+    top: 14px !important;
+    right: 14px !important;
+    height: 46px !important;
+    width: 46px !important;
+  }
 
   /* ——— КЕЙСЫ ——— */
   /* подпись «Команда проекта» — под аватарками */
