@@ -14,7 +14,7 @@ export function CaseTalkCard({ talkKey, className = "" }: { talkKey: TalkKey; cl
 
   return (
     <>
-      <div className={`flex flex-col items-start gap-4 ${className}`}>
+      <div className={`lv-talk-card flex flex-col items-start gap-4 ${className}`}>
         <button
           onClick={() => setOpen(true)}
           aria-label={`${talk.speaker} — ${talk.title}`}
