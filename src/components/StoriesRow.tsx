@@ -611,14 +611,14 @@ export function StoriesRow() {
                   ))}
                 </svg>
                 <span
-                  className="absolute block overflow-hidden rounded-full"
+                  className="absolute block overflow-hidden rounded-full transition-transform duration-500 ease-out will-change-transform group-hover:scale-[1.08]"
                   style={{ inset: STROKE + PAD }}
                 >
                   <img
                     src={s.img}
                     alt={s.title}
                     loading="lazy"
-                    className={`block h-full w-full rounded-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.08] ${
+                    className={`block h-full w-full rounded-full object-cover ${
                       s.id === 9 ? "object-[center_0%]" : s.id === 10 ? "object-[center_30%]" : ""
                     }`}
                   />
