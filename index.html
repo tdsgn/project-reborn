@@ -69,6 +69,64 @@
       html[data-preloaded="1"] #__preloader_shell {
         display: none !important;
       }
+      #__preloader_shell .lv-shell-line {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 50%;
+        height: 1px;
+        background: rgba(24,24,24,0.15);
+      }
+      #__preloader_shell .lv-shell-line::after {
+        content: "";
+        display: block;
+        height: 100%;
+        width: 0%;
+        background: #181818;
+      }
+      #__preloader_shell .lv-shell-logo {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: calc(50% + clamp(19px, 2vw, 37px) + 1.5vh);
+        display: flex;
+        align-items: flex-end;
+        gap: 2px;
+        color: #181818;
+        font-family: "Panton", "TT Firs Neue", Helvetica, Arial, sans-serif;
+      }
+      #__preloader_shell .lv-shell-logo svg {
+        height: clamp(33px, 4vw, 65px);
+        width: auto;
+        display: block;
+      }
+      #__preloader_shell .lv-shell-phrase {
+        overflow: hidden;
+        height: 1.2em;
+        font-size: calc(clamp(33px, 4vw, 65px) * 1.4);
+        font-weight: 700;
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+        color: rgba(24,24,24,0.15);
+        margin-bottom: -0.18em;
+      }
+      #__preloader_shell .lv-shell-percent {
+        position: absolute;
+        bottom: 20px;
+        right: 20px;
+        font-family: "TT Firs Neue", Helvetica, Arial, sans-serif;
+        font-weight: 500;
+        font-size: clamp(64px, 10vw, 155px);
+        line-height: 1;
+        letter-spacing: -0.03em;
+        color: #181818;
+      }
+      @media (min-width: 768px) {
+        #__preloader_shell .lv-shell-percent {
+          bottom: 24px;
+          right: 24px;
+        }
+      }
     </style>
     <script>
       try {
