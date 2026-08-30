@@ -760,7 +760,7 @@ function TeamGrid() {
                 src={m.photo ?? AVATAR_URL}
                 alt={`${m.name}, ${m.role}`}
                 loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover transition-transform duration-[900ms] ease-out group-hover:scale-[1.04]"
+                className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform group-hover:scale-[1.04]"
               />
             </div>
             <div className="mt-6 flex flex-col gap-1">

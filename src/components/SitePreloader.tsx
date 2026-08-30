@@ -185,7 +185,7 @@ export function SitePreloader() {
     >
       {/* Numbers */}
       <div
-        className="absolute right-0 overflow-hidden text-[#181818]"
+        className="lv-preloader-nums absolute right-0 overflow-hidden text-[#181818]"
         style={{
           bottom: "calc(50% + clamp(7px, 0.8vw, 17px))",
           paddingRight: "clamp(25px, 3vw, 57px)",
