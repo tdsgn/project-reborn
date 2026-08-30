@@ -646,7 +646,7 @@ function ArticlePage() {
       </main>
 
       {/* Close */}
-      <div className="fixed right-6 top-[100px] z-[40] md:right-12 md:top-[120px]">
+      <div className="lv-media-close fixed right-6 top-[100px] z-[40] md:right-12 md:top-[120px]">
         <Link
           to="/blog"
           aria-label="Закрыть статью"
