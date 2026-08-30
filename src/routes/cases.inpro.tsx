@@ -101,7 +101,7 @@ function InproCase() {
   return (
     <>
       <Header />
-      <div className="fixed right-6 top-[100px] z-[40] md:right-12 md:top-[120px]">
+      <div className="lv-case-close fixed right-6 top-[100px] z-[40] md:right-12 md:top-[120px]">
         <Link
           to="/cases"
           aria-label="Закрыть кейс"
@@ -123,7 +123,7 @@ function InproCase() {
             </span>
           </div>
 
-          <div className="flex items-center gap-6 md:gap-12">
+          <div className="lv-case-team flex items-center gap-6 md:gap-12">
             <div className="flex items-start -space-x-8 md:-space-x-12">
               {["Евгения", "Дмитрий", "Мария", "Илья"].map((name, idx) => (
                 <div
