@@ -1185,3 +1185,64 @@ img.lv-img.is-loaded {
   .lv-logo-row > span { flex: 0 0 auto; height: 44px !important; }
   .lv-logo-row img { max-width: 132px !important; }
 }
+
+/* ==================================================================
+   Мобильные правки — итерация: сторис, кейсы, медиа, награды, о нас
+ ================================================================== */
+@media (max-width: 767.98px) {
+  /* — внутри блоков с фоном/скруглением отступы сохраняем (перебиваем обнуление) */
+  :is(div, li, article, figure, blockquote)[class*="p-"]:is([class*="rounded-"], [class*="bg-"], [class*="border"]):not([class*="rounded-full"]):not(section):not(main) {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+
+  /* — «Живые голоса команды»: пропорции ниже, никакого внутреннего скролла */
+  .lv-voices-row > li { width: 72vw !important; aspect-ratio: 3 / 4 !important; }
+  .lv-voices-row > li > div { overflow: hidden !important; }
+  .lv-voices-row > li p { font-size: 17px !important; line-height: 1.25 !important; }
+
+  /* — «Смотреть все выпуски» — воздух сверху */
+  .lv-allep.lv-allep { margin-top: 78px !important; }
+
+  /* — награды: у последней плашки нет нижней отбивки */
+  .lv-award-list > *:last-child { border-bottom: 0 !important; padding-bottom: 0 !important; }
+
+  /* — о нас: разделители между всеми цифрами */
+  .about-stat { border-top-width: 1px !important; border-top-style: solid !important; border-top-color: rgba(10, 10, 10, 0.15) !important; }
+  .about-stat:first-child { border-top-width: 0 !important; }
+
+  /* — сторис: крестик под полосками прогресса, у самого края */
+  .lv-stories-close.lv-stories-close { top: 76px !important; right: 16px !important; }
+
+  /* ——— КЕЙСЫ ——— */
+  /* подпись «Команда проекта» — под аватарками */
+  .lv-case-team { flex-direction: column !important; align-items: flex-start !important; gap: 12px !important; }
+  .lv-case-team > div:last-child { max-width: none !important; padding-top: 0 !important; }
+
+  /* видео «слово команды» — на всю ширину блока */
+  .lv-talk-card > button { width: 100% !important; }
+  .lv-talk-card > div { max-width: none !important; }
+
+  /* цифры и плитки — по одной в ряд */
+  .lv-case-page :is([class*="grid-cols-2"], [class*="grid-cols-3"], [class*="grid-cols-4"]) {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* ничего не липнет */
+  .lv-case-page .sticky { position: static !important; top: auto !important; }
+
+  /* длинные слова переносим, ничего не вылезает вправо */
+  .lv-case-page { overflow-x: clip; }
+  .lv-case-page :is(h1, h2, h3, h4, p, span, div) { overflow-wrap: anywhere; word-break: normal; hyphens: auto; }
+
+  /* скриншоты — всегда на всю ширину блока */
+  .lv-case-page :is(section, .lv-case-shot) img:not([class*="rounded-full"]):not([class*="h-1"]):not([class*="h-8"]):not([class*="h-12"]):not([class*="h-16"]) {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+  }
+
+  /* кнопка закрытия кейса — отступ как у бургера */
+  .lv-case-close.lv-case-close { right: 20px !important; top: 76px !important; }
+  .lv-case-close a { height: 52px !important; width: 52px !important; }
+}
