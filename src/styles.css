@@ -1097,6 +1097,12 @@ img.lv-img.is-loaded {
     padding-right: 0 !important;
   }
 
+  /* пилюли-обёртки (не a/button), например кнопка внутри карточки продукта */
+  :is(div, span, li)[class*="rounded-full"]:is([class*="px-6"], [class*="px-7"], [class*="px-8"], [class*="px-10"], [class*="px-12"]):not(.uppercase) {
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+  }
+
   /* 2 + 16 — никакого двойного отступа у кейсов и медиа */
   .lv-case-card.lv-case-card { width: 100% !important; }
 
