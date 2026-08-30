@@ -126,6 +126,23 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const router = useRouter();
+
+  // Яндекс.Метрика: SPA-переходы между роутами шлём вручную.
+  useEffect(() => {
+    const unsub = router.subscribe("onResolved", () => {
+      const ym = (window as unknown as { ym?: (...a: unknown[]) => void }).ym;
+      if (typeof ym === "function") {
+        ym(7992946, "hit", window.location.href, {
+          referer: document.referrer,
+          title: document.title,
+        });
+      }
+    });
+    return unsub;
+  }, [router]);
+
+
 
   return (
     <QueryClientProvider client={queryClient}>
