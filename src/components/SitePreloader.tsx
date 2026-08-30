@@ -183,14 +183,16 @@ export function SitePreloader() {
       }}
       aria-hidden="true"
     >
-      {/* Numbers — bottom-right corner, 20px offset */}
+      {/* Numbers */}
       <div
-        className="absolute bottom-5 right-5 overflow-hidden text-[#181818]"
+        className="absolute right-0 overflow-hidden text-[#181818]"
         style={{
+          bottom: "calc(50% + clamp(7px, 0.8vw, 17px))",
+          paddingRight: "clamp(25px, 3vw, 57px)",
           height: "1em",
           fontFamily: '"TT Firs Neue", Helvetica, Arial, sans-serif',
           fontWeight: 500,
-          fontSize: "clamp(64px, 10vw, 155px)",
+          fontSize: "clamp(97px, 13vw, 221px)",
           lineHeight: 1,
           letterSpacing: "-0.03em",
         }}
@@ -210,13 +212,12 @@ export function SitePreloader() {
         </div>
       </div>
 
-      {/* Logo + phrase — centered above the line */}
+      {/* Logo + phrase */}
       <div
-        className="absolute flex items-end gap-[2px]"
+        className="absolute left-0 flex items-end gap-[2px]"
         style={{
-          left: "50%",
-          transform: "translateX(-50%)",
           bottom: "calc(50% + clamp(19px, 2vw, 37px) + 1.5vh)",
+          paddingLeft: "clamp(25px, 3vw, 57px)",
           color: "#181818",
           fontFamily: '"Panton", "TT Firs Neue", Helvetica, Arial, sans-serif',
         }}

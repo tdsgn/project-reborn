@@ -357,13 +357,13 @@ export function Media() {
               draggable={false}
               className="lv-media-card group flex w-[85vw] shrink-0 flex-col sm:w-[60vw] md:w-[calc((100vw-3rem-12rem)/2.1)]"
             >
-              <div className="relative aspect-video w-full overflow-hidden rounded-[22px] bg-neutral-200 transition-all duration-700 ease-out will-change-transform group-hover:scale-[1.04] group-hover:shadow-[0_0_40px_rgba(0,0,0,0.15)] md:rounded-[28px]">
+              <div className="relative aspect-video w-full overflow-hidden rounded-[22px] bg-neutral-200 transition-shadow duration-500 group-hover:shadow-[0_0_40px_rgba(0,0,0,0.15)] md:rounded-[28px]">
                 <img
                   src={a.cover}
                   alt=""
                   loading="lazy"
                   draggable={false}
-                  className="pointer-events-none h-full w-full object-cover"
+                  className="pointer-events-none h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
 
                 <span
