@@ -838,7 +838,7 @@ html, body {
   :is(.px-5, .px-6, .px-8, .px-10, .px-12, .px-14, .px-\[40px\],
       .p-8, .p-10, .p-12,
       .pl-8, .pl-10, .pl-12, .pl-14,
-      .pr-8, .pr-10, .pr-12, .pr-14):not(a):not(button):not(input):not(label):not([role="button"]):not([class*="rounded-full"]):not([class*="inline-flex"]) {
+      .pr-8, .pr-10, .pr-12, .pr-14):not(a):not(button):not(input):not(label):not([role="button"]):not([class*="rounded-"]):not([class*="bg-"]):not([class*="border"]):not([class*="inline-flex"]) {
     padding-left: 0 !important;
     padding-right: 0 !important;
   }
@@ -1190,16 +1190,11 @@ img.lv-img.is-loaded {
    Мобильные правки — итерация: сторис, кейсы, медиа, награды, о нас
  ================================================================== */
 @media (max-width: 767.98px) {
-  /* — внутри блоков с фоном/скруглением отступы сохраняем (перебиваем обнуление) */
-  :is(div, li, article, figure, blockquote)[class*="p-"]:is([class*="rounded-"], [class*="bg-"], [class*="border"]):not([class*="rounded-full"]):not(section):not(main) {
-    padding-left: 20px !important;
-    padding-right: 20px !important;
-  }
-
   /* — «Живые голоса команды»: пропорции ниже, никакого внутреннего скролла */
-  .lv-voices-row > li { width: 72vw !important; aspect-ratio: 3 / 4 !important; }
-  .lv-voices-row > li > div { overflow: hidden !important; }
-  .lv-voices-row > li p { font-size: 17px !important; line-height: 1.25 !important; }
+  .lv-voices-row { align-items: stretch !important; overflow-y: clip !important; }
+  .lv-voices-row > li { width: 72vw !important; height: min(116vw, 520px) !important; aspect-ratio: auto !important; overflow: hidden !important; }
+  .lv-voices-row > li > div { min-height: 0 !important; overflow: hidden !important; }
+  .lv-voices-row > li p { overflow: hidden !important; font-size: 16px !important; line-height: 1.22 !important; }
 
   /* — «Смотреть все выпуски» — воздух сверху */
   .lv-allep.lv-allep { margin-top: 78px !important; }
@@ -1241,14 +1236,17 @@ img.lv-img.is-loaded {
   .lv-case-page { overflow-x: clip; }
   .lv-case-page :is(h1, h2, h3, h4, p, span, div) { overflow-wrap: anywhere; word-break: normal; hyphens: auto; }
 
-  /* скриншоты — всегда на всю ширину блока */
-  .lv-case-page :is(section, .lv-case-shot) img:not([class*="rounded-full"]):not([class*="h-1"]):not([class*="h-8"]):not([class*="h-12"]):not([class*="h-16"]) {
+  /* Только намеренно увеличенные десктопные скриншоты возвращаем в поток.
+     Обложки и остальные медиа сохраняют исходные размеры/пропорции. */
+  .lv-case-page img[class*="w-[120%]"] {
     width: 100% !important;
     max-width: 100% !important;
-    height: auto !important;
+    margin-left: 0 !important;
   }
 
-  /* кнопка закрытия кейса — отступ как у бургера */
-  .lv-case-close.lv-case-close { right: 20px !important; top: 76px !important; }
+  /* кнопки закрытия кейса и статьи */
+  .lv-case-close.lv-case-close,
+  .lv-media-close.lv-media-close { right: 12px !important; top: 76px !important; }
   .lv-case-close a { height: 52px !important; width: 52px !important; }
+  .lv-media-close a { height: 52px !important; width: 52px !important; }
 }

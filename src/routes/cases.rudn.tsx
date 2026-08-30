@@ -290,16 +290,16 @@ function RudnCase() {
                   </div>
                   <div className="md:col-span-8 flex flex-col gap-20">
                     <ScrollReveal direction="up">
-                      <img loading="lazy" decoding="async" src={rudnDesign1.url} alt="Дизайн-система 1" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
+                      <img loading="lazy" decoding="async" src={rudnDesign1.url} alt="Дизайн-система 1" className="lv-case-wide-shot w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
                     </ScrollReveal>
                     <ScrollReveal direction="up">
-                      <img loading="lazy" decoding="async" src={rudnDesign2.url} alt="Дизайн-система 2" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
+                      <img loading="lazy" decoding="async" src={rudnDesign2.url} alt="Дизайн-система 2" className="lv-case-wide-shot w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
                     </ScrollReveal>
                     <ScrollReveal direction="up">
-                      <img loading="lazy" decoding="async" src={rudnDesign3.url} alt="Дизайн-система 3" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
+                      <img loading="lazy" decoding="async" src={rudnDesign3.url} alt="Дизайн-система 3" className="lv-case-wide-shot w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
                     </ScrollReveal>
                     <ScrollReveal direction="up">
-                      <img loading="lazy" decoding="async" src={rudnDesign4.url} alt="Дизайн-система 4" className="w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
+                      <img loading="lazy" decoding="async" src={rudnDesign4.url} alt="Дизайн-система 4" className="lv-case-wide-shot w-[120%] -ml-[20%] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.15)] transition-transform hover:scale-[1.02] duration-700 rounded-[20px]" />
                     </ScrollReveal>
                 </div>
               </div>
