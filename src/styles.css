@@ -1315,3 +1315,22 @@ img.lv-img.is-loaded {
     padding-right: 0 !important;
   }
 }
+
+/* Авторы медиа: на ноутбуках держим всех + «+16» в одну строку */
+@media (min-width: 768px) and (max-width: 1599px) {
+  .lv-authors-row {
+    flex-wrap: nowrap !important;
+    column-gap: 8px !important;
+  }
+  .lv-authors-row > li {
+    flex: 0 0 auto;
+    width: 96px !important;
+  }
+  .lv-authors-row > li > div:first-child {
+    width: 84px !important;
+    height: 84px !important;
+    font-size: 19px !important;
+  }
+  .lv-authors-row > li > div:nth-child(2) { font-size: 15px !important; }
+  .lv-authors-row > li > div:nth-child(3) { font-size: 11px !important; }
+}
