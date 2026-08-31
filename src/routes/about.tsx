@@ -921,23 +921,29 @@ function LifeInside() {
         </div>
       </div>
 
-      <div className="mt-16 w-full overflow-hidden md:mt-24">
-        <div className="flex w-max animate-[life-marquee_60s_linear_infinite] gap-4 md:gap-6">
+      <div className="lv-life-marquee mt-16 w-full overflow-hidden md:mt-24">
+        <div
+          className="flex w-max animate-[life-marquee_60s_linear_infinite] gap-4 md:gap-6"
+          style={{ willChange: "transform", transform: "translateZ(0)", backfaceVisibility: "hidden" }}
+        >
           {[...LIFE_PHOTOS, ...LIFE_PHOTOS].map((src, i) => (
             <div
               key={i}
-              className="relative h-[520px] shrink-0 overflow-hidden bg-neutral-100 md:h-[820px]"
+              className="lv-life-item relative h-[520px] w-[300px] shrink-0 overflow-hidden bg-neutral-100 md:h-[820px] md:w-auto"
             >
               <img
                 src={src}
                 alt="Жизнь студии"
-                loading="lazy"
-                className="block h-full w-auto object-contain"
+                loading="eager"
+                decoding="async"
+                draggable={false}
+                className="block h-full w-full object-cover md:w-auto md:object-contain"
               />
             </div>
           ))}
         </div>
       </div>
+
 
       <div className="h-[140px] md:h-[200px]" />
 
