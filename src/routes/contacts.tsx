@@ -11,16 +11,16 @@ import directorPortrait from "@/assets/director-portrait.webp";
 export const Route = createFileRoute("/contacts")({
   head: () => ({
     meta: [
-      { title: "Контакты — Студия Т: почта, мессенджеры, офис" },
+      { title: "Контакты — Т-студия: почта, мессенджеры, офис" },
       {
         name: "description",
         content:
-          "Контакты Студии Т: почта mail@tdsgn.ru, Telegram и WhatsApp, схема проезда. Оставьте заявку — обсудим задачу и сроки.",
+          "Контакты Т-студии: почта mail@tdsgn.ru, Telegram и WhatsApp, схема проезда. Оставьте заявку — обсудим задачу и сроки.",
       },
-      { property: "og:title", content: "Контакты — Студия Т: почта, мессенджеры, офис" },
+      { property: "og:title", content: "Контакты — Т-студия: почта, мессенджеры, офис" },
       {
         property: "og:description",
-        content: "Свяжитесь со Студией Т: mail@tdsgn.ru, Telegram, WhatsApp. Обсудим ваш проект.",
+        content: "Свяжитесь с Т-студией: mail@tdsgn.ru, Telegram, WhatsApp. Обсудим ваш проект.",
       },
       { property: "og:url", content: "/contacts" },
     ],
@@ -169,7 +169,7 @@ function ContactsPage() {
             <div className="md:col-span-7">
               {/* Featured CEO Telegram card */}
               <a
-                href="https://t.me/vpenkoff"
+                href="https://t.me/penkoffvaleriy"
                 target="_blank"
                 rel="noreferrer"
                 className="ceo-channel-card group relative block w-full max-w-[528px] overflow-hidden rounded-2xl border border-foreground bg-foreground text-background hover:bg-background hover:text-foreground"
@@ -291,7 +291,7 @@ function ContactsPage() {
         <DirectorQuoteSection />
 
         {/* Form section — 1:1 parametr */}
-        <section className="relative w-full px-8 pb-16 pt-0 md:px-14 md:pb-24 md:pt-0">
+        <section id="zayavka" className="relative w-full scroll-mt-24 px-8 pb-16 pt-0 md:px-14 md:pb-24 md:pt-0">
           {/* Full-height vertical divider */}
           <div
             aria-hidden="true"
@@ -438,7 +438,12 @@ function ContactsPage() {
                       >
                         Я соглашаюсь на обработку
                         <br />
-                        <a href="#" className="underline decoration-foreground/70 underline-offset-2 transition-colors duration-300 ease-out hover:text-foreground">
+                        <a
+                          href="/docs/soglasie-na-obrabotku-personalnyh-dannyh.pdf"
+                          target="_blank"
+                          rel="noreferrer"
+                          onClick={(e) => e.stopPropagation()}
+                          className="underline decoration-foreground/70 underline-offset-2 transition-colors duration-300 ease-out hover:text-foreground">
                           персональных данных
                         </a>
                       </ParametrCheckbox>
@@ -795,7 +800,7 @@ function DirectorQuoteSection() {
           {/* CTA — inside the left column */}
           <div style={{ marginTop: "98px" }}>
             <a
-              href="https://t.me/vpenkoff"
+              href="https://t.me/penkoffvaleriy"
               target="_blank"
               rel="noreferrer"
               className="contacts-cta group/writepersonal relative inline-flex items-center gap-6 overflow-hidden rounded-full border border-white/25 py-4 pl-8 pr-3 text-white transition-colors hover:border-white hover:bg-white hover:text-[oklch(0.08_0_0)] md:py-5 md:pl-10 md:pr-4"
@@ -891,7 +896,7 @@ function DirectorQuoteSection() {
               </div>
             </div>
             <a
-              href="https://t.me/vpenkoff"
+              href="https://t.me/penkoffvaleriy"
               target="_blank"
               rel="noreferrer"
               className="hidden text-white transition-opacity hover:opacity-70 md:block"
