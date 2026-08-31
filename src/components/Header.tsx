@@ -408,7 +408,7 @@ export function Header() {
               </svg>
             </button>
             <a
-              href="/contacts"
+              href="/contacts#zayavka"
               onClick={() => setOpen(false)}
               className="group/contact hidden cursor-pointer items-center gap-3 overflow-hidden rounded-full border border-foreground bg-foreground px-5 py-2.5 uppercase text-background transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-transparent hover:text-foreground hover:shadow-[0_10px_26px_rgba(0,0,0,0.18)] lg:inline-flex"
               style={{

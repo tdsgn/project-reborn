@@ -750,7 +750,7 @@ function AwardsPage() {
             </h2>
             <div className="md:col-span-4 flex justify-center md:-ml-72 md:justify-start">
               <a
-                href="/contacts"
+                href="/contacts#zayavka"
                 className="group/cta relative grid aspect-square w-48 place-items-center overflow-hidden rounded-full border border-foreground bg-foreground text-background transition-all duration-500 ease-out hover:-translate-y-1 hover:bg-transparent hover:text-foreground hover:shadow-[0_24px_60px_-20px_rgba(0,0,0,0.35)] md:w-64"
                 style={{ fontSize: "26px", fontWeight: 300, letterSpacing: "-0.01em", lineHeight: 1.05 }}
               >

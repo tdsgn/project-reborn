@@ -642,6 +642,7 @@ function AxoftCase() {
 
             <Link
               to="/contacts"
+              hash="zayavka"
               className="group relative inline-flex items-center gap-6 overflow-hidden rounded-full border border-black py-8 pl-16 pr-6 text-white bg-black transition-all hover:bg-white hover:text-black duration-500"
             >
               <span className="relative z-10 text-2xl font-medium tracking-tight">Обсудить проект</span>

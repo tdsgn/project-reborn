@@ -359,6 +359,7 @@ function TishinaCase() {
             </h2>
             <Link
               to="/contacts"
+              hash="zayavka"
               className="group relative inline-flex items-center gap-6 overflow-hidden rounded-full border border-black/25 py-5 pl-10 pr-4 text-white bg-black transition-colors hover:border-black hover:bg-white hover:text-black"
             >
               <span
