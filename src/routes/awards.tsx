@@ -18,13 +18,13 @@ import silverStarAsset from "@/assets/silver-star-v2.mp4.asset.json";
 export const Route = createFileRoute("/awards")({
   head: () => ({
     meta: [
-      { title: "Награды — Студия Т в рейтингах и конкурсах digital" },
+      { title: "Награды — Т-студия в рейтингах и конкурсах digital" },
       {
         name: "description",
         content:
-          "127 наград международных и федеральных отраслевых конкурсов: Awwwards, CSS Design Awards, Tagline, Золотой сайт, Рейтинг Рунета. Студия Т входит в сотню лучших разработчиков России и 40 самых известных SMM-агентств.",
+          "127 наград международных и федеральных отраслевых конкурсов: Awwwards, CSS Design Awards, Tagline, Золотой сайт, Рейтинг Рунета. Т-студия входит в сотню лучших разработчиков России и 40 самых известных SMM-агентств.",
       },
-      { property: "og:title", content: "Награды — Студия Т в рейтингах и конкурсах digital" },
+      { property: "og:title", content: "Награды — Т-студия в рейтингах и конкурсах digital" },
       {
         property: "og:description",
         content:
@@ -750,7 +750,7 @@ function AwardsPage() {
             </h2>
             <div className="md:col-span-4 flex justify-center md:-ml-72 md:justify-start">
               <a
-                href="/contacts"
+                href="/contacts#zayavka"
                 className="group/cta relative grid aspect-square w-48 place-items-center overflow-hidden rounded-full border border-foreground bg-foreground text-background transition-all duration-500 ease-out hover:-translate-y-1 hover:bg-transparent hover:text-foreground hover:shadow-[0_24px_60px_-20px_rgba(0,0,0,0.35)] md:w-64"
                 style={{ fontSize: "26px", fontWeight: 300, letterSpacing: "-0.01em", lineHeight: 1.05 }}
               >

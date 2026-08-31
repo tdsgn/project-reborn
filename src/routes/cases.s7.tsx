@@ -275,6 +275,7 @@ function S7Case() {
               </h2>
               <Link
                 to="/contacts"
+              hash="zayavka"
                 className="group relative inline-flex items-center gap-6 overflow-hidden rounded-full border border-white/25 py-8 pl-12 pr-6 text-black bg-white transition-colors hover:bg-black hover:text-white hover:border-white"
               >
                 <span style={{ fontSize: "clamp(21px, 1.5vw, 25px)", fontWeight: 500 }}>Обсудить проект</span>

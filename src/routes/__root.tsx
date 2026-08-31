@@ -80,13 +80,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Т-студия — сложные digital-проекты с сильной упаковкой / создание сайтов, сервисов и мобильных приложений / дизайн и креатив" },
-      { name: "description", content: "Digital-агентство Студия Т: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
+      { name: "description", content: "Digital-агентство Т-студия: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:title", content: "Т-студия — сложные digital-проекты с сильной упаковкой / создание сайтов, сервисов и мобильных приложений / дизайн и креатив" },
       { name: "twitter:title", content: "Т-студия — сложные digital-проекты с сильной упаковкой / создание сайтов, сервисов и мобильных приложений / дизайн и креатив" },
-      { property: "og:description", content: "Digital-агентство Студия Т: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
-      { name: "twitter:description", content: "Digital-агентство Студия Т: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
+      { property: "og:description", content: "Digital-агентство Т-студия: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
+      { name: "twitter:description", content: "Digital-агентство Т-студия: 17 лет запускаем и развиваем цифровые продукты. Сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети, видеопродакшн и креатив с AI." },
       { property: "og:image", content: "https://tdsgn.ru/media/site/og-cover.webp" },
       { name: "twitter:image", content: "https://tdsgn.ru/media/site/og-cover.webp" },
     ],
@@ -97,8 +97,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Organization",
-          name: "Студия Т",
-          alternateName: ["Studio T", "tdsgn"],
+          name: "Т-студия",
+          alternateName: ["Студия Т", "Studio T", "tdsgn"],
           description:
             "Digital-агентство полного цикла: сайты, сервисы, мобильные приложения, корпоративные порталы, реклама, соцсети и видеопродакшн.",
           email: "mail@tdsgn.ru",
@@ -143,6 +143,27 @@ function RootComponent() {
   }, [router]);
 
 
+
+  // Останавливаем всё воспроизводимое видео/аудио при переходах между страницами
+  useEffect(() => {
+    const stopAll = () => {
+      document.querySelectorAll("video, audio").forEach((el) => {
+        const m = el as HTMLMediaElement;
+        try {
+          m.pause();
+          if (m.tagName === "VIDEO") m.muted = true;
+        } catch {
+          /* no-op */
+        }
+      });
+    };
+    const unsubBefore = router.subscribe("onBeforeNavigate", stopAll);
+    const unsubResolved = router.subscribe("onResolved", stopAll);
+    return () => {
+      unsubBefore();
+      unsubResolved();
+    };
+  }, [router]);
 
   return (
     <QueryClientProvider client={queryClient}>

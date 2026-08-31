@@ -11,16 +11,16 @@ import directorPortrait from "@/assets/director-portrait.webp";
 export const Route = createFileRoute("/contacts")({
   head: () => ({
     meta: [
-      { title: "Контакты — Студия Т: почта, мессенджеры, офис" },
+      { title: "Контакты — Т-студия: почта, мессенджеры, офис" },
       {
         name: "description",
         content:
-          "Контакты Студии Т: почта mail@tdsgn.ru, Telegram и WhatsApp, схема проезда. Оставьте заявку — обсудим задачу и сроки.",
+          "Контакты Т-студии: почта mail@tdsgn.ru, Telegram и WhatsApp, схема проезда. Оставьте заявку — обсудим задачу и сроки.",
       },
-      { property: "og:title", content: "Контакты — Студия Т: почта, мессенджеры, офис" },
+      { property: "og:title", content: "Контакты — Т-студия: почта, мессенджеры, офис" },
       {
         property: "og:description",
-        content: "Свяжитесь со Студией Т: mail@tdsgn.ru, Telegram, WhatsApp. Обсудим ваш проект.",
+        content: "Свяжитесь с Т-студией: mail@tdsgn.ru, Telegram, WhatsApp. Обсудим ваш проект.",
       },
       { property: "og:url", content: "/contacts" },
     ],
@@ -70,6 +70,22 @@ function ContactsPage() {
     setEmailCopied(true);
     setTimeout(() => setEmailCopied(false), 2000);
   };
+
+  // Скролл к форме заявки при переходе с якорем #zayavka
+  useEffect(() => {
+    if (typeof window === "undefined" || window.location.hash !== "#zayavka") return;
+    let tries = 0;
+    const jump = () => {
+      const el = document.getElementById("zayavka");
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+      if (tries++ < 20) setTimeout(jump, 100);
+    };
+    const t = setTimeout(jump, 250);
+    return () => clearTimeout(t);
+  }, []);
 
 
   return (
@@ -291,7 +307,7 @@ function ContactsPage() {
         <DirectorQuoteSection />
 
         {/* Form section — 1:1 parametr */}
-        <section className="relative w-full px-8 pb-16 pt-0 md:px-14 md:pb-24 md:pt-0">
+        <section id="zayavka" className="relative w-full scroll-mt-24 px-8 pb-16 pt-0 md:px-14 md:pb-24 md:pt-0">
           {/* Full-height vertical divider */}
           <div
             aria-hidden="true"
@@ -438,7 +454,12 @@ function ContactsPage() {
                       >
                         Я соглашаюсь на обработку
                         <br />
-                        <a href="#" className="underline decoration-foreground/70 underline-offset-2 transition-colors duration-300 ease-out hover:text-foreground">
+                        <a
+                          href="/docs/soglasie-na-obrabotku-personalnyh-dannyh.pdf"
+                          target="_blank"
+                          rel="noreferrer"
+                          onClick={(e) => e.stopPropagation()}
+                          className="underline decoration-foreground/70 underline-offset-2 transition-colors duration-300 ease-out hover:text-foreground">
                           персональных данных
                         </a>
                       </ParametrCheckbox>
@@ -795,7 +816,7 @@ function DirectorQuoteSection() {
           {/* CTA — inside the left column */}
           <div style={{ marginTop: "98px" }}>
             <a
-              href="https://t.me/vpenkoff"
+              href="https://t.me/penkoffvaleriy"
               target="_blank"
               rel="noreferrer"
               className="contacts-cta group/writepersonal relative inline-flex items-center gap-6 overflow-hidden rounded-full border border-white/25 py-4 pl-8 pr-3 text-white transition-colors hover:border-white hover:bg-white hover:text-[oklch(0.08_0_0)] md:py-5 md:pl-10 md:pr-4"

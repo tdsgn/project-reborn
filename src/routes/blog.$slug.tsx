@@ -14,7 +14,7 @@ export const Route = createFileRoute("/blog/$slug")({
     const content = ARTICLE_CONTENT[params.slug];
     const title = post?.title ?? content?.title ?? "Статья";
     const description =
-      content?.lede || post?.excerpt || "Медиа digital-агентства Студия Т.";
+      content?.lede || post?.excerpt || "Медиа digital-агентства Т-студия.";
     return {
       meta: [
         { title: `${title} — Медиа Студии Т` },
