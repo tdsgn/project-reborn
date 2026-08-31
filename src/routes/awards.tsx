@@ -18,13 +18,13 @@ import silverStarAsset from "@/assets/silver-star-v2.mp4.asset.json";
 export const Route = createFileRoute("/awards")({
   head: () => ({
     meta: [
-      { title: "Награды — Студия Т в рейтингах и конкурсах digital" },
+      { title: "Награды — Т-студия в рейтингах и конкурсах digital" },
       {
         name: "description",
         content:
-          "127 наград международных и федеральных отраслевых конкурсов: Awwwards, CSS Design Awards, Tagline, Золотой сайт, Рейтинг Рунета. Студия Т входит в сотню лучших разработчиков России и 40 самых известных SMM-агентств.",
+          "127 наград международных и федеральных отраслевых конкурсов: Awwwards, CSS Design Awards, Tagline, Золотой сайт, Рейтинг Рунета. Т-студия входит в сотню лучших разработчиков России и 40 самых известных SMM-агентств.",
       },
-      { property: "og:title", content: "Награды — Студия Т в рейтингах и конкурсах digital" },
+      { property: "og:title", content: "Награды — Т-студия в рейтингах и конкурсах digital" },
       {
         property: "og:description",
         content:

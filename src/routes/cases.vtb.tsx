@@ -33,7 +33,7 @@ import info2blob from "@/assets/cases/vtb/info-2-blob.png.asset.json";
 export const Route = createFileRoute("/cases/vtb")({
   head: () => ({
     meta: [
-      { title: "ВТБ Капитал — дизайн публикаций для соцсетей · Студия Т" },
+      { title: "ВТБ Капитал — дизайн публикаций для соцсетей · Т-студия" },
       {
         name: "description",
         content:
