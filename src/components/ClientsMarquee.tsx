@@ -13,11 +13,12 @@ const ROW_B: Logo[] = LOGOS.slice(7).concat(LOGOS.slice(0, 7)).reverse();
 
 function LogoItem({ logo }: { logo: Logo }) {
   return (
-    <span className="mx-10 flex h-16 shrink-0 items-center md:mx-14 md:h-[74px]">
+    <span className="mx-10 flex h-16 min-w-[120px] shrink-0 items-center justify-center md:mx-14 md:h-[74px] md:min-w-[150px]">
       <img
         src={logo.url}
         alt={logo.name}
-        loading="lazy"
+        loading="eager"
+        decoding="async"
         draggable={false}
         style={logo.offsetY ? { transform: `translateY(${logo.offsetY}px)` } : undefined}
         className="h-full w-auto max-w-[230px] object-contain opacity-75 grayscale transition duration-300 hover:opacity-100 hover:grayscale-0 md:max-w-[276px]"
@@ -25,6 +26,7 @@ function LogoItem({ logo }: { logo: Logo }) {
     </span>
   );
 }
+
 
 function Row({ items, direction }: { items: Logo[]; direction: "left" | "right" }) {
   // Repeat enough times that one -50% shift lines up perfectly with the next copy.
