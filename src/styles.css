@@ -757,13 +757,19 @@ html, body {
 
 /* Полноэкранный просмотр сторис (карусель как в Instagram / ochen.digital) */
 .lv-stories-viewer {
-  --st-h: 82vh;
+  --st-h: 90vh;
   --st-w: calc(var(--st-h) * 9 / 16);
   --st-gap: calc(var(--st-w) * 0.12);
 }
 @media (max-width: 768px) {
   .lv-stories-viewer { --st-h: 100dvh; --st-w: 100vw; --st-gap: 0px; }
 }
+
+/* Видео-сторис (модалка «слово команды») — тоже крупнее на ноутбуках */
+@media (min-width: 768px) {
+  .lv-talk-modal { height: 90vh !important; }
+}
+
 
 .lv-story-slide {
   transition: filter 350ms ease;
