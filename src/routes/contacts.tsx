@@ -71,6 +71,22 @@ function ContactsPage() {
     setTimeout(() => setEmailCopied(false), 2000);
   };
 
+  // Скролл к форме заявки при переходе с якорем #zayavka
+  useEffect(() => {
+    if (typeof window === "undefined" || window.location.hash !== "#zayavka") return;
+    let tries = 0;
+    const jump = () => {
+      const el = document.getElementById("zayavka");
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+      if (tries++ < 20) setTimeout(jump, 100);
+    };
+    const t = setTimeout(jump, 250);
+    return () => clearTimeout(t);
+  }, []);
+
 
   return (
     <>
