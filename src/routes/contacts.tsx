@@ -169,7 +169,7 @@ function ContactsPage() {
             <div className="md:col-span-7">
               {/* Featured CEO Telegram card */}
               <a
-                href="https://t.me/penkoffvaleriy"
+                href="https://t.me/vpenkoff"
                 target="_blank"
                 rel="noreferrer"
                 className="ceo-channel-card group relative block w-full max-w-[528px] overflow-hidden rounded-2xl border border-foreground bg-foreground text-background hover:bg-background hover:text-foreground"
@@ -896,7 +896,7 @@ function DirectorQuoteSection() {
               </div>
             </div>
             <a
-              href="https://t.me/penkoffvaleriy"
+              href="https://t.me/vpenkoff"
               target="_blank"
               rel="noreferrer"
               className="hidden text-white transition-opacity hover:opacity-70 md:block"
