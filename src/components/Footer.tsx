@@ -268,35 +268,8 @@ export function Footer() {
             }}
           >
             <p>2026 © ООО «Студия Т» &middot; ИНН: 7000020610</p>
-            <div className="flex items-center gap-6">
-              <a
-                href="https://tdsgn.ru/presentation.pdf"
-                target="_blank"
-                rel="noreferrer"
-                className="nav-flip"
-              >
-                <span className="nav-flip__inner">
-                  <span className="nav-flip__text">Скачать презентацию</span>
-                  <span className="nav-flip__text nav-flip__text--hover" aria-hidden="true">
-                    Скачать презентацию
-                  </span>
-                </span>
-              </a>
-              <a
-                href="https://tdsgn.ru/vacancy"
-                target="_blank"
-                rel="noreferrer"
-                className="nav-flip"
-              >
-                <span className="nav-flip__inner">
-                  <span className="nav-flip__text">Вакансии</span>
-                  <span className="nav-flip__text nav-flip__text--hover" aria-hidden="true">
-                    Вакансии
-                  </span>
-                </span>
-              </a>
-            </div>
           </div>
+
           </div>
         </footer>
       </div>
