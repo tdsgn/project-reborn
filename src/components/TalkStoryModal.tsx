@@ -64,7 +64,7 @@ export function TalkStoryModal({ talk, open, onClose }: Props) {
 
 
       <div
-        className="relative h-full w-full overflow-hidden bg-neutral-950 md:h-[85vh] md:w-auto md:rounded-3xl"
+        className="lv-talk-modal relative h-full w-full overflow-hidden bg-neutral-950 md:h-[90vh] md:w-auto md:rounded-3xl"
         style={{ aspectRatio: "9 / 16" }}
         onClick={(e) => e.stopPropagation()}
       >
