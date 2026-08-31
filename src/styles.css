@@ -818,7 +818,7 @@ html, body {
 :root { --lv-ring: 106px; }
 @media (min-device-width: 1024px) and (max-device-width: 1919.98px) {
   :root { --lv-ring: 132px; }
-  .lv-stories-viewer { --st-h: 80vh; }
+  .lv-stories-viewer { --st-h: 92vh; }
 }
 @media (max-width: 767.98px) {
   :root { --lv-ring: 92px; }
